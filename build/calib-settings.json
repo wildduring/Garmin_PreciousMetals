@@ -1,0 +1,160 @@
+{
+  "settings" : [ {
+    "group" : {
+      "id" : "display",
+      "title" : "GroupDisplay",
+      "description" : null,
+      "enableWhenTrue" : null,
+      "entries" : [ {
+        "key" : "glanceMetal",
+        "valueType" : "number",
+        "defaultValue" : 0,
+        "configTitle" : "SetGlanceMetal",
+        "configPrompt" : null,
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "MetalGold",
+          "value" : 0
+        }, {
+          "display" : "MetalSilver",
+          "value" : 1
+        }, {
+          "display" : "MetalCopper",
+          "value" : 2
+        }, {
+          "display" : "MetalPlatinum",
+          "value" : 3
+        }, {
+          "display" : "MetalPalladium",
+          "value" : 4
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "unit",
+        "valueType" : "number",
+        "defaultValue" : 0,
+        "configTitle" : "SetUnit",
+        "configPrompt" : null,
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "SetUnitCnyName",
+          "value" : 0
+        }, {
+          "display" : "SetUnitUsdName",
+          "value" : 1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "refreshMinutes",
+        "valueType" : "number",
+        "defaultValue" : 60,
+        "configTitle" : "SetRefresh",
+        "configPrompt" : null,
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "SetRefresh30",
+          "value" : 30
+        }, {
+          "display" : "SetRefresh60",
+          "value" : 60
+        }, {
+          "display" : "SetRefresh120",
+          "value" : 120
+        }, {
+          "display" : "SetRefresh180",
+          "value" : 180
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      } ]
+    }
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "MetalSilver" : "白银",
+      "SetRefresh120" : "每 2 小时",
+      "ShortPound" : "磅",
+      "SetRefresh180" : "每 3 小时",
+      "ShortOz" : "oz",
+      "Source" : "数据来源 gold-api.com",
+      "AppName" : "贵金属",
+      "AltPrefix" : "折合",
+      "SetGlanceMetal" : "小组件显示的品种",
+      "SetRefresh60" : "每 1 小时",
+      "ShortGram" : "g",
+      "UnitCnyTon" : "元/吨",
+      "Sync" : "同步中…",
+      "PressRefresh" : "START 刷新 · BACK 返回",
+      "MetalPlatinum" : "铂金",
+      "Updated" : "更新",
+      "UnitUsdLb" : "美元/磅",
+      "Failed" : "网络失败，下拉重试",
+      "SetUnitCnyName" : "人民币（元/克、元/吨）",
+      "ShortTon" : "吨",
+      "SincePrevClose" : "较昨收",
+      "SetUnitUsdName" : "美元（美元/盎司、美元/磅）",
+      "SetUnit" : "价格单位",
+      "UnitUsdOz" : "美元/盎司",
+      "SetRefresh30" : "每 30 分钟",
+      "MetalPalladium" : "钯金",
+      "UnitCnyGram" : "元/克",
+      "OpenApp" : "打开应用同步",
+      "SetRefresh" : "后台自动刷新",
+      "MetalCopper" : "铜",
+      "MetalGold" : "黄金",
+      "GroupDisplay" : "显示设置"
+    },
+    "eng" : {
+      "MetalSilver" : "Silver",
+      "SetRefresh120" : "Every 2 hours",
+      "ShortPound" : "lb",
+      "SetRefresh180" : "Every 3 hours",
+      "ShortOz" : "oz",
+      "Source" : "Source gold-api.com",
+      "AppName" : "Metals",
+      "AltPrefix" : "≈",
+      "SetGlanceMetal" : "Metal shown in glance",
+      "SetRefresh60" : "Every 1 hour",
+      "ShortGram" : "g",
+      "UnitCnyTon" : "CNY/t",
+      "Sync" : "Syncing…",
+      "PressRefresh" : "START refresh · BACK back",
+      "MetalPlatinum" : "Platinum",
+      "Updated" : "Updated",
+      "UnitUsdLb" : "USD/lb",
+      "Failed" : "Network error",
+      "SetUnitCnyName" : "CNY (per gram, per tonne)",
+      "ShortTon" : "t",
+      "SincePrevClose" : "vs prev close",
+      "SetUnitUsdName" : "USD (per ounce, per pound)",
+      "SetUnit" : "Price unit",
+      "UnitUsdOz" : "USD/oz",
+      "SetRefresh30" : "Every 30 min",
+      "MetalPalladium" : "Palladium",
+      "UnitCnyGram" : "CNY/g",
+      "OpenApp" : "Open app to sync",
+      "SetRefresh" : "Background refresh",
+      "MetalCopper" : "Copper",
+      "MetalGold" : "Gold",
+      "GroupDisplay" : "Display"
+    }
+  }
+}

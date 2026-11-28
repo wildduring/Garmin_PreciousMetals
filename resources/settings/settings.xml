@@ -1,0 +1,27 @@
+<settings>
+    <group id="display" title="@Strings.GroupDisplay">
+        <setting propertyKey="@Properties.glanceMetal" title="@Strings.SetGlanceMetal">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.MetalGold</listEntry>
+                <listEntry value="1">@Strings.MetalSilver</listEntry>
+                <listEntry value="2">@Strings.MetalCopper</listEntry>
+                <listEntry value="3">@Strings.MetalPlatinum</listEntry>
+                <listEntry value="4">@Strings.MetalPalladium</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.unit" title="@Strings.SetUnit">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.SetUnitCnyName</listEntry>
+                <listEntry value="1">@Strings.SetUnitUsdName</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.refreshMinutes" title="@Strings.SetRefresh">
+            <settingConfig type="list">
+                <listEntry value="30">@Strings.SetRefresh30</listEntry>
+                <listEntry value="60">@Strings.SetRefresh60</listEntry>
+                <listEntry value="120">@Strings.SetRefresh120</listEntry>
+                <listEntry value="180">@Strings.SetRefresh180</listEntry>
+            </settingConfig>
+        </setting>
+    </group>
+</settings>

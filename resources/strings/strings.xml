@@ -1,0 +1,37 @@
+<strings>
+    <string id="AppName" scope="glance">贵金属</string>
+    <string id="MetalGold" scope="glance">黄金</string>
+    <string id="MetalSilver" scope="glance">白银</string>
+    <string id="MetalCopper" scope="glance">铜</string>
+    <string id="MetalPlatinum" scope="glance">铂金</string>
+    <string id="MetalPalladium" scope="glance">钯金</string>
+    <string id="UnitCnyGram" scope="glance">元/克</string>
+    <string id="UnitUsdOz" scope="glance">美元/盎司</string>
+    <string id="UnitCnyTon" scope="glance">元/吨</string>
+    <string id="UnitUsdLb" scope="glance">美元/磅</string>
+    <string id="ShortGram" scope="glance">g</string>
+    <string id="ShortOz" scope="glance">oz</string>
+    <string id="ShortTon" scope="glance">吨</string>
+    <string id="ShortPound" scope="glance">磅</string>
+    <string id="OpenApp" scope="glance">打开应用同步</string>
+    <string id="Sync">同步中…</string>
+    <string id="Failed">网络失败，点按重试</string>
+    <string id="Updated">更新</string>
+    <string id="SincePrevClose">较昨收</string>
+    <string id="AltPrefix">折合</string>
+    <string id="PressRefresh">START 刷新</string>
+    <string id="Source">gold-api.com</string>
+
+    <string id="GroupDisplay">显示设置</string>
+    <string id="SetGlanceMetal">小组件显示的品种</string>
+    <string id="SetUnit">价格单位</string>
+    <string id="SetUnitCnyName">人民币（元/克、元/吨）</string>
+    <string id="SetUnitUsdName">美元（美元/盎司、美元/磅）</string>
+    <string id="SetRefresh">后台自动刷新</string>
+    <string id="SetRefresh30">每 30 分钟</string>
+    <string id="SetRefresh60">每 1 小时</string>
+    <string id="SetRefresh120">每 2 小时</string>
+    <string id="SetRefresh180">每 3 小时</string>
+</strings>
+
+

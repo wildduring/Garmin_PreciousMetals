@@ -1,0 +1,2074 @@
+[ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [System,2,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 12; @symbol_classdef = [MetalsView,12,6,16]; @symbol_extends<0> = [WatchUi,12,25,32]; @symbol_extends<1> = [View,12,33,37]; ]
+class MetalsView extends WatchUi.View {
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 12; ]
+    <init> {
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 15 16 ]
+        symbol [ MetalsFeed %tmp.4 15 28 38 ];
+        %tmp.4 = getv ? :MetalsFeed;
+        %tmp.1 = newc %tmp.4 ();
+        putv self :mFeed %tmp.1;
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 12; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 14; @position = 16; @symbol_vardef = [mIndex,14,16,22]; @symbol_type<0> = [Lang,14,26,30]; @symbol_type<1> = [Number,14,31,37]; ]
+    private
+    var mIndex as Lang.Number = 0;
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 15; @position = 16; @symbol_vardef = [mFeed,15,16,21]; ]
+    private
+    var mFeed;
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 16; @position = 16; @symbol_vardef = [mHeight,16,16,23]; @symbol_type<0> = [Lang,16,27,31]; @symbol_type<1> = [Number,16,32,38]; ]
+    private
+    var mHeight as Lang.Number = 260;
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 18; @symbol_functiondef = [initialize,18,20,30]; ]
+    public
+    function initialize() as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_18_33_20_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 19 8 ]
+        symbol [ View %tmp.2 19 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 19 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_18_33_20_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 22; @symbol_functiondef = [onShow,22,20,26]; ]
+    public
+    function onShow() as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_22_37_28_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 23 8 ]
+        try @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_beginTry @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_endTry @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_catch @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_finally;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_beginTry:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_12_25_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 24 12 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_24_12_24_54_if_stmt:
+        symbol [ PriceStore %tmp.2 24 16 26 ];
+        %tmp.2 = getv ? :PriceStore;
+        symbol [ isStale %tmp.3 24 27 34 ];
+        %tmp.3 = getv function %tmp.2 :isStale;
+        %tmp.4 = 120;
+        %tmp.5 = invoke %tmp.2 %tmp.3(%tmp.4);
+        bf %tmp.5 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_24_12_24_54_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_24_12_24_54_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_24_41_24_54_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 24 43 ]
+        %tmp.6 = self;
+        symbol [ refresh %tmp.7 24 43 50 ];
+        %tmp.7 = getv function %tmp.6 :refresh;
+        invoke %tmp.6 %tmp.7();
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_24_41_24_54_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_24_12_24_54_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_24_12_24_54_if_end:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_12_25_8_stop:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_endTry:
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_finally;
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_catch:
+        %tmp.8 = exception;
+        push %tmp.8;
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 25 10 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_catch" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_25_10_27_8_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 25 17 18 ];
+        %tmp.9 = dup %tmp.8;
+        lputv %e.1 %tmp.9;
+        symbol [ e %e.1 25 17 18 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_25_20_27_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 26 12 ]
+        symbol [ System %tmp.10 26 12 18 ];
+        %tmp.10 = getm $.Toybox.System;
+        symbol [ println %tmp.11 26 19 26 ];
+        %tmp.11 = getv function %tmp.10 :println;
+        %tmp.12 = "onShow error: ";
+        %tmp.13 = lgetv %e.1;
+        symbol [ e %tmp.13 26 46 47 ];
+        symbol [ toString %tmp.14 26 48 56 ];
+        %tmp.14 = getv function %tmp.13 :toString;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        %tmp.16 = add %tmp.12 %tmp.15;
+        invoke %tmp.10 %tmp.11(%tmp.16);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_25_20_27_8_stop:
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_finally;
+        pop;
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_25_10_27_8_end:
+        try @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_catch @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_25_10_27_8_end @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_25_10_27_8_end @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_finally;
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_finally;
+        throw %tmp.8;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_finally:
+        jsrret;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_23_8_27_8_end:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_22_37_28_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 30; @symbol_functiondef = [onUpdate,30,20,28]; @symbol_param<0> = [dc,30,29,31]; @symbol_param<0>_type<0> = [Graphics,30,35,43]; @symbol_param<0>_type<1> = [Dc,30,44,46]; ]
+    public
+    function onUpdate(dc as Graphics.Dc) as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_30_56_41_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 31 8 ]
+        try @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_beginTry @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_endTry @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_catch @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_finally;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_beginTry:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_12_33_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 32 12 ]
+        %tmp.1 = self;
+        symbol [ drawScreen %tmp.2 32 12 22 ];
+        %tmp.2 = getv function %tmp.1 :drawScreen;
+        %tmp.3 = lgetv %dc;
+        symbol [ dc %tmp.3 32 23 25 ];
+        invoke %tmp.1 %tmp.2(%tmp.3);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_12_33_8_stop:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_endTry:
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_finally;
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_catch:
+        %tmp.4 = exception;
+        push %tmp.4;
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 33 10 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_catch" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_33_10_40_8_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 33 17 18 ];
+        %tmp.5 = dup %tmp.4;
+        lputv %e.1 %tmp.5;
+        symbol [ e %e.1 33 17 18 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_33_20_40_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 34 12 ]
+        symbol [ PriceStore %tmp.7 34 12 22 ];
+        %tmp.7 = getv ? :PriceStore;
+        symbol [ note %tmp.8 34 23 27 ];
+        %tmp.8 = getv function %tmp.7 :note;
+        %tmp.9 = "U ";
+        %tmp.10 = lgetv %e.1;
+        symbol [ e %tmp.10 34 35 36 ];
+        symbol [ toString %tmp.11 34 37 45 ];
+        %tmp.11 = getv function %tmp.10 :toString;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        %tmp.13 = add %tmp.9 %tmp.12;
+        invoke %tmp.7 %tmp.8(%tmp.13);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 35 12 ]
+        symbol [ System %tmp.14 35 12 18 ];
+        %tmp.14 = getm $.Toybox.System;
+        symbol [ println %tmp.15 35 19 26 ];
+        %tmp.15 = getv function %tmp.14 :println;
+        %tmp.16 = "draw failed: ";
+        %tmp.17 = lgetv %e.1;
+        symbol [ e %tmp.17 35 45 46 ];
+        symbol [ toString %tmp.18 35 47 55 ];
+        %tmp.18 = getv function %tmp.17 :toString;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = add %tmp.16 %tmp.19;
+        invoke %tmp.14 %tmp.15(%tmp.20);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 36 12 ]
+        try @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_beginTry @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_endTry @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_catch @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_finally;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_beginTry:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_16_38_12_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 37 16 ]
+        %tmp.21 = self;
+        symbol [ drawError %tmp.22 37 16 25 ];
+        %tmp.22 = getv function %tmp.21 :drawError;
+        %tmp.23 = lgetv %dc;
+        symbol [ dc %tmp.23 37 26 28 ];
+        %tmp.24 = lgetv %e.1;
+        symbol [ e %tmp.24 37 30 31 ];
+        symbol [ toString %tmp.25 37 32 40 ];
+        %tmp.25 = getv function %tmp.24 :toString;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        invoke %tmp.21 %tmp.22(%tmp.23, %tmp.26);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_16_38_12_stop:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_endTry:
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_finally;
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_catch:
+        %tmp.27 = exception;
+        push %tmp.27;
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 38 14 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_catch" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_38_14_39_12_end" ]
+        %e2.2 = local;
+        symbol [ e2 %e2.2 38 21 23 ];
+        %tmp.28 = dup %tmp.27;
+        lputv %e2.2 %tmp.28;
+        symbol [ e2 %e2.2 38 21 23 ];
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_finally;
+        pop;
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_38_14_39_12_end:
+        try @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_catch @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_38_14_39_12_end @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_38_14_39_12_end @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_finally;
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_finally;
+        throw %tmp.27;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_finally:
+        jsrret;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_36_12_39_12_end:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_33_20_40_8_stop:
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_finally;
+        pop;
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_33_10_40_8_end:
+        try @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_catch @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_33_10_40_8_end @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_33_10_40_8_end @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_finally;
+        jsr @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_finally;
+        throw %tmp.4;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_finally:
+        jsrret;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_31_8_40_8_end:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_30_56_41_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 43; @symbol_functiondef = [drawError,43,21,30]; @symbol_param<0> = [dc,43,31,33]; @symbol_param<1> = [msg,43,35,38]; ]
+    private
+    function drawError(dc, msg) as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 44 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_stop" ]
+        %w.1 = local;
+        symbol [ w %w.1 44 12 13 ];
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 44 16 18 ];
+        symbol [ getWidth %tmp.2 44 19 27 ];
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %w.1 %tmp.3;
+        symbol [ w %w.1 44 12 13 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 45 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_stop" ]
+        %h.2 = local;
+        symbol [ h %h.2 45 12 13 ];
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 45 16 18 ];
+        symbol [ getHeight %tmp.5 45 19 28 ];
+        %tmp.5 = getv function %tmp.4 :getHeight;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %h.2 %tmp.6;
+        symbol [ h %h.2 45 12 13 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 46 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 46 8 10 ];
+        symbol [ setColor %tmp.8 46 11 19 ];
+        %tmp.8 = getv function %tmp.7 :setColor;
+        symbol [ Graphics %tmp.9 46 20 28 ];
+        %tmp.9 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.10 46 29 40 ];
+        %tmp.10 = getv %tmp.9 :COLOR_BLACK;
+        symbol [ Graphics %tmp.11 46 42 50 ];
+        %tmp.11 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.12 46 51 62 ];
+        %tmp.12 = getv %tmp.11 :COLOR_BLACK;
+        invoke %tmp.7 %tmp.8(%tmp.10, %tmp.12);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 47 8 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 47 8 10 ];
+        symbol [ clear %tmp.14 47 11 16 ];
+        %tmp.14 = getv function %tmp.13 :clear;
+        invoke %tmp.13 %tmp.14();
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 48 8 ]
+        %tmp.15 = lgetv %dc;
+        symbol [ dc %tmp.15 48 8 10 ];
+        symbol [ setColor %tmp.16 48 11 19 ];
+        %tmp.16 = getv function %tmp.15 :setColor;
+        symbol [ Graphics %tmp.17 48 20 28 ];
+        %tmp.17 = getm $.Toybox.Graphics;
+        symbol [ COLOR_ORANGE %tmp.18 48 29 41 ];
+        %tmp.18 = getv %tmp.17 :COLOR_ORANGE;
+        symbol [ Graphics %tmp.19 48 43 51 ];
+        %tmp.19 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.20 48 52 69 ];
+        %tmp.20 = getv %tmp.19 :COLOR_TRANSPARENT;
+        invoke %tmp.15 %tmp.16(%tmp.18, %tmp.20);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 49 8 ]
+        %tmp.21 = lgetv %dc;
+        symbol [ dc %tmp.21 49 8 10 ];
+        symbol [ drawText %tmp.22 49 11 19 ];
+        %tmp.22 = getv function %tmp.21 :drawText;
+        %tmp.23 = lgetv %w.1;
+        symbol [ w %tmp.23 49 20 21 ];
+        %tmp.24 = 2;
+        %tmp.25 = div %tmp.23 %tmp.24;
+        %tmp.26 = 20;
+        symbol [ Graphics %tmp.27 49 31 39 ];
+        %tmp.27 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.28 49 40 50 ];
+        %tmp.28 = getv %tmp.27 :FONT_XTINY;
+        %tmp.29 = "ERROR";
+        symbol [ Graphics %tmp.30 49 61 69 ];
+        %tmp.30 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.31 49 70 89 ];
+        %tmp.31 = getv %tmp.30 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.21 %tmp.22(%tmp.25, %tmp.26, %tmp.28, %tmp.29, %tmp.31);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 50 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_stop" ]
+        %chunk.3 = local;
+        symbol [ chunk %chunk.3 50 12 17 ];
+        %tmp.32 = 24;
+        lputv %chunk.3 %tmp.32;
+        symbol [ chunk %chunk.3 50 12 17 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 51 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_stop" ]
+        %i.4 = local;
+        symbol [ i %i.4 51 12 13 ];
+        %tmp.33 = 0;
+        lputv %i.4 %tmp.33;
+        symbol [ i %i.4 51 12 13 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 52 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_stop" ]
+        %y.5 = local;
+        symbol [ y %y.5 52 12 13 ];
+        %tmp.34 = 40;
+        lputv %y.5 %tmp.34;
+        symbol [ y %y.5 52 12 13 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 53 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_stop" ]
+        %text.6 = local;
+        symbol [ text %text.6 53 12 16 ];
+        %tmp.35 = lgetv %msg;
+        symbol [ msg %tmp.35 53 19 22 ];
+        lputv %text.6 %tmp.35;
+        symbol [ text %text.6 53 12 16 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 54 8 ]
+        while @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_8_60_8_while_test @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_8_60_8_while_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_8_60_8_while_test:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_15_54_48_begin:
+        %tmp.36 = lgetv %i.4;
+        symbol [ i %tmp.36 54 15 16 ];
+        %tmp.37 = 5;
+        %tmp.38 = lt %tmp.36 %tmp.37;
+        %tmp.39 = dup %tmp.38;
+        bf %tmp.39 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_24_54_48_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_24_54_48_true:
+        %tmp.40 = lgetv %i.4;
+        symbol [ i %tmp.40 54 24 25 ];
+        %tmp.41 = lgetv %chunk.3;
+        symbol [ chunk %tmp.41 54 28 33 ];
+        %tmp.42 = mul %tmp.40 %tmp.41;
+        %tmp.43 = lgetv %text.6;
+        symbol [ text %tmp.43 54 36 40 ];
+        symbol [ length %tmp.44 54 41 47 ];
+        %tmp.44 = getv function %tmp.43 :length;
+        %tmp.45 = invoke %tmp.43 %tmp.44();
+        %tmp.46 = lt %tmp.42 %tmp.45;
+        %tmp.47 = and %tmp.38 %tmp.46;
+        push %tmp.47;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_24_54_48_end:
+        %tmp.48 = phi [%tmp.39 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_15_54_48_begin] [%tmp.47 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_24_54_48_true] [%tmp.48 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_24_54_48_end];
+        bf %tmp.48 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_8_60_8_while_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_8_60_8_while_begin:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_51_60_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 55 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_51_60_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_51_60_8_stop" ]
+        %end.7 = local;
+        symbol [ end %end.7 55 16 19 ];
+        %tmp.49 = lgetv %i.4;
+        symbol [ i %tmp.49 55 23 24 ];
+        %tmp.50 = 1;
+        %tmp.51 = add %tmp.49 %tmp.50;
+        %tmp.52 = lgetv %chunk.3;
+        symbol [ chunk %tmp.52 55 32 37 ];
+        %tmp.53 = mul %tmp.51 %tmp.52;
+        lputv %end.7 %tmp.53;
+        symbol [ end %end.7 55 16 19 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 56 12 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_56_12_56_60_if_stmt:
+        %tmp.54 = lgetv %end.7;
+        symbol [ end %tmp.54 56 16 19 ];
+        %tmp.55 = lgetv %text.6;
+        symbol [ text %tmp.55 56 22 26 ];
+        symbol [ length %tmp.56 56 27 33 ];
+        %tmp.56 = getv function %tmp.55 :length;
+        %tmp.57 = invoke %tmp.55 %tmp.56();
+        %tmp.58 = gt %tmp.54 %tmp.57;
+        bf %tmp.58 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_56_12_56_60_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_56_12_56_60_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_56_37_56_60_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 56 39 ]
+        %tmp.59 = lgetv %text.6;
+        symbol [ text %tmp.59 56 45 49 ];
+        symbol [ length %tmp.60 56 50 56 ];
+        %tmp.60 = getv function %tmp.59 :length;
+        %tmp.61 = invoke %tmp.59 %tmp.60();
+        lputv %end.7 %tmp.61;
+        symbol [ end %end.7 56 39 42 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_56_37_56_60_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_56_12_56_60_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_56_12_56_60_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 57 12 ]
+        %tmp.62 = lgetv %dc;
+        symbol [ dc %tmp.62 57 12 14 ];
+        symbol [ drawText %tmp.63 57 15 23 ];
+        %tmp.63 = getv function %tmp.62 :drawText;
+        %tmp.64 = lgetv %w.1;
+        symbol [ w %tmp.64 57 24 25 ];
+        %tmp.65 = 2;
+        %tmp.66 = div %tmp.64 %tmp.65;
+        %tmp.67 = lgetv %y.5;
+        symbol [ y %tmp.67 57 31 32 ];
+        symbol [ Graphics %tmp.68 57 34 42 ];
+        %tmp.68 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.69 57 43 53 ];
+        %tmp.69 = getv %tmp.68 :FONT_XTINY;
+        %tmp.70 = lgetv %text.6;
+        symbol [ text %tmp.70 57 55 59 ];
+        symbol [ substring %tmp.71 57 60 69 ];
+        %tmp.71 = getv function %tmp.70 :substring;
+        %tmp.72 = lgetv %i.4;
+        symbol [ i %tmp.72 57 70 71 ];
+        %tmp.73 = lgetv %chunk.3;
+        symbol [ chunk %tmp.73 57 74 79 ];
+        %tmp.74 = mul %tmp.72 %tmp.73;
+        %tmp.75 = lgetv %end.7;
+        symbol [ end %tmp.75 57 81 84 ];
+        %tmp.76 = invoke %tmp.70 %tmp.71(%tmp.74, %tmp.75);
+        symbol [ Graphics %tmp.77 57 87 95 ];
+        %tmp.77 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.78 57 96 115 ];
+        %tmp.78 = getv %tmp.77 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.62 %tmp.63(%tmp.66, %tmp.67, %tmp.69, %tmp.76, %tmp.78);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 58 12 ]
+        %tmp.79 = lgetv %i.4;
+        symbol [ i %tmp.79 58 12 13 ];
+        %tmp.80 = 1;
+        %tmp.81 = add %tmp.79 %tmp.80;
+        lputv %i.4 %tmp.81;
+        symbol [ i %i.4 58 12 13 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 59 12 ]
+        %tmp.82 = lgetv %y.5;
+        symbol [ y %tmp.82 59 12 13 ];
+        %tmp.83 = 14;
+        %tmp.84 = add %tmp.82 %tmp.83;
+        lputv %y.5 %tmp.84;
+        symbol [ y %y.5 59 12 13 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_51_60_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_8_60_8_while_test;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_54_8_60_8_while_end:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_43_48_61_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 63; @symbol_functiondef = [drawScreen,63,21,31]; @symbol_param<0> = [dc,63,32,34]; @symbol_param<0>_type<0> = [Graphics,63,38,46]; @symbol_param<0>_type<1> = [Dc,63,47,49]; ]
+    private
+    function drawScreen(dc as Graphics.Dc) as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 64 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_stop" ]
+        %w.1 = local;
+        symbol [ w %w.1 64 12 13 ];
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 64 16 18 ];
+        symbol [ getWidth %tmp.2 64 19 27 ];
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %w.1 %tmp.3;
+        symbol [ w %w.1 64 12 13 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 65 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_stop" ]
+        %h.2 = local;
+        symbol [ h %h.2 65 12 13 ];
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 65 16 18 ];
+        symbol [ getHeight %tmp.5 65 19 28 ];
+        %tmp.5 = getv function %tmp.4 :getHeight;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %h.2 %tmp.6;
+        symbol [ h %h.2 65 12 13 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 66 8 ]
+        %tmp.7 = lgetv %h.2;
+        symbol [ h %tmp.7 66 18 19 ];
+        symbol [ mHeight ? 66 8 15 ];
+        putv self :mHeight %tmp.7;
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 68 8 ]
+        %tmp.8 = lgetv %dc;
+        symbol [ dc %tmp.8 68 8 10 ];
+        symbol [ setColor %tmp.9 68 11 19 ];
+        %tmp.9 = getv function %tmp.8 :setColor;
+        symbol [ Graphics %tmp.10 68 20 28 ];
+        %tmp.10 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.11 68 29 40 ];
+        %tmp.11 = getv %tmp.10 :COLOR_BLACK;
+        symbol [ Graphics %tmp.12 68 42 50 ];
+        %tmp.12 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.13 68 51 62 ];
+        %tmp.13 = getv %tmp.12 :COLOR_BLACK;
+        invoke %tmp.8 %tmp.9(%tmp.11, %tmp.13);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 69 8 ]
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 69 8 10 ];
+        symbol [ clear %tmp.15 69 11 16 ];
+        %tmp.15 = getv function %tmp.14 :clear;
+        invoke %tmp.14 %tmp.15();
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 71 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_stop" ]
+        %unit.3 = local;
+        symbol [ unit %unit.3 71 12 16 ];
+        symbol [ AppSettings %tmp.17 71 19 30 ];
+        %tmp.17 = getv ? :AppSettings;
+        symbol [ unit %tmp.18 71 31 35 ];
+        %tmp.18 = getv function %tmp.17 :unit;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        lputv %unit.3 %tmp.19;
+        symbol [ unit %unit.3 71 12 16 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 72 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_stop" ]
+        %prices.4 = local;
+        symbol [ prices %prices.4 72 12 18 ];
+        symbol [ PriceStore %tmp.21 72 21 31 ];
+        %tmp.21 = getv ? :PriceStore;
+        symbol [ prices %tmp.22 72 32 38 ];
+        %tmp.22 = getv function %tmp.21 :prices;
+        %tmp.23 = invoke %tmp.21 %tmp.22();
+        lputv %prices.4 %tmp.23;
+        symbol [ prices %prices.4 72 12 18 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 73 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_stop" ]
+        %fx.5 = local;
+        symbol [ fx %fx.5 73 12 14 ];
+        symbol [ PriceStore %tmp.25 73 17 27 ];
+        %tmp.25 = getv ? :PriceStore;
+        symbol [ fx %tmp.26 73 28 30 ];
+        %tmp.26 = getv function %tmp.25 :fx;
+        %tmp.27 = invoke %tmp.25 %tmp.26();
+        lputv %fx.5 %tmp.27;
+        symbol [ fx %fx.5 73 12 14 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 74 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_stop" ]
+        %updated.6 = local;
+        symbol [ updated %updated.6 74 12 19 ];
+        symbol [ PriceStore %tmp.29 74 22 32 ];
+        %tmp.29 = getv ? :PriceStore;
+        symbol [ updatedAt %tmp.30 74 33 42 ];
+        %tmp.30 = getv function %tmp.29 :updatedAt;
+        %tmp.31 = invoke %tmp.29 %tmp.30();
+        lputv %updated.6 %tmp.31;
+        symbol [ updated %updated.6 74 12 19 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 76 8 ]
+        %tmp.32 = self;
+        symbol [ drawHeader %tmp.33 76 8 18 ];
+        %tmp.33 = getv function %tmp.32 :drawHeader;
+        %tmp.34 = lgetv %dc;
+        symbol [ dc %tmp.34 76 19 21 ];
+        %tmp.35 = lgetv %w.1;
+        symbol [ w %tmp.35 76 23 24 ];
+        %tmp.36 = lgetv %unit.3;
+        symbol [ unit %tmp.36 76 26 30 ];
+        %tmp.37 = lgetv %updated.6;
+        symbol [ updated %tmp.37 76 32 39 ];
+        invoke %tmp.32 %tmp.33(%tmp.34, %tmp.35, %tmp.36, %tmp.37);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 77 8 ]
+        %tmp.38 = self;
+        symbol [ drawRows %tmp.39 77 8 16 ];
+        %tmp.39 = getv function %tmp.38 :drawRows;
+        %tmp.40 = lgetv %dc;
+        symbol [ dc %tmp.40 77 17 19 ];
+        %tmp.41 = lgetv %w.1;
+        symbol [ w %tmp.41 77 21 22 ];
+        %tmp.42 = lgetv %h.2;
+        symbol [ h %tmp.42 77 24 25 ];
+        %tmp.43 = lgetv %unit.3;
+        symbol [ unit %tmp.43 77 27 31 ];
+        %tmp.44 = lgetv %prices.4;
+        symbol [ prices %tmp.44 77 33 39 ];
+        %tmp.45 = lgetv %fx.5;
+        symbol [ fx %tmp.45 77 41 43 ];
+        invoke %tmp.38 %tmp.39(%tmp.40, %tmp.41, %tmp.42, %tmp.43, %tmp.44, %tmp.45);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 78 8 ]
+        %tmp.46 = self;
+        symbol [ drawStatus %tmp.47 78 8 18 ];
+        %tmp.47 = getv function %tmp.46 :drawStatus;
+        %tmp.48 = lgetv %dc;
+        symbol [ dc %tmp.48 78 19 21 ];
+        %tmp.49 = lgetv %w.1;
+        symbol [ w %tmp.49 78 23 24 ];
+        %tmp.50 = lgetv %h.2;
+        symbol [ h %tmp.50 78 26 27 ];
+        invoke %tmp.46 %tmp.47(%tmp.48, %tmp.49, %tmp.50);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_63_59_79_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 81; @symbol_functiondef = [drawHeader,81,21,31]; @symbol_param<0> = [dc,81,32,34]; @symbol_param<1> = [w,81,36,37]; @symbol_param<2> = [unit,81,39,43]; @symbol_param<3> = [updated,81,45,52]; ]
+    private
+    function drawHeader(dc, w, unit, updated) as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_81_62_92_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 82 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 82 8 10 ];
+        symbol [ setColor %tmp.2 82 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 82 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.4 82 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+        symbol [ Graphics %tmp.5 82 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.6 82 51 68 ];
+        %tmp.6 = getv %tmp.5 :COLOR_TRANSPARENT;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 83 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 83 8 10 ];
+        symbol [ drawText %tmp.8 83 11 19 ];
+        %tmp.8 = getv function %tmp.7 :drawText;
+        %tmp.9 = lgetv %w;
+        symbol [ w %tmp.9 83 20 21 ];
+        %tmp.10 = 2;
+        %tmp.11 = div %tmp.9 %tmp.10;
+        %tmp.12 = 1;
+        symbol [ Graphics %tmp.13 83 30 38 ];
+        %tmp.13 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.14 83 39 48 ];
+        %tmp.14 = getv %tmp.13 :FONT_TINY;
+        symbol [ MetalText %tmp.16 83 50 59 ];
+        %tmp.16 = getv ? :MetalText;
+        symbol [ text %tmp.17 83 60 64 ];
+        %tmp.17 = getv function %tmp.16 :text;
+        symbol [ Rez %tmp.19 83 65 68 ];
+        %tmp.19 = getv ? :Rez;
+        symbol [ Strings %tmp.20 83 69 76 ];
+        %tmp.20 = getv %tmp.19 :Strings;
+        symbol [ AppName %tmp.21 83 77 84 ];
+        %tmp.21 = getv %tmp.20 :AppName;
+        %tmp.22 = invoke %tmp.16 %tmp.17(%tmp.21);
+        symbol [ Graphics %tmp.23 83 87 95 ];
+        %tmp.23 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.24 83 96 115 ];
+        %tmp.24 = getv %tmp.23 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.7 %tmp.8(%tmp.11, %tmp.12, %tmp.14, %tmp.22, %tmp.24);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 85 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_81_62_92_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_81_62_92_4_stop" ]
+        %sub.1 = local;
+        symbol [ sub %sub.1 85 12 15 ];
+        symbol [ MetalText %tmp.26 85 18 27 ];
+        %tmp.26 = getv ? :MetalText;
+        symbol [ unitName %tmp.27 85 28 36 ];
+        %tmp.27 = getv function %tmp.26 :unitName;
+        symbol [ MetalsLib %tmp.29 85 37 46 ];
+        %tmp.29 = getv ? :MetalsLib;
+        symbol [ GOLD %tmp.30 85 47 51 ];
+        %tmp.30 = getv %tmp.29 :GOLD;
+        %tmp.31 = lgetv %unit;
+        symbol [ unit %tmp.31 85 53 57 ];
+        %tmp.32 = invoke %tmp.26 %tmp.27(%tmp.30, %tmp.31);
+        lputv %sub.1 %tmp.32;
+        symbol [ sub %sub.1 85 12 15 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 86 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_86_8_86_80_if_stmt:
+        %tmp.33 = lgetv %updated;
+        symbol [ updated %tmp.33 86 12 19 ];
+        %tmp.34 = 0;
+        %tmp.35 = gt %tmp.33 %tmp.34;
+        bf %tmp.35 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_86_8_86_80_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_86_8_86_80_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_86_25_86_80_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 86 27 ]
+        %tmp.36 = lgetv %sub.1;
+        symbol [ sub %tmp.36 86 33 36 ];
+        %tmp.37 = "    ";
+        %tmp.38 = add %tmp.36 %tmp.37;
+        symbol [ MetalsLib %tmp.40 86 48 57 ];
+        %tmp.40 = getv ? :MetalsLib;
+        symbol [ formatClock %tmp.41 86 58 69 ];
+        %tmp.41 = getv function %tmp.40 :formatClock;
+        %tmp.42 = lgetv %updated;
+        symbol [ updated %tmp.42 86 70 77 ];
+        %tmp.43 = invoke %tmp.40 %tmp.41(%tmp.42);
+        %tmp.44 = add %tmp.38 %tmp.43;
+        lputv %sub.1 %tmp.44;
+        symbol [ sub %sub.1 86 27 30 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_86_25_86_80_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_86_8_86_80_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_86_8_86_80_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 87 8 ]
+        %tmp.45 = lgetv %dc;
+        symbol [ dc %tmp.45 87 8 10 ];
+        symbol [ setColor %tmp.46 87 11 19 ];
+        %tmp.46 = getv function %tmp.45 :setColor;
+        symbol [ Graphics %tmp.47 87 20 28 ];
+        %tmp.47 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.48 87 29 42 ];
+        %tmp.48 = getv %tmp.47 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.49 87 44 52 ];
+        %tmp.49 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.50 87 53 70 ];
+        %tmp.50 = getv %tmp.49 :COLOR_TRANSPARENT;
+        invoke %tmp.45 %tmp.46(%tmp.48, %tmp.50);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 88 8 ]
+        %tmp.51 = lgetv %dc;
+        symbol [ dc %tmp.51 88 8 10 ];
+        symbol [ drawText %tmp.52 88 11 19 ];
+        %tmp.52 = getv function %tmp.51 :drawText;
+        %tmp.53 = lgetv %w;
+        symbol [ w %tmp.53 88 20 21 ];
+        %tmp.54 = 2;
+        %tmp.55 = div %tmp.53 %tmp.54;
+        %tmp.56 = 29;
+        symbol [ Graphics %tmp.57 88 31 39 ];
+        %tmp.57 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.58 88 40 50 ];
+        %tmp.58 = getv %tmp.57 :FONT_XTINY;
+        %tmp.59 = lgetv %sub.1;
+        symbol [ sub %tmp.59 88 52 55 ];
+        symbol [ Graphics %tmp.60 88 57 65 ];
+        %tmp.60 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.61 88 66 85 ];
+        %tmp.61 = getv %tmp.60 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.51 %tmp.52(%tmp.55, %tmp.56, %tmp.58, %tmp.59, %tmp.61);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 90 8 ]
+        %tmp.62 = lgetv %dc;
+        symbol [ dc %tmp.62 90 8 10 ];
+        symbol [ setColor %tmp.63 90 11 19 ];
+        %tmp.63 = getv function %tmp.62 :setColor;
+        symbol [ Graphics %tmp.64 90 20 28 ];
+        %tmp.64 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.65 90 29 42 ];
+        %tmp.65 = getv %tmp.64 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.66 90 44 52 ];
+        %tmp.66 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.67 90 53 70 ];
+        %tmp.67 = getv %tmp.66 :COLOR_TRANSPARENT;
+        invoke %tmp.62 %tmp.63(%tmp.65, %tmp.67);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 91 8 ]
+        %tmp.68 = lgetv %dc;
+        symbol [ dc %tmp.68 91 8 10 ];
+        symbol [ drawLine %tmp.69 91 11 19 ];
+        %tmp.69 = getv function %tmp.68 :drawLine;
+        %tmp.70 = 52;
+        %tmp.71 = 46;
+        %tmp.72 = lgetv %w;
+        symbol [ w %tmp.72 91 28 29 ];
+        %tmp.73 = 52;
+        %tmp.74 = sub %tmp.72 %tmp.73;
+        %tmp.75 = 46;
+        invoke %tmp.68 %tmp.69(%tmp.70, %tmp.71, %tmp.74, %tmp.75);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_81_62_92_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 94; @symbol_functiondef = [rowTop,94,20,26]; @symbol_return<0> = [Lang,94,32,36]; @symbol_return<1> = [Number,94,37,43]; ]
+    public
+    function rowTop() as Lang.Number {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_94_44_96_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 95 8 ]
+        %tmp.1 = 48;
+        ret %tmp.1;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_94_44_96_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 98; @symbol_functiondef = [rowHeight,98,20,29]; @symbol_param<0> = [h,98,30,31]; @symbol_param<0>_type<0> = [Lang,98,35,39]; @symbol_param<0>_type<1> = [Number,98,40,46]; @symbol_return<0> = [Lang,98,51,55]; @symbol_return<1> = [Number,98,56,62]; ]
+    public
+    function rowHeight(h as Lang.Number) as Lang.Number {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_98_63_102_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 99 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_98_63_102_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_98_63_102_4_stop" ]
+        %rh.1 = local;
+        symbol [ rh %rh.1 99 12 14 ];
+        %tmp.1 = lgetv %h;
+        symbol [ h %tmp.1 99 18 19 ];
+        %tmp.2 = self;
+        symbol [ rowTop %tmp.3 99 22 28 ];
+        %tmp.3 = getv function %tmp.2 :rowTop;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        %tmp.5 = sub %tmp.1 %tmp.4;
+        %tmp.6 = 32;
+        %tmp.7 = sub %tmp.5 %tmp.6;
+        symbol [ MetalsLib %tmp.9 99 39 48 ];
+        %tmp.9 = getv ? :MetalsLib;
+        symbol [ COUNT %tmp.10 99 49 54 ];
+        %tmp.10 = getv %tmp.9 :COUNT;
+        %tmp.11 = div %tmp.7 %tmp.10;
+        lputv %rh.1 %tmp.11;
+        symbol [ rh %rh.1 99 12 14 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 100 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_100_8_100_32_if_stmt:
+        %tmp.12 = lgetv %rh.1;
+        symbol [ rh %tmp.12 100 12 14 ];
+        %tmp.13 = 30;
+        %tmp.14 = lt %tmp.12 %tmp.13;
+        bf %tmp.14 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_100_8_100_32_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_100_8_100_32_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_100_21_100_32_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 100 23 ]
+        %tmp.15 = 30;
+        lputv %rh.1 %tmp.15;
+        symbol [ rh %rh.1 100 23 25 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_100_21_100_32_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_100_8_100_32_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_100_8_100_32_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 101 8 ]
+        %tmp.16 = lgetv %rh.1;
+        symbol [ rh %tmp.16 101 15 17 ];
+        ret %tmp.16;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_98_63_102_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 104; @symbol_functiondef = [drawRows,104,21,29]; @symbol_param<0> = [dc,104,30,32]; @symbol_param<1> = [w,104,34,35]; @symbol_param<2> = [h,104,37,38]; @symbol_param<3> = [unit,104,40,44]; @symbol_param<4> = [prices,104,46,52]; @symbol_param<5> = [fx,104,54,56]; ]
+    private
+    function drawRows(dc, w, h, unit, prices, fx) as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 105 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_stop" ]
+        %top.1 = local;
+        symbol [ top %top.1 105 12 15 ];
+        %tmp.1 = self;
+        symbol [ rowTop %tmp.2 105 18 24 ];
+        %tmp.2 = getv function %tmp.1 :rowTop;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %top.1 %tmp.3;
+        symbol [ top %top.1 105 12 15 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 106 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_stop" ]
+        %rh.2 = local;
+        symbol [ rh %rh.2 106 12 14 ];
+        %tmp.4 = self;
+        symbol [ rowHeight %tmp.5 106 17 26 ];
+        %tmp.5 = getv function %tmp.4 :rowHeight;
+        %tmp.6 = lgetv %h;
+        symbol [ h %tmp.6 106 27 28 ];
+        %tmp.7 = invoke %tmp.4 %tmp.5(%tmp.6);
+        lputv %rh.2 %tmp.7;
+        symbol [ rh %rh.2 106 12 14 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 107 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_stop" ]
+        %left.3 = local;
+        symbol [ left %left.3 107 12 16 ];
+        %tmp.8 = 44;
+        lputv %left.3 %tmp.8;
+        symbol [ left %left.3 107 12 16 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 108 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_stop" ]
+        %right.4 = local;
+        symbol [ right %right.4 108 12 17 ];
+        %tmp.9 = lgetv %w;
+        symbol [ w %tmp.9 108 20 21 ];
+        %tmp.10 = 70;
+        %tmp.11 = sub %tmp.9 %tmp.10;
+        lputv %right.4 %tmp.11;
+        symbol [ right %right.4 108 12 17 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 109 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_stop" ]
+        %suffixRight.5 = local;
+        symbol [ suffixRight %suffixRight.5 109 12 23 ];
+        %tmp.12 = lgetv %w;
+        symbol [ w %tmp.12 109 26 27 ];
+        %tmp.13 = 56;
+        %tmp.14 = sub %tmp.12 %tmp.13;
+        lputv %suffixRight.5 %tmp.14;
+        symbol [ suffixRight %suffixRight.5 109 12 23 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 111 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_stop" ]
+        %i.6 = local;
+        symbol [ i %i.6 111 12 13 ];
+        %tmp.15 = 0;
+        lputv %i.6 %tmp.15;
+        symbol [ i %i.6 111 12 13 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 112 8 ]
+        while @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_8_148_8_while_test @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_8_148_8_while_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_8_148_8_while_test:
+        %tmp.16 = lgetv %i.6;
+        symbol [ i %tmp.16 112 15 16 ];
+        symbol [ MetalsLib %tmp.18 112 19 28 ];
+        %tmp.18 = getv ? :MetalsLib;
+        symbol [ COUNT %tmp.19 112 29 34 ];
+        %tmp.19 = getv %tmp.18 :COUNT;
+        %tmp.20 = lt %tmp.16 %tmp.19;
+        bf %tmp.20 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_8_148_8_while_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_8_148_8_while_begin:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 113 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop" ]
+        %y.7 = local;
+        symbol [ y %y.7 113 16 17 ];
+        %tmp.21 = lgetv %top.1;
+        symbol [ top %tmp.21 113 20 23 ];
+        %tmp.22 = lgetv %i.6;
+        symbol [ i %tmp.22 113 26 27 ];
+        %tmp.23 = lgetv %rh.2;
+        symbol [ rh %tmp.23 113 30 32 ];
+        %tmp.24 = mul %tmp.22 %tmp.23;
+        %tmp.25 = add %tmp.21 %tmp.24;
+        lputv %y.7 %tmp.25;
+        symbol [ y %y.7 113 16 17 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 115 12 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_115_12_120_12_if_stmt:
+        %tmp.26 = lgetv %i.6;
+        symbol [ i %tmp.26 115 16 17 ];
+        symbol [ mIndex %tmp.28 115 21 27 ];
+        %tmp.28 = getv ? :mIndex;
+        %tmp.29 = eq %tmp.26 %tmp.28;
+        bf %tmp.29 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_115_12_120_12_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_115_12_120_12_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_115_29_120_12_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 116 16 ]
+        %tmp.30 = lgetv %dc;
+        symbol [ dc %tmp.30 116 16 18 ];
+        symbol [ setColor %tmp.31 116 19 27 ];
+        %tmp.31 = getv function %tmp.30 :setColor;
+        symbol [ Graphics %tmp.32 116 28 36 ];
+        %tmp.32 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.33 116 37 50 ];
+        %tmp.33 = getv %tmp.32 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.34 116 52 60 ];
+        %tmp.34 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.35 116 61 78 ];
+        %tmp.35 = getv %tmp.34 :COLOR_TRANSPARENT;
+        invoke %tmp.30 %tmp.31(%tmp.33, %tmp.35);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 117 16 ]
+        %tmp.36 = lgetv %dc;
+        symbol [ dc %tmp.36 117 16 18 ];
+        symbol [ fillRectangle %tmp.37 117 19 32 ];
+        %tmp.37 = getv function %tmp.36 :fillRectangle;
+        %tmp.38 = 40;
+        %tmp.39 = lgetv %y.7;
+        symbol [ y %tmp.39 117 37 38 ];
+        %tmp.40 = 3;
+        %tmp.41 = add %tmp.39 %tmp.40;
+        %tmp.42 = 180;
+        %tmp.43 = lgetv %rh.2;
+        symbol [ rh %tmp.43 117 49 51 ];
+        %tmp.44 = 6;
+        %tmp.45 = sub %tmp.43 %tmp.44;
+        invoke %tmp.36 %tmp.37(%tmp.38, %tmp.41, %tmp.42, %tmp.45);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 118 16 ]
+        %tmp.46 = lgetv %dc;
+        symbol [ dc %tmp.46 118 16 18 ];
+        symbol [ setColor %tmp.47 118 19 27 ];
+        %tmp.47 = getv function %tmp.46 :setColor;
+        symbol [ Graphics %tmp.48 118 28 36 ];
+        %tmp.48 = getm $.Toybox.Graphics;
+        symbol [ COLOR_ORANGE %tmp.49 118 37 49 ];
+        %tmp.49 = getv %tmp.48 :COLOR_ORANGE;
+        symbol [ Graphics %tmp.50 118 51 59 ];
+        %tmp.50 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.51 118 60 77 ];
+        %tmp.51 = getv %tmp.50 :COLOR_TRANSPARENT;
+        invoke %tmp.46 %tmp.47(%tmp.49, %tmp.51);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 119 16 ]
+        %tmp.52 = lgetv %dc;
+        symbol [ dc %tmp.52 119 16 18 ];
+        symbol [ fillRectangle %tmp.53 119 19 32 ];
+        %tmp.53 = getv function %tmp.52 :fillRectangle;
+        %tmp.54 = 40;
+        %tmp.55 = lgetv %y.7;
+        symbol [ y %tmp.55 119 37 38 ];
+        %tmp.56 = 3;
+        %tmp.57 = add %tmp.55 %tmp.56;
+        %tmp.58 = 3;
+        %tmp.59 = lgetv %rh.2;
+        symbol [ rh %tmp.59 119 47 49 ];
+        %tmp.60 = 6;
+        %tmp.61 = sub %tmp.59 %tmp.60;
+        invoke %tmp.52 %tmp.53(%tmp.54, %tmp.57, %tmp.58, %tmp.61);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_115_29_120_12_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_115_12_120_12_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_115_12_120_12_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 122 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop" ]
+        %nameColor.8 = local;
+        symbol [ nameColor %nameColor.8 122 16 25 ];
+        symbol [ Graphics %tmp.62 122 28 36 ];
+        %tmp.62 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.63 122 37 50 ];
+        %tmp.63 = getv %tmp.62 :COLOR_LT_GRAY;
+        lputv %nameColor.8 %tmp.63;
+        symbol [ nameColor %nameColor.8 122 16 25 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 123 12 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_123_12_123_65_if_stmt:
+        %tmp.64 = lgetv %i.6;
+        symbol [ i %tmp.64 123 16 17 ];
+        symbol [ mIndex %tmp.66 123 21 27 ];
+        %tmp.66 = getv ? :mIndex;
+        %tmp.67 = eq %tmp.64 %tmp.66;
+        bf %tmp.67 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_123_12_123_65_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_123_12_123_65_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_123_29_123_65_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 123 31 ]
+        symbol [ Graphics %tmp.68 123 43 51 ];
+        %tmp.68 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.69 123 52 63 ];
+        %tmp.69 = getv %tmp.68 :COLOR_WHITE;
+        lputv %nameColor.8 %tmp.69;
+        symbol [ nameColor %nameColor.8 123 31 40 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_123_29_123_65_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_123_12_123_65_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_123_12_123_65_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 124 12 ]
+        %tmp.70 = lgetv %dc;
+        symbol [ dc %tmp.70 124 12 14 ];
+        symbol [ setColor %tmp.71 124 15 23 ];
+        %tmp.71 = getv function %tmp.70 :setColor;
+        %tmp.72 = lgetv %nameColor.8;
+        symbol [ nameColor %tmp.72 124 24 33 ];
+        symbol [ Graphics %tmp.73 124 35 43 ];
+        %tmp.73 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.74 124 44 61 ];
+        %tmp.74 = getv %tmp.73 :COLOR_TRANSPARENT;
+        invoke %tmp.70 %tmp.71(%tmp.72, %tmp.74);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 125 12 ]
+        %tmp.75 = lgetv %dc;
+        symbol [ dc %tmp.75 125 12 14 ];
+        symbol [ drawText %tmp.76 125 15 23 ];
+        %tmp.76 = getv function %tmp.75 :drawText;
+        %tmp.77 = lgetv %left.3;
+        symbol [ left %tmp.77 125 24 28 ];
+        %tmp.78 = lgetv %y.7;
+        symbol [ y %tmp.78 125 30 31 ];
+        %tmp.79 = 9;
+        %tmp.80 = add %tmp.78 %tmp.79;
+        symbol [ Graphics %tmp.81 125 37 45 ];
+        %tmp.81 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.82 125 46 56 ];
+        %tmp.82 = getv %tmp.81 :FONT_SMALL;
+        symbol [ MetalsLib %tmp.84 125 58 67 ];
+        %tmp.84 = getv ? :MetalsLib;
+        symbol [ code %tmp.85 125 68 72 ];
+        %tmp.85 = getv function %tmp.84 :code;
+        %tmp.86 = lgetv %i.6;
+        symbol [ i %tmp.86 125 73 74 ];
+        %tmp.87 = invoke %tmp.84 %tmp.85(%tmp.86);
+        symbol [ Graphics %tmp.88 125 77 85 ];
+        %tmp.88 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.89 125 86 103 ];
+        %tmp.89 = getv %tmp.88 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.75 %tmp.76(%tmp.77, %tmp.80, %tmp.82, %tmp.87, %tmp.89);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 127 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop" ]
+        %usd.9 = local;
+        symbol [ usd %usd.9 127 16 19 ];
+        symbol [ MetalsLib %tmp.91 127 22 31 ];
+        %tmp.91 = getv ? :MetalsLib;
+        symbol [ usdPriceOf %tmp.92 127 32 42 ];
+        %tmp.92 = getv function %tmp.91 :usdPriceOf;
+        %tmp.93 = lgetv %prices;
+        symbol [ prices %tmp.93 127 43 49 ];
+        %tmp.94 = lgetv %i.6;
+        symbol [ i %tmp.94 127 51 52 ];
+        %tmp.95 = invoke %tmp.91 %tmp.92(%tmp.93, %tmp.94);
+        lputv %usd.9 %tmp.95;
+        symbol [ usd %usd.9 127 16 19 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 128 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop" ]
+        %val.10 = local;
+        symbol [ val %val.10 128 16 19 ];
+        symbol [ MetalsLib %tmp.97 128 22 31 ];
+        %tmp.97 = getv ? :MetalsLib;
+        symbol [ displayValue %tmp.98 128 32 44 ];
+        %tmp.98 = getv function %tmp.97 :displayValue;
+        %tmp.99 = lgetv %i.6;
+        symbol [ i %tmp.99 128 45 46 ];
+        %tmp.100 = lgetv %usd.9;
+        symbol [ usd %tmp.100 128 48 51 ];
+        %tmp.101 = lgetv %fx;
+        symbol [ fx %tmp.101 128 53 55 ];
+        %tmp.102 = lgetv %unit;
+        symbol [ unit %tmp.102 128 57 61 ];
+        %tmp.103 = invoke %tmp.97 %tmp.98(%tmp.99, %tmp.100, %tmp.101, %tmp.102);
+        lputv %val.10 %tmp.103;
+        symbol [ val %val.10 128 16 19 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 129 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop" ]
+        %text.11 = local;
+        symbol [ text %text.11 129 16 20 ];
+        symbol [ MetalsLib %tmp.105 129 23 32 ];
+        %tmp.105 = getv ? :MetalsLib;
+        symbol [ displayText %tmp.106 129 33 44 ];
+        %tmp.106 = getv function %tmp.105 :displayText;
+        %tmp.107 = lgetv %i.6;
+        symbol [ i %tmp.107 129 45 46 ];
+        %tmp.108 = lgetv %val.10;
+        symbol [ val %tmp.108 129 48 51 ];
+        %tmp.109 = lgetv %unit;
+        symbol [ unit %tmp.109 129 53 57 ];
+        %tmp.110 = invoke %tmp.105 %tmp.106(%tmp.107, %tmp.108, %tmp.109);
+        lputv %text.11 %tmp.110;
+        symbol [ text %text.11 129 16 20 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 130 12 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_12_130_114_if_stmt:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_16_130_52_begin:
+        symbol [ MetalsLib %tmp.112 130 16 25 ];
+        %tmp.112 = getv ? :MetalsLib;
+        symbol [ isPoundBased %tmp.113 130 26 38 ];
+        %tmp.113 = getv function %tmp.112 :isPoundBased;
+        %tmp.114 = lgetv %i.6;
+        symbol [ i %tmp.114 130 39 40 ];
+        %tmp.115 = invoke %tmp.112 %tmp.113(%tmp.114);
+        bf %tmp.115 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_12_130_114_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_45_130_52_true:
+        %tmp.116 = lgetv %val.10;
+        symbol [ val %tmp.116 130 45 48 ];
+        %tmp.117 = 10000.0;
+        %tmp.118 = gte %tmp.116 %tmp.117;
+        push %tmp.118;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_45_130_52_end:
+        %tmp.119 = phi [%tmp.115 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_16_130_52_begin] [%tmp.118 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_45_130_52_true] [%tmp.119 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_45_130_52_end];
+        bf %tmp.119 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_12_130_114_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_12_130_114_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_61_130_114_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 130 63 ]
+        symbol [ MetalsLib %tmp.121 130 70 79 ];
+        %tmp.121 = getv ? :MetalsLib;
+        symbol [ displayTextCompact %tmp.122 130 80 98 ];
+        %tmp.122 = getv function %tmp.121 :displayTextCompact;
+        %tmp.123 = lgetv %i.6;
+        symbol [ i %tmp.123 130 99 100 ];
+        %tmp.124 = lgetv %val.10;
+        symbol [ val %tmp.124 130 102 105 ];
+        %tmp.125 = lgetv %unit;
+        symbol [ unit %tmp.125 130 107 111 ];
+        %tmp.126 = invoke %tmp.121 %tmp.122(%tmp.123, %tmp.124, %tmp.125);
+        lputv %text.11 %tmp.126;
+        symbol [ text %text.11 130 63 67 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_61_130_114_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_12_130_114_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_130_12_130_114_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 132 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop" ]
+        %yPrice.12 = local;
+        symbol [ yPrice %yPrice.12 132 16 22 ];
+        %tmp.127 = lgetv %y.7;
+        symbol [ y %tmp.127 132 25 26 ];
+        %tmp.128 = 5;
+        %tmp.129 = add %tmp.127 %tmp.128;
+        lputv %yPrice.12 %tmp.129;
+        symbol [ yPrice %yPrice.12 132 16 22 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 133 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop" ]
+        %priceFont.13 = local;
+        symbol [ priceFont %priceFont.13 133 16 25 ];
+        symbol [ Graphics %tmp.130 133 28 36 ];
+        %tmp.130 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.131 133 37 48 ];
+        %tmp.131 = getv %tmp.130 :FONT_MEDIUM;
+        lputv %priceFont.13 %tmp.131;
+        symbol [ priceFont %priceFont.13 133 16 25 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 134 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop" ]
+        %priceRight.14 = local;
+        symbol [ priceRight %priceRight.14 134 16 26 ];
+        %tmp.132 = lgetv %right.4;
+        symbol [ right %tmp.132 134 29 34 ];
+        lputv %priceRight.14 %tmp.132;
+        symbol [ priceRight %priceRight.14 134 16 26 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 137 12 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_12_142_12_if_stmt:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_16_137_51_begin:
+        symbol [ MetalsLib %tmp.134 137 16 25 ];
+        %tmp.134 = getv ? :MetalsLib;
+        symbol [ isPoundBased %tmp.135 137 26 38 ];
+        %tmp.135 = getv function %tmp.134 :isPoundBased;
+        %tmp.136 = lgetv %i.6;
+        symbol [ i %tmp.136 137 39 40 ];
+        %tmp.137 = invoke %tmp.134 %tmp.135(%tmp.136);
+        bf %tmp.137 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_12_142_12_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_45_137_51_true:
+        %tmp.138 = lgetv %val.10;
+        symbol [ val %tmp.138 137 45 48 ];
+        %tmp.139 = 0.0;
+        %tmp.140 = gt %tmp.138 %tmp.139;
+        push %tmp.140;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_45_137_51_end:
+        %tmp.141 = phi [%tmp.137 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_16_137_51_begin] [%tmp.140 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_45_137_51_true] [%tmp.141 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_45_137_51_end];
+        bf %tmp.141 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_12_142_12_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_12_142_12_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_56_142_12_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 138 16 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_56_142_12_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_56_142_12_stop" ]
+        %suf.15 = local;
+        symbol [ suf %suf.15 138 20 23 ];
+        symbol [ MetalText %tmp.143 138 26 35 ];
+        %tmp.143 = getv ? :MetalText;
+        symbol [ shortUnit %tmp.144 138 36 45 ];
+        %tmp.144 = getv function %tmp.143 :shortUnit;
+        %tmp.145 = lgetv %i.6;
+        symbol [ i %tmp.145 138 46 47 ];
+        %tmp.146 = lgetv %unit;
+        symbol [ unit %tmp.146 138 49 53 ];
+        %tmp.147 = invoke %tmp.143 %tmp.144(%tmp.145, %tmp.146);
+        lputv %suf.15 %tmp.147;
+        symbol [ suf %suf.15 138 20 23 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 139 16 ]
+        %tmp.148 = lgetv %dc;
+        symbol [ dc %tmp.148 139 16 18 ];
+        symbol [ setColor %tmp.149 139 19 27 ];
+        %tmp.149 = getv function %tmp.148 :setColor;
+        symbol [ Graphics %tmp.150 139 28 36 ];
+        %tmp.150 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.151 139 37 50 ];
+        %tmp.151 = getv %tmp.150 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.152 139 52 60 ];
+        %tmp.152 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.153 139 61 78 ];
+        %tmp.153 = getv %tmp.152 :COLOR_TRANSPARENT;
+        invoke %tmp.148 %tmp.149(%tmp.151, %tmp.153);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 140 16 ]
+        %tmp.154 = lgetv %dc;
+        symbol [ dc %tmp.154 140 16 18 ];
+        symbol [ drawText %tmp.155 140 19 27 ];
+        %tmp.155 = getv function %tmp.154 :drawText;
+        %tmp.156 = lgetv %suffixRight.5;
+        symbol [ suffixRight %tmp.156 140 28 39 ];
+        %tmp.157 = lgetv %y.7;
+        symbol [ y %tmp.157 140 41 42 ];
+        %tmp.158 = 17;
+        %tmp.159 = add %tmp.157 %tmp.158;
+        symbol [ Graphics %tmp.160 140 49 57 ];
+        %tmp.160 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.161 140 58 68 ];
+        %tmp.161 = getv %tmp.160 :FONT_XTINY;
+        %tmp.162 = lgetv %suf.15;
+        symbol [ suf %tmp.162 140 70 73 ];
+        symbol [ Graphics %tmp.163 140 75 83 ];
+        %tmp.163 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_RIGHT %tmp.164 140 84 102 ];
+        %tmp.164 = getv %tmp.163 :TEXT_JUSTIFY_RIGHT;
+        invoke %tmp.154 %tmp.155(%tmp.156, %tmp.159, %tmp.161, %tmp.162, %tmp.164);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 141 16 ]
+        %tmp.165 = lgetv %right.4;
+        symbol [ right %tmp.165 141 29 34 ];
+        %tmp.166 = 6;
+        %tmp.167 = sub %tmp.165 %tmp.166;
+        lputv %priceRight.14 %tmp.167;
+        symbol [ priceRight %priceRight.14 141 16 26 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_56_142_12_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_12_142_12_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_137_12_142_12_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 144 12 ]
+        %tmp.168 = lgetv %dc;
+        symbol [ dc %tmp.168 144 12 14 ];
+        symbol [ setColor %tmp.169 144 15 23 ];
+        %tmp.169 = getv function %tmp.168 :setColor;
+        symbol [ Graphics %tmp.170 144 24 32 ];
+        %tmp.170 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.171 144 33 44 ];
+        %tmp.171 = getv %tmp.170 :COLOR_WHITE;
+        symbol [ Graphics %tmp.172 144 46 54 ];
+        %tmp.172 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.173 144 55 72 ];
+        %tmp.173 = getv %tmp.172 :COLOR_TRANSPARENT;
+        invoke %tmp.168 %tmp.169(%tmp.171, %tmp.173);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 145 12 ]
+        %tmp.174 = lgetv %dc;
+        symbol [ dc %tmp.174 145 12 14 ];
+        symbol [ drawText %tmp.175 145 15 23 ];
+        %tmp.175 = getv function %tmp.174 :drawText;
+        %tmp.176 = lgetv %priceRight.14;
+        symbol [ priceRight %tmp.176 145 24 34 ];
+        %tmp.177 = lgetv %yPrice.12;
+        symbol [ yPrice %tmp.177 145 36 42 ];
+        %tmp.178 = lgetv %priceFont.13;
+        symbol [ priceFont %tmp.178 145 44 53 ];
+        %tmp.179 = lgetv %text.11;
+        symbol [ text %tmp.179 145 55 59 ];
+        symbol [ Graphics %tmp.180 145 61 69 ];
+        %tmp.180 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_RIGHT %tmp.181 145 70 88 ];
+        %tmp.181 = getv %tmp.180 :TEXT_JUSTIFY_RIGHT;
+        invoke %tmp.174 %tmp.175(%tmp.176, %tmp.177, %tmp.178, %tmp.179, %tmp.181);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 147 12 ]
+        %tmp.182 = lgetv %i.6;
+        symbol [ i %tmp.182 147 12 13 ];
+        %tmp.183 = 1;
+        %tmp.184 = add %tmp.182 %tmp.183;
+        lputv %i.6 %tmp.184;
+        symbol [ i %i.6 147 12 13 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_36_148_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_8_148_8_while_test;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_112_8_148_8_while_end:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_104_66_149_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 151; @symbol_functiondef = [drawStatus,151,21,31]; @symbol_param<0> = [dc,151,32,34]; @symbol_param<1> = [w,151,36,37]; @symbol_param<2> = [h,151,39,40]; ]
+    private
+    function drawStatus(dc, w, h) as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_151_50_179_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 153 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_151_50_179_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_151_50_179_4_stop" ]
+        %note.1 = local;
+        symbol [ note %note.1 153 12 16 ];
+        symbol [ PriceStore %tmp.2 153 19 29 ];
+        %tmp.2 = getv ? :PriceStore;
+        symbol [ noteText %tmp.3 153 30 38 ];
+        %tmp.3 = getv function %tmp.2 :noteText;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        lputv %note.1 %tmp.4;
+        symbol [ note %note.1 153 12 16 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 154 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_8_165_8_if_stmt:
+        %tmp.5 = lgetv %note.1;
+        symbol [ note %tmp.5 154 12 16 ];
+        symbol [ length %tmp.6 154 17 23 ];
+        %tmp.6 = getv function %tmp.5 :length;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        %tmp.8 = 0;
+        %tmp.9 = gt %tmp.7 %tmp.8;
+        bf %tmp.9 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_8_165_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_8_165_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_31_165_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 155 12 ]
+        %tmp.10 = lgetv %dc;
+        symbol [ dc %tmp.10 155 12 14 ];
+        symbol [ setColor %tmp.11 155 15 23 ];
+        %tmp.11 = getv function %tmp.10 :setColor;
+        symbol [ Graphics %tmp.12 155 24 32 ];
+        %tmp.12 = getm $.Toybox.Graphics;
+        symbol [ COLOR_ORANGE %tmp.13 155 33 45 ];
+        %tmp.13 = getv %tmp.12 :COLOR_ORANGE;
+        symbol [ Graphics %tmp.14 155 47 55 ];
+        %tmp.14 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.15 155 56 73 ];
+        %tmp.15 = getv %tmp.14 :COLOR_TRANSPARENT;
+        invoke %tmp.10 %tmp.11(%tmp.13, %tmp.15);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 156 12 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_31_165_8_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_31_165_8_stop" ]
+        %cut.2 = local;
+        symbol [ cut %cut.2 156 16 19 ];
+        %tmp.16 = lgetv %note.1;
+        symbol [ note %tmp.16 156 22 26 ];
+        lputv %cut.2 %tmp.16;
+        symbol [ cut %cut.2 156 16 19 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 157 12 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_157_12_157_67_if_stmt:
+        %tmp.17 = lgetv %note.1;
+        symbol [ note %tmp.17 157 16 20 ];
+        symbol [ length %tmp.18 157 21 27 ];
+        %tmp.18 = getv function %tmp.17 :length;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = 26;
+        %tmp.21 = gt %tmp.19 %tmp.20;
+        bf %tmp.21 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_157_12_157_67_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_157_12_157_67_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_157_36_157_67_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 157 38 ]
+        %tmp.22 = lgetv %note.1;
+        symbol [ note %tmp.22 157 44 48 ];
+        symbol [ substring %tmp.23 157 49 58 ];
+        %tmp.23 = getv function %tmp.22 :substring;
+        %tmp.24 = 0;
+        %tmp.25 = 26;
+        %tmp.26 = invoke %tmp.22 %tmp.23(%tmp.24, %tmp.25);
+        lputv %cut.2 %tmp.26;
+        symbol [ cut %cut.2 157 38 41 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_157_36_157_67_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_157_12_157_67_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_157_12_157_67_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 158 12 ]
+        %tmp.27 = lgetv %dc;
+        symbol [ dc %tmp.27 158 12 14 ];
+        symbol [ drawText %tmp.28 158 15 23 ];
+        %tmp.28 = getv function %tmp.27 :drawText;
+        %tmp.29 = lgetv %w;
+        symbol [ w %tmp.29 158 24 25 ];
+        %tmp.30 = 2;
+        %tmp.31 = div %tmp.29 %tmp.30;
+        %tmp.32 = lgetv %h;
+        symbol [ h %tmp.32 158 31 32 ];
+        %tmp.33 = 40;
+        %tmp.34 = sub %tmp.32 %tmp.33;
+        symbol [ Graphics %tmp.35 158 39 47 ];
+        %tmp.35 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.36 158 48 58 ];
+        %tmp.36 = getv %tmp.35 :FONT_XTINY;
+        %tmp.37 = lgetv %cut.2;
+        symbol [ cut %tmp.37 158 60 63 ];
+        symbol [ Graphics %tmp.38 158 65 73 ];
+        %tmp.38 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.39 158 74 93 ];
+        %tmp.39 = getv %tmp.38 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.27 %tmp.28(%tmp.31, %tmp.34, %tmp.36, %tmp.37, %tmp.39);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 159 12 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_12_163_12_if_stmt:
+        %tmp.40 = lgetv %note.1;
+        symbol [ note %tmp.40 159 16 20 ];
+        symbol [ length %tmp.41 159 21 27 ];
+        %tmp.41 = getv function %tmp.40 :length;
+        %tmp.42 = invoke %tmp.40 %tmp.41();
+        %tmp.43 = 26;
+        %tmp.44 = gt %tmp.42 %tmp.43;
+        bf %tmp.44 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_12_163_12_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_12_163_12_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_36_163_12_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 160 16 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_36_163_12_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_36_163_12_stop" ]
+        %rest.3 = local;
+        symbol [ rest %rest.3 160 20 24 ];
+        %tmp.45 = lgetv %note.1;
+        symbol [ note %tmp.45 160 27 31 ];
+        symbol [ substring %tmp.46 160 32 41 ];
+        %tmp.46 = getv function %tmp.45 :substring;
+        %tmp.47 = 26;
+        %tmp.48 = lgetv %note.1;
+        symbol [ note %tmp.48 160 46 50 ];
+        symbol [ length %tmp.49 160 51 57 ];
+        %tmp.49 = getv function %tmp.48 :length;
+        %tmp.50 = invoke %tmp.48 %tmp.49();
+        %tmp.51 = invoke %tmp.45 %tmp.46(%tmp.47, %tmp.50);
+        lputv %rest.3 %tmp.51;
+        symbol [ rest %rest.3 160 20 24 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 161 16 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_161_16_161_72_if_stmt:
+        %tmp.52 = lgetv %rest.3;
+        symbol [ rest %tmp.52 161 20 24 ];
+        symbol [ length %tmp.53 161 25 31 ];
+        %tmp.53 = getv function %tmp.52 :length;
+        %tmp.54 = invoke %tmp.52 %tmp.53();
+        %tmp.55 = 26;
+        %tmp.56 = gt %tmp.54 %tmp.55;
+        bf %tmp.56 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_161_16_161_72_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_161_16_161_72_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_161_40_161_72_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 161 42 ]
+        %tmp.57 = lgetv %rest.3;
+        symbol [ rest %tmp.57 161 49 53 ];
+        symbol [ substring %tmp.58 161 54 63 ];
+        %tmp.58 = getv function %tmp.57 :substring;
+        %tmp.59 = 0;
+        %tmp.60 = 26;
+        %tmp.61 = invoke %tmp.57 %tmp.58(%tmp.59, %tmp.60);
+        lputv %rest.3 %tmp.61;
+        symbol [ rest %rest.3 161 42 46 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_161_40_161_72_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_161_16_161_72_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_161_16_161_72_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 162 16 ]
+        %tmp.62 = lgetv %dc;
+        symbol [ dc %tmp.62 162 16 18 ];
+        symbol [ drawText %tmp.63 162 19 27 ];
+        %tmp.63 = getv function %tmp.62 :drawText;
+        %tmp.64 = lgetv %w;
+        symbol [ w %tmp.64 162 28 29 ];
+        %tmp.65 = 2;
+        %tmp.66 = div %tmp.64 %tmp.65;
+        %tmp.67 = lgetv %h;
+        symbol [ h %tmp.67 162 35 36 ];
+        %tmp.68 = 26;
+        %tmp.69 = sub %tmp.67 %tmp.68;
+        symbol [ Graphics %tmp.70 162 43 51 ];
+        %tmp.70 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.71 162 52 62 ];
+        %tmp.71 = getv %tmp.70 :FONT_XTINY;
+        %tmp.72 = lgetv %rest.3;
+        symbol [ rest %tmp.72 162 64 68 ];
+        symbol [ Graphics %tmp.73 162 70 78 ];
+        %tmp.73 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.74 162 79 98 ];
+        %tmp.74 = getv %tmp.73 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.62 %tmp.63(%tmp.66, %tmp.69, %tmp.71, %tmp.72, %tmp.74);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_36_163_12_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_12_163_12_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_159_12_163_12_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 164 12 ]
+        ret ?;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_31_165_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_8_165_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_154_8_165_8_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 167 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_151_50_179_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_151_50_179_4_stop" ]
+        %status.4 = local;
+        symbol [ status %status.4 167 12 18 ];
+        %tmp.75 = "";
+        lputv %status.4 %tmp.75;
+        symbol [ status %status.4 167 12 18 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 168 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_151_50_179_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_151_50_179_4_stop" ]
+        %statusColor.5 = local;
+        symbol [ statusColor %statusColor.5 168 12 23 ];
+        symbol [ Graphics %tmp.76 168 26 34 ];
+        %tmp.76 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.77 168 35 48 ];
+        %tmp.77 = getv %tmp.76 :COLOR_LT_GRAY;
+        lputv %statusColor.5 %tmp.77;
+        symbol [ statusColor %statusColor.5 168 12 23 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 169 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_169_8_174_8_if_stmt:
+        symbol [ mFeed %tmp.79 169 12 17 ];
+        %tmp.79 = getv ? :mFeed;
+        symbol [ isRunning %tmp.80 169 18 27 ];
+        %tmp.80 = getv function %tmp.79 :isRunning;
+        %tmp.81 = invoke %tmp.79 %tmp.80();
+        bf %tmp.81 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_169_8_174_8_if_false;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_169_8_174_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_169_31_171_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 170 12 ]
+        symbol [ MetalText %tmp.83 170 21 30 ];
+        %tmp.83 = getv ? :MetalText;
+        symbol [ text %tmp.84 170 31 35 ];
+        %tmp.84 = getv function %tmp.83 :text;
+        symbol [ Rez %tmp.86 170 36 39 ];
+        %tmp.86 = getv ? :Rez;
+        symbol [ Strings %tmp.87 170 40 47 ];
+        %tmp.87 = getv %tmp.86 :Strings;
+        symbol [ Sync %tmp.88 170 48 52 ];
+        %tmp.88 = getv %tmp.87 :Sync;
+        %tmp.89 = invoke %tmp.83 %tmp.84(%tmp.88);
+        lputv %status.4 %tmp.89;
+        symbol [ status %status.4 170 12 18 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_169_31_171_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_169_8_174_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_169_8_174_8_if_false:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 171 15 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_171_15_174_8_if_stmt:
+        symbol [ mFeed %tmp.91 171 19 24 ];
+        %tmp.91 = getv ? :mFeed;
+        symbol [ hasFailed %tmp.92 171 25 34 ];
+        %tmp.92 = getv function %tmp.91 :hasFailed;
+        %tmp.93 = invoke %tmp.91 %tmp.92();
+        bf %tmp.93 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_171_15_174_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_171_15_174_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_171_38_174_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 172 12 ]
+        symbol [ MetalText %tmp.95 172 21 30 ];
+        %tmp.95 = getv ? :MetalText;
+        symbol [ text %tmp.96 172 31 35 ];
+        %tmp.96 = getv function %tmp.95 :text;
+        symbol [ Rez %tmp.98 172 36 39 ];
+        %tmp.98 = getv ? :Rez;
+        symbol [ Strings %tmp.99 172 40 47 ];
+        %tmp.99 = getv %tmp.98 :Strings;
+        symbol [ Failed %tmp.100 172 48 54 ];
+        %tmp.100 = getv %tmp.99 :Failed;
+        %tmp.101 = invoke %tmp.95 %tmp.96(%tmp.100);
+        lputv %status.4 %tmp.101;
+        symbol [ status %status.4 172 12 18 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 173 12 ]
+        symbol [ Graphics %tmp.102 173 26 34 ];
+        %tmp.102 = getm $.Toybox.Graphics;
+        symbol [ COLOR_ORANGE %tmp.103 173 35 47 ];
+        %tmp.103 = getv %tmp.102 :COLOR_ORANGE;
+        lputv %statusColor.5 %tmp.103;
+        symbol [ statusColor %statusColor.5 173 12 23 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_171_38_174_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_171_15_174_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_171_15_174_8_if_end:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_169_8_174_8_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 175 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_175_8_178_8_if_stmt:
+        %tmp.104 = lgetv %status.4;
+        symbol [ status %tmp.104 175 12 18 ];
+        symbol [ length %tmp.105 175 19 25 ];
+        %tmp.105 = getv function %tmp.104 :length;
+        %tmp.106 = invoke %tmp.104 %tmp.105();
+        %tmp.107 = 0;
+        %tmp.108 = gt %tmp.106 %tmp.107;
+        bf %tmp.108 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_175_8_178_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_175_8_178_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_175_33_178_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 176 12 ]
+        %tmp.109 = lgetv %dc;
+        symbol [ dc %tmp.109 176 12 14 ];
+        symbol [ setColor %tmp.110 176 15 23 ];
+        %tmp.110 = getv function %tmp.109 :setColor;
+        %tmp.111 = lgetv %statusColor.5;
+        symbol [ statusColor %tmp.111 176 24 35 ];
+        symbol [ Graphics %tmp.112 176 37 45 ];
+        %tmp.112 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.113 176 46 63 ];
+        %tmp.113 = getv %tmp.112 :COLOR_TRANSPARENT;
+        invoke %tmp.109 %tmp.110(%tmp.111, %tmp.113);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 177 12 ]
+        %tmp.114 = lgetv %dc;
+        symbol [ dc %tmp.114 177 12 14 ];
+        symbol [ drawText %tmp.115 177 15 23 ];
+        %tmp.115 = getv function %tmp.114 :drawText;
+        %tmp.116 = lgetv %w;
+        symbol [ w %tmp.116 177 24 25 ];
+        %tmp.117 = 2;
+        %tmp.118 = div %tmp.116 %tmp.117;
+        %tmp.119 = lgetv %h;
+        symbol [ h %tmp.119 177 31 32 ];
+        %tmp.120 = 26;
+        %tmp.121 = sub %tmp.119 %tmp.120;
+        symbol [ Graphics %tmp.122 177 39 47 ];
+        %tmp.122 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.123 177 48 58 ];
+        %tmp.123 = getv %tmp.122 :FONT_XTINY;
+        %tmp.124 = lgetv %status.4;
+        symbol [ status %tmp.124 177 60 66 ];
+        symbol [ Graphics %tmp.125 177 68 76 ];
+        %tmp.125 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.126 177 77 96 ];
+        %tmp.126 = getv %tmp.125 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.114 %tmp.115(%tmp.118, %tmp.121, %tmp.123, %tmp.124, %tmp.126);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_175_33_178_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_175_8_178_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_175_8_178_8_if_end:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_151_50_179_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 181; @symbol_functiondef = [moveSelection,181,20,33]; @symbol_param<0> = [delta,181,34,39]; @symbol_param<0>_type<0> = [Lang,181,43,47]; @symbol_param<0>_type<1> = [Number,181,48,54]; ]
+    public
+    function moveSelection(delta as Lang.Number) as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_181_64_187_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 182 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_181_64_187_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_181_64_187_4_stop" ]
+        %idx.1 = local;
+        symbol [ idx %idx.1 182 12 15 ];
+        symbol [ mIndex %tmp.2 182 18 24 ];
+        %tmp.2 = getv ? :mIndex;
+        %tmp.3 = lgetv %delta;
+        symbol [ delta %tmp.3 182 27 32 ];
+        %tmp.4 = add %tmp.2 %tmp.3;
+        lputv %idx.1 %tmp.4;
+        symbol [ idx %idx.1 182 12 15 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 183 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_183_8_183_32_if_stmt:
+        %tmp.5 = lgetv %idx.1;
+        symbol [ idx %tmp.5 183 12 15 ];
+        %tmp.6 = 0;
+        %tmp.7 = lt %tmp.5 %tmp.6;
+        bf %tmp.7 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_183_8_183_32_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_183_8_183_32_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_183_21_183_32_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 183 23 ]
+        %tmp.8 = 0;
+        lputv %idx.1 %tmp.8;
+        symbol [ idx %idx.1 183 23 26 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_183_21_183_32_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_183_8_183_32_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_183_8_183_32_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 184 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_184_8_184_68_if_stmt:
+        %tmp.9 = lgetv %idx.1;
+        symbol [ idx %tmp.9 184 12 15 ];
+        symbol [ MetalsLib %tmp.11 184 18 27 ];
+        %tmp.11 = getv ? :MetalsLib;
+        symbol [ COUNT %tmp.12 184 28 33 ];
+        %tmp.12 = getv %tmp.11 :COUNT;
+        %tmp.13 = 1;
+        %tmp.14 = sub %tmp.12 %tmp.13;
+        %tmp.15 = gt %tmp.9 %tmp.14;
+        bf %tmp.15 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_184_8_184_68_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_184_8_184_68_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_184_39_184_68_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 184 41 ]
+        symbol [ MetalsLib %tmp.17 184 47 56 ];
+        %tmp.17 = getv ? :MetalsLib;
+        symbol [ COUNT %tmp.18 184 57 62 ];
+        %tmp.18 = getv %tmp.17 :COUNT;
+        %tmp.19 = 1;
+        %tmp.20 = sub %tmp.18 %tmp.19;
+        lputv %idx.1 %tmp.20;
+        symbol [ idx %idx.1 184 41 44 ];
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_184_39_184_68_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_184_8_184_68_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_184_8_184_68_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 185 8 ]
+        %tmp.21 = lgetv %idx.1;
+        symbol [ idx %tmp.21 185 17 20 ];
+        symbol [ mIndex ? 185 8 14 ];
+        putv self :mIndex %tmp.21;
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 186 8 ]
+        symbol [ WatchUi %tmp.22 186 8 15 ];
+        %tmp.22 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.23 186 16 29 ];
+        %tmp.23 = getv function %tmp.22 :requestUpdate;
+        invoke %tmp.22 %tmp.23();
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_181_64_187_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 189; @symbol_functiondef = [tapAt,189,20,25]; @symbol_param<0> = [x,189,26,27]; @symbol_param<0>_type<0> = [Lang,189,31,35]; @symbol_param<0>_type<1> = [Number,189,36,42]; @symbol_param<1> = [y,189,44,45]; @symbol_param<1>_type<0> = [Lang,189,49,53]; @symbol_param<1>_type<1> = [Number,189,54,60]; @symbol_return<0> = [Lang,189,65,69]; @symbol_return<1> = [Boolean,189,70,77]; ]
+    public
+    function tapAt(x as Lang.Number, y as Lang.Number) as Lang.Boolean {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_189_78_200_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 190 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_189_78_200_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_189_78_200_4_stop" ]
+        %top.1 = local;
+        symbol [ top %top.1 190 12 15 ];
+        %tmp.1 = self;
+        symbol [ rowTop %tmp.2 190 18 24 ];
+        %tmp.2 = getv function %tmp.1 :rowTop;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %top.1 %tmp.3;
+        symbol [ top %top.1 190 12 15 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 191 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_189_78_200_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_189_78_200_4_stop" ]
+        %rh.2 = local;
+        symbol [ rh %rh.2 191 12 14 ];
+        %tmp.4 = self;
+        symbol [ rowHeight %tmp.5 191 17 26 ];
+        %tmp.5 = getv function %tmp.4 :rowHeight;
+        symbol [ mHeight %tmp.7 191 27 34 ];
+        %tmp.7 = getv ? :mHeight;
+        %tmp.8 = invoke %tmp.4 %tmp.5(%tmp.7);
+        lputv %rh.2 %tmp.8;
+        symbol [ rh %rh.2 191 12 14 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 192 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_192_8_192_37_if_stmt:
+        %tmp.9 = lgetv %y;
+        symbol [ y %tmp.9 192 12 13 ];
+        %tmp.10 = lgetv %top.1;
+        symbol [ top %tmp.10 192 16 19 ];
+        %tmp.11 = lt %tmp.9 %tmp.10;
+        bf %tmp.11 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_192_8_192_37_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_192_8_192_37_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_192_21_192_37_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 192 23 ]
+        %tmp.12 = false;
+        ret %tmp.12;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_192_21_192_37_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_192_8_192_37_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_192_8_192_37_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 193 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_189_78_200_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_189_78_200_4_stop" ]
+        %idx.3 = local;
+        symbol [ idx %idx.3 193 12 15 ];
+        %tmp.13 = lgetv %y;
+        symbol [ y %tmp.13 193 19 20 ];
+        %tmp.14 = lgetv %top.1;
+        symbol [ top %tmp.14 193 23 26 ];
+        %tmp.15 = sub %tmp.13 %tmp.14;
+        %tmp.16 = lgetv %rh.2;
+        symbol [ rh %tmp.16 193 30 32 ];
+        %tmp.17 = div %tmp.15 %tmp.16;
+        lputv %idx.3 %tmp.17;
+        symbol [ idx %idx.3 193 12 15 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 194 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_8_198_8_if_stmt:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_12_194_40_begin:
+        %tmp.18 = lgetv %idx.3;
+        symbol [ idx %tmp.18 194 12 15 ];
+        %tmp.19 = 0;
+        %tmp.20 = gte %tmp.18 %tmp.19;
+        bf %tmp.20 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_8_198_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_24_194_40_true:
+        %tmp.21 = lgetv %idx.3;
+        symbol [ idx %tmp.21 194 24 27 ];
+        symbol [ MetalsLib %tmp.23 194 30 39 ];
+        %tmp.23 = getv ? :MetalsLib;
+        symbol [ COUNT %tmp.24 194 40 45 ];
+        %tmp.24 = getv %tmp.23 :COUNT;
+        %tmp.25 = lt %tmp.21 %tmp.24;
+        push %tmp.25;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_24_194_40_end:
+        %tmp.26 = phi [%tmp.20 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_12_194_40_begin] [%tmp.25 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_24_194_40_true] [%tmp.26 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_24_194_40_end];
+        bf %tmp.26 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_8_198_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_8_198_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_47_198_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 195 12 ]
+        %tmp.27 = lgetv %idx.3;
+        symbol [ idx %tmp.27 195 21 24 ];
+        symbol [ mIndex ? 195 12 18 ];
+        putv self :mIndex %tmp.27;
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 196 12 ]
+        %tmp.28 = self;
+        symbol [ openSelected %tmp.29 196 12 24 ];
+        %tmp.29 = getv function %tmp.28 :openSelected;
+        invoke %tmp.28 %tmp.29();
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 197 12 ]
+        %tmp.30 = true;
+        ret %tmp.30;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_47_198_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_8_198_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_194_8_198_8_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 199 8 ]
+        %tmp.31 = false;
+        ret %tmp.31;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_189_78_200_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 202; @symbol_functiondef = [openSelected,202,20,32]; ]
+    public
+    function openSelected() as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_202_43_205_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 203 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_202_43_205_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_202_43_205_4_stop" ]
+        %view.1 = local;
+        symbol [ view %view.1 203 12 16 ];
+        symbol [ MetalsDetailView %tmp.4 203 23 39 ];
+        %tmp.4 = getv ? :MetalsDetailView;
+        symbol [ mIndex %tmp.6 203 40 46 ];
+        %tmp.6 = getv ? :mIndex;
+        %tmp.1 = newc %tmp.4 (%tmp.6);
+        lputv %view.1 %tmp.1;
+        symbol [ view %view.1 203 12 16 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 204 8 ]
+        symbol [ WatchUi %tmp.7 204 8 15 ];
+        %tmp.7 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.8 204 16 24 ];
+        %tmp.8 = getv function %tmp.7 :pushView;
+        %tmp.9 = lgetv %view.1;
+        symbol [ view %tmp.9 204 25 29 ];
+        symbol [ MetalsDetailDelegate %tmp.13 204 35 55 ];
+        %tmp.13 = getv ? :MetalsDetailDelegate;
+        %tmp.14 = lgetv %view.1;
+        symbol [ view %tmp.14 204 56 60 ];
+        %tmp.10 = newc %tmp.13 (%tmp.14);
+        symbol [ WatchUi %tmp.15 204 63 70 ];
+        %tmp.15 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.16 204 71 81 ];
+        %tmp.16 = getv %tmp.15 :SLIDE_LEFT;
+        invoke %tmp.7 %tmp.8(%tmp.9, %tmp.10, %tmp.16);
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_202_43_205_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 207; @symbol_functiondef = [refresh,207,20,27]; ]
+    public
+    function refresh() as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_207_38_211_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 208 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_208_8_208_41_if_stmt:
+        symbol [ mFeed %tmp.2 208 12 17 ];
+        %tmp.2 = getv ? :mFeed;
+        symbol [ isRunning %tmp.3 208 18 27 ];
+        %tmp.3 = getv function %tmp.2 :isRunning;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        bf %tmp.4 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_208_8_208_41_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_208_8_208_41_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_208_31_208_41_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 208 33 ]
+        ret ?;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_208_31_208_41_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_208_8_208_41_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_208_8_208_41_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 209 8 ]
+        symbol [ mFeed %tmp.6 209 8 13 ];
+        %tmp.6 = getv ? :mFeed;
+        symbol [ fetch %tmp.7 209 14 19 ];
+        %tmp.7 = getv function %tmp.6 :fetch;
+        invoke %tmp.6 %tmp.7();
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 210 8 ]
+        symbol [ WatchUi %tmp.8 210 8 15 ];
+        %tmp.8 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.9 210 16 29 ];
+        %tmp.9 = getv function %tmp.8 :requestUpdate;
+        invoke %tmp.8 %tmp.9();
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_207_38_211_4_stop:
+    }
+}
+[ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 214; @symbol_classdef = [MetalsDelegate,214,6,20]; @symbol_extends<0> = [WatchUi,214,29,36]; @symbol_extends<1> = [BehaviorDelegate,214,37,53]; ]
+class MetalsDelegate extends WatchUi.BehaviorDelegate {
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 214; ]
+    <init> {
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 214; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 216; @position = 16; @symbol_vardef = [mView,216,16,21]; @symbol_type<0> = [MetalsView,216,25,35]; ]
+    private
+    var mView as MetalsView;
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 218; @symbol_functiondef = [initialize,218,20,30]; @symbol_param<0> = [view,218,31,35]; @symbol_param<0>_type<0> = [MetalsView,218,39,49]; ]
+    public
+    function initialize(view as MetalsView) as Void {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_218_51_221_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 219 8 ]
+        symbol [ BehaviorDelegate %tmp.2 219 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 219 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 220 8 ]
+        %tmp.4 = lgetv %view;
+        symbol [ view %tmp.4 220 16 20 ];
+        symbol [ mView ? 220 8 13 ];
+        putv self :mView %tmp.4;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_218_51_221_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 223; @symbol_functiondef = [onNext,223,20,26]; @symbol_return<0> = [Lang,223,32,36]; @symbol_return<1> = [Boolean,223,37,44]; ]
+    public
+    function onNext() as Lang.Boolean {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_223_45_226_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 224 8 ]
+        symbol [ mView %tmp.2 224 8 13 ];
+        %tmp.2 = getv ? :mView;
+        symbol [ moveSelection %tmp.3 224 14 27 ];
+        %tmp.3 = getv function %tmp.2 :moveSelection;
+        %tmp.4 = 1;
+        invoke %tmp.2 %tmp.3(%tmp.4);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 225 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_223_45_226_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 228; @symbol_functiondef = [onPrevious,228,20,30]; @symbol_return<0> = [Lang,228,36,40]; @symbol_return<1> = [Boolean,228,41,48]; ]
+    public
+    function onPrevious() as Lang.Boolean {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_228_49_231_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 229 8 ]
+        symbol [ mView %tmp.2 229 8 13 ];
+        %tmp.2 = getv ? :mView;
+        symbol [ moveSelection %tmp.3 229 14 27 ];
+        %tmp.3 = getv function %tmp.2 :moveSelection;
+        %tmp.4 = -1;
+        invoke %tmp.2 %tmp.3(%tmp.4);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 230 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_228_49_231_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 235; @symbol_functiondef = [onKey,235,20,25]; @symbol_param<0> = [evt,235,26,29]; @symbol_param<0>_type<0> = [WatchUi,235,33,40]; @symbol_param<0>_type<1> = [KeyEvent,235,41,49]; @symbol_return<0> = [Lang,235,54,58]; @symbol_return<1> = [Boolean,235,59,66]; ]
+    public
+    function onKey(evt as WatchUi.KeyEvent) as Lang.Boolean {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_235_67_246_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 236 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_235_67_246_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_235_67_246_4_stop" ]
+        %key.1 = local;
+        symbol [ key %key.1 236 12 15 ];
+        %tmp.1 = lgetv %evt;
+        symbol [ evt %tmp.1 236 18 21 ];
+        symbol [ getKey %tmp.2 236 22 28 ];
+        %tmp.2 = getv function %tmp.1 :getKey;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %key.1 %tmp.3;
+        symbol [ key %key.1 236 12 15 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 237 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_237_8_240_8_if_stmt:
+        %tmp.4 = lgetv %key.1;
+        symbol [ key %tmp.4 237 12 15 ];
+        symbol [ WatchUi %tmp.5 237 19 26 ];
+        %tmp.5 = getm $.Toybox.WatchUi;
+        symbol [ KEY_UP %tmp.6 237 27 33 ];
+        %tmp.6 = getv %tmp.5 :KEY_UP;
+        %tmp.7 = eq %tmp.4 %tmp.6;
+        bf %tmp.7 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_237_8_240_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_237_8_240_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_237_35_240_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 238 12 ]
+        symbol [ mView %tmp.9 238 12 17 ];
+        %tmp.9 = getv ? :mView;
+        symbol [ moveSelection %tmp.10 238 18 31 ];
+        %tmp.10 = getv function %tmp.9 :moveSelection;
+        %tmp.11 = -1;
+        invoke %tmp.9 %tmp.10(%tmp.11);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 239 12 ]
+        %tmp.12 = true;
+        ret %tmp.12;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_237_35_240_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_237_8_240_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_237_8_240_8_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 241 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_241_8_244_8_if_stmt:
+        %tmp.13 = lgetv %key.1;
+        symbol [ key %tmp.13 241 12 15 ];
+        symbol [ WatchUi %tmp.14 241 19 26 ];
+        %tmp.14 = getm $.Toybox.WatchUi;
+        symbol [ KEY_DOWN %tmp.15 241 27 35 ];
+        %tmp.15 = getv %tmp.14 :KEY_DOWN;
+        %tmp.16 = eq %tmp.13 %tmp.15;
+        bf %tmp.16 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_241_8_244_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_241_8_244_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_241_37_244_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 242 12 ]
+        symbol [ mView %tmp.18 242 12 17 ];
+        %tmp.18 = getv ? :mView;
+        symbol [ moveSelection %tmp.19 242 18 31 ];
+        %tmp.19 = getv function %tmp.18 :moveSelection;
+        %tmp.20 = 1;
+        invoke %tmp.18 %tmp.19(%tmp.20);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 243 12 ]
+        %tmp.21 = true;
+        ret %tmp.21;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_241_37_244_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_241_8_244_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_241_8_244_8_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 245 8 ]
+        %tmp.22 = false;
+        ret %tmp.22;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_235_67_246_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 249; @symbol_functiondef = [onSwipe,249,20,27]; @symbol_param<0> = [evt,249,28,31]; @symbol_param<0>_type<0> = [WatchUi,249,35,42]; @symbol_param<0>_type<1> = [SwipeEvent,249,43,53]; @symbol_return<0> = [Lang,249,58,62]; @symbol_return<1> = [Boolean,249,63,70]; ]
+    public
+    function onSwipe(evt as WatchUi.SwipeEvent) as Lang.Boolean {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_249_71_260_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 250 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_249_71_260_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_249_71_260_4_stop" ]
+        %dir.1 = local;
+        symbol [ dir %dir.1 250 12 15 ];
+        %tmp.1 = lgetv %evt;
+        symbol [ evt %tmp.1 250 18 21 ];
+        symbol [ getDirection %tmp.2 250 22 34 ];
+        %tmp.2 = getv function %tmp.1 :getDirection;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %dir.1 %tmp.3;
+        symbol [ dir %dir.1 250 12 15 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 251 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_251_8_254_8_if_stmt:
+        %tmp.4 = lgetv %dir.1;
+        symbol [ dir %tmp.4 251 12 15 ];
+        symbol [ WatchUi %tmp.5 251 19 26 ];
+        %tmp.5 = getm $.Toybox.WatchUi;
+        symbol [ SWIPE_DOWN %tmp.6 251 27 37 ];
+        %tmp.6 = getv %tmp.5 :SWIPE_DOWN;
+        %tmp.7 = eq %tmp.4 %tmp.6;
+        bf %tmp.7 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_251_8_254_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_251_8_254_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_251_39_254_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 252 12 ]
+        symbol [ mView %tmp.9 252 12 17 ];
+        %tmp.9 = getv ? :mView;
+        symbol [ moveSelection %tmp.10 252 18 31 ];
+        %tmp.10 = getv function %tmp.9 :moveSelection;
+        %tmp.11 = 1;
+        invoke %tmp.9 %tmp.10(%tmp.11);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 253 12 ]
+        %tmp.12 = true;
+        ret %tmp.12;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_251_39_254_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_251_8_254_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_251_8_254_8_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 255 8 ]
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_255_8_258_8_if_stmt:
+        %tmp.13 = lgetv %dir.1;
+        symbol [ dir %tmp.13 255 12 15 ];
+        symbol [ WatchUi %tmp.14 255 19 26 ];
+        %tmp.14 = getm $.Toybox.WatchUi;
+        symbol [ SWIPE_UP %tmp.15 255 27 35 ];
+        %tmp.15 = getv %tmp.14 :SWIPE_UP;
+        %tmp.16 = eq %tmp.13 %tmp.15;
+        bf %tmp.16 @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_255_8_258_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_255_8_258_8_if_true:
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_255_37_258_8_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 256 12 ]
+        symbol [ mView %tmp.18 256 12 17 ];
+        %tmp.18 = getv ? :mView;
+        symbol [ moveSelection %tmp.19 256 18 31 ];
+        %tmp.19 = getv function %tmp.18 :moveSelection;
+        %tmp.20 = -1;
+        invoke %tmp.18 %tmp.19(%tmp.20);
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 257 12 ]
+        %tmp.21 = true;
+        ret %tmp.21;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_255_37_258_8_stop:
+        goto @C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_255_8_258_8_if_end;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_255_8_258_8_if_end:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 259 8 ]
+        %tmp.22 = false;
+        ret %tmp.22;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_249_71_260_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 262; @symbol_functiondef = [onSelect,262,20,28]; @symbol_return<0> = [Lang,262,34,38]; @symbol_return<1> = [Boolean,262,39,46]; ]
+    public
+    function onSelect() as Lang.Boolean {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_262_47_265_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 263 8 ]
+        symbol [ mView %tmp.2 263 8 13 ];
+        %tmp.2 = getv ? :mView;
+        symbol [ openSelected %tmp.3 263 14 26 ];
+        %tmp.3 = getv function %tmp.2 :openSelected;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 264 8 ]
+        %tmp.4 = true;
+        ret %tmp.4;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_262_47_265_4_stop:
+    }
+    [ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 267; @symbol_functiondef = [onTap,267,20,25]; @symbol_param<0> = [evt,267,26,29]; @symbol_param<0>_type<0> = [WatchUi,267,33,40]; @symbol_param<0>_type<1> = [ClickEvent,267,41,51]; @symbol_return<0> = [Lang,267,56,60]; @symbol_return<1> = [Boolean,267,61,68]; ]
+    public
+    function onTap(evt as WatchUi.ClickEvent) as Lang.Boolean {
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_267_69_270_4_start:
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 268 8 ]
+        [ "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_267_69_270_4_start" "C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_267_69_270_4_stop" ]
+        %coords.1 = local;
+        symbol [ coords %coords.1 268 12 18 ];
+        %tmp.1 = lgetv %evt;
+        symbol [ evt %tmp.1 268 21 24 ];
+        symbol [ getCoordinates %tmp.2 268 25 39 ];
+        %tmp.2 = getv function %tmp.1 :getCoordinates;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %coords.1 %tmp.3;
+        symbol [ coords %coords.1 268 12 18 ];
+[ "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc" 269 8 ]
+        symbol [ mView %tmp.5 269 15 20 ];
+        %tmp.5 = getv ? :mView;
+        symbol [ tapAt %tmp.6 269 21 26 ];
+        %tmp.6 = getv function %tmp.5 :tapAt;
+        %tmp.7 = lgetv %coords.1;
+        symbol [ coords %tmp.7 269 27 33 ];
+        %tmp.8 = 0;
+        %tmp.9 = agetv %tmp.7 %tmp.8;
+        %tmp.10 = lgetv %coords.1;
+        symbol [ coords %tmp.10 269 38 44 ];
+        %tmp.11 = 1;
+        %tmp.12 = agetv %tmp.10 %tmp.11;
+        %tmp.13 = invoke %tmp.5 %tmp.6(%tmp.9, %tmp.12);
+        ret %tmp.13;
+C__Users_wolfa_Desktop_PreciousMetals_source_MetalsView_mc_267_69_270_4_stop:
+    }
+}
+[ @file = "C:\Users\wolfa\Desktop\PreciousMetals\source\MetalsView.mc"; @line = 1; ]
+<init> {
+}

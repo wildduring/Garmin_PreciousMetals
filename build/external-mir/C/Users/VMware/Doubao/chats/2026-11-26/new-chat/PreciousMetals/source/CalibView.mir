@@ -1,0 +1,224 @@
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [WatchUi,3,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 6; @symbol_classdef = [CalibView,6,6,15]; @symbol_extends<0> = [WatchUi,6,24,31]; @symbol_extends<1> = [View,6,32,36]; ]
+class CalibView extends WatchUi.View {
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 8; @symbol_functiondef = [initialize,8,20,30]; ]
+    public
+    function initialize() as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_CalibView_mc_8_33_10_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 9 8 ]
+        symbol [ View %tmp.2 9 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 9 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_CalibView_mc_8_33_10_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 12; @symbol_functiondef = [onUpdate,12,20,28]; @symbol_param<0> = [dc,12,29,31]; @symbol_param<0>_type<0> = [Graphics,12,35,43]; @symbol_param<0>_type<1> = [Dc,12,44,46]; ]
+    public
+    function onUpdate(dc as Graphics.Dc) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_CalibView_mc_12_56_24_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 13 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 13 8 10 ];
+        symbol [ setColor %tmp.2 13 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 13 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.4 13 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_BLACK;
+        symbol [ Graphics %tmp.5 13 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 13 51 62 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 14 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 14 8 10 ];
+        symbol [ clear %tmp.8 14 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 16 8 ]
+        %tmp.9 = self;
+        symbol [ drawOne %tmp.10 16 8 15 ];
+        %tmp.10 = getv function %tmp.9 :drawOne;
+        %tmp.11 = lgetv %dc;
+        symbol [ dc %tmp.11 16 16 18 ];
+        %tmp.12 = 12;
+        symbol [ Graphics %tmp.13 16 24 32 ];
+        %tmp.13 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.14 16 33 43 ];
+        %tmp.14 = getv %tmp.13 :FONT_XTINY;
+        %tmp.15 = "金Ag12.3";
+        invoke %tmp.9 %tmp.10(%tmp.11, %tmp.12, %tmp.14, %tmp.15);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 17 8 ]
+        %tmp.16 = self;
+        symbol [ drawOne %tmp.17 17 8 15 ];
+        %tmp.17 = getv function %tmp.16 :drawOne;
+        %tmp.18 = lgetv %dc;
+        symbol [ dc %tmp.18 17 16 18 ];
+        %tmp.19 = 42;
+        symbol [ Graphics %tmp.20 17 24 32 ];
+        %tmp.20 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.21 17 33 42 ];
+        %tmp.21 = getv %tmp.20 :FONT_TINY;
+        %tmp.22 = "金Ag12.3";
+        invoke %tmp.16 %tmp.17(%tmp.18, %tmp.19, %tmp.21, %tmp.22);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 18 8 ]
+        %tmp.23 = self;
+        symbol [ drawOne %tmp.24 18 8 15 ];
+        %tmp.24 = getv function %tmp.23 :drawOne;
+        %tmp.25 = lgetv %dc;
+        symbol [ dc %tmp.25 18 16 18 ];
+        %tmp.26 = 72;
+        symbol [ Graphics %tmp.27 18 24 32 ];
+        %tmp.27 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.28 18 33 43 ];
+        %tmp.28 = getv %tmp.27 :FONT_SMALL;
+        %tmp.29 = "金Ag12.3";
+        invoke %tmp.23 %tmp.24(%tmp.25, %tmp.26, %tmp.28, %tmp.29);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 19 8 ]
+        %tmp.30 = self;
+        symbol [ drawOne %tmp.31 19 8 15 ];
+        %tmp.31 = getv function %tmp.30 :drawOne;
+        %tmp.32 = lgetv %dc;
+        symbol [ dc %tmp.32 19 16 18 ];
+        %tmp.33 = 102;
+        symbol [ Graphics %tmp.34 19 25 33 ];
+        %tmp.34 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.35 19 34 45 ];
+        %tmp.35 = getv %tmp.34 :FONT_MEDIUM;
+        %tmp.36 = "金Ag12.3";
+        invoke %tmp.30 %tmp.31(%tmp.32, %tmp.33, %tmp.35, %tmp.36);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 20 8 ]
+        %tmp.37 = self;
+        symbol [ drawOne %tmp.38 20 8 15 ];
+        %tmp.38 = getv function %tmp.37 :drawOne;
+        %tmp.39 = lgetv %dc;
+        symbol [ dc %tmp.39 20 16 18 ];
+        %tmp.40 = 132;
+        symbol [ Graphics %tmp.41 20 25 33 ];
+        %tmp.41 = getm $.Toybox.Graphics;
+        symbol [ FONT_NUMBER_MEDIUM %tmp.42 20 34 52 ];
+        %tmp.42 = getv %tmp.41 :FONT_NUMBER_MEDIUM;
+        %tmp.43 = "12.3";
+        invoke %tmp.37 %tmp.38(%tmp.39, %tmp.40, %tmp.42, %tmp.43);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 21 8 ]
+        %tmp.44 = self;
+        symbol [ drawOne %tmp.45 21 8 15 ];
+        %tmp.45 = getv function %tmp.44 :drawOne;
+        %tmp.46 = lgetv %dc;
+        symbol [ dc %tmp.46 21 16 18 ];
+        %tmp.47 = 162;
+        symbol [ Graphics %tmp.48 21 25 33 ];
+        %tmp.48 = getm $.Toybox.Graphics;
+        symbol [ FONT_GLANCE_NUMBER %tmp.49 21 34 52 ];
+        %tmp.49 = getv %tmp.48 :FONT_GLANCE_NUMBER;
+        %tmp.50 = "12.3";
+        invoke %tmp.44 %tmp.45(%tmp.46, %tmp.47, %tmp.49, %tmp.50);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 22 8 ]
+        %tmp.51 = self;
+        symbol [ drawOne %tmp.52 22 8 15 ];
+        %tmp.52 = getv function %tmp.51 :drawOne;
+        %tmp.53 = lgetv %dc;
+        symbol [ dc %tmp.53 22 16 18 ];
+        %tmp.54 = 192;
+        symbol [ Graphics %tmp.55 22 25 33 ];
+        %tmp.55 = getm $.Toybox.Graphics;
+        symbol [ FONT_LARGE %tmp.56 22 34 44 ];
+        %tmp.56 = getv %tmp.55 :FONT_LARGE;
+        %tmp.57 = "12.3";
+        invoke %tmp.51 %tmp.52(%tmp.53, %tmp.54, %tmp.56, %tmp.57);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 23 8 ]
+        %tmp.58 = self;
+        symbol [ drawOne %tmp.59 23 8 15 ];
+        %tmp.59 = getv function %tmp.58 :drawOne;
+        %tmp.60 = lgetv %dc;
+        symbol [ dc %tmp.60 23 16 18 ];
+        %tmp.61 = 222;
+        symbol [ Graphics %tmp.62 23 25 33 ];
+        %tmp.62 = getm $.Toybox.Graphics;
+        symbol [ FONT_NUMBER_HOT %tmp.63 23 34 49 ];
+        %tmp.63 = getv %tmp.62 :FONT_NUMBER_HOT;
+        %tmp.64 = "12.3";
+        invoke %tmp.58 %tmp.59(%tmp.60, %tmp.61, %tmp.63, %tmp.64);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_CalibView_mc_12_56_24_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 26; @symbol_functiondef = [drawOne,26,21,28]; @symbol_param<0> = [dc,26,29,31]; @symbol_param<1> = [y,26,33,34]; @symbol_param<1>_type<0> = [Lang,26,38,42]; @symbol_param<1>_type<1> = [Number,26,43,49]; @symbol_param<2> = [font,26,51,55]; @symbol_param<3> = [sample,26,57,63]; @symbol_param<3>_type<0> = [Lang,26,67,71]; @symbol_param<3>_type<1> = [String,26,72,78]; ]
+    private
+    function drawOne(dc, y as Lang.Number, font, sample as Lang.String) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_CalibView_mc_26_88_31_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 27 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 27 8 10 ];
+        symbol [ setColor %tmp.2 27 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 27 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.4 27 29 42 ];
+        %tmp.4 = getv %tmp.3 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.5 27 44 52 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.6 27 53 70 ];
+        %tmp.6 = getv %tmp.5 :COLOR_TRANSPARENT;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 28 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 28 8 10 ];
+        symbol [ drawLine %tmp.8 28 11 19 ];
+        %tmp.8 = getv function %tmp.7 :drawLine;
+        %tmp.9 = 0;
+        %tmp.10 = lgetv %y;
+        symbol [ y %tmp.10 28 23 24 ];
+        %tmp.11 = 46;
+        %tmp.12 = lgetv %y;
+        symbol [ y %tmp.12 28 30 31 ];
+        invoke %tmp.7 %tmp.8(%tmp.9, %tmp.10, %tmp.11, %tmp.12);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 29 8 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 29 8 10 ];
+        symbol [ setColor %tmp.14 29 11 19 ];
+        %tmp.14 = getv function %tmp.13 :setColor;
+        symbol [ Graphics %tmp.15 29 20 28 ];
+        %tmp.15 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.16 29 29 40 ];
+        %tmp.16 = getv %tmp.15 :COLOR_WHITE;
+        symbol [ Graphics %tmp.17 29 42 50 ];
+        %tmp.17 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.18 29 51 68 ];
+        %tmp.18 = getv %tmp.17 :COLOR_TRANSPARENT;
+        invoke %tmp.13 %tmp.14(%tmp.16, %tmp.18);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc" 30 8 ]
+        %tmp.19 = lgetv %dc;
+        symbol [ dc %tmp.19 30 8 10 ];
+        symbol [ drawText %tmp.20 30 11 19 ];
+        %tmp.20 = getv function %tmp.19 :drawText;
+        %tmp.21 = 52;
+        %tmp.22 = lgetv %y;
+        symbol [ y %tmp.22 30 24 25 ];
+        %tmp.23 = lgetv %font;
+        symbol [ font %tmp.23 30 27 31 ];
+        %tmp.24 = lgetv %sample;
+        symbol [ sample %tmp.24 30 33 39 ];
+        symbol [ Graphics %tmp.25 30 41 49 ];
+        %tmp.25 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.26 30 50 67 ];
+        %tmp.26 = getv %tmp.25 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.19 %tmp.20(%tmp.21, %tmp.22, %tmp.23, %tmp.24, %tmp.26);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_CalibView_mc_26_88_31_4_stop:
+    }
+}
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\CalibView.mc"; @line = 1; ]
+<init> {
+}

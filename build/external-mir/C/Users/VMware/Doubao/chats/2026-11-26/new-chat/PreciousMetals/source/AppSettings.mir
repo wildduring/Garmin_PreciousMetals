@@ -1,0 +1,106 @@
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; @symbol_importdef<2> = [Properties,1,26,36]; ]
+import Toybox.Application.Properties;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 6; background = true; glance = true; @symbol_moduledef = [AppSettings,6,7,18]; ]
+module AppSettings {
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 8; @position = 10; @symbol_constdef = [DEFAULT_GLANCE_METAL,8,10,30]; ]
+    const DEFAULT_GLANCE_METAL = 0;
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 9; @position = 10; @symbol_constdef = [DEFAULT_UNIT,9,10,22]; ]
+    const DEFAULT_UNIT = 0;
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 10; @position = 10; @symbol_constdef = [DEFAULT_REFRESH_MINUTES,10,10,33]; ]
+    const DEFAULT_REFRESH_MINUTES = 60;
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 12; @symbol_functiondef = [numberProperty,12,13,27]; @symbol_param<0> = [key,12,28,31]; @symbol_param<0>_type<0> = [Lang,12,35,39]; @symbol_param<0>_type<1> = [String,12,40,46]; @symbol_param<1> = [fallback,12,48,56]; @symbol_param<1>_type<0> = [Lang,12,60,64]; @symbol_param<1>_type<1> = [Number,12,65,71]; @symbol_return<0> = [Lang,12,76,80]; @symbol_return<1> = [Number,12,81,87]; ]
+    function numberProperty(key as Lang.String, fallback as Lang.Number) as Lang.Number {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_12_88_16_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc" 13 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_12_88_16_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_12_88_16_4_stop" ]
+        %v.1 = local;
+        symbol [ v %v.1 13 12 13 ];
+        symbol [ Properties %tmp.1 13 16 26 ];
+        %tmp.1 = getm $.Toybox.Application.Properties;
+        symbol [ getValue %tmp.2 13 27 35 ];
+        %tmp.2 = getv function %tmp.1 :getValue;
+        %tmp.3 = lgetv %key;
+        symbol [ key %tmp.3 13 36 39 ];
+        %tmp.4 = invoke %tmp.1 %tmp.2(%tmp.3);
+        lputv %v.1 %tmp.4;
+        symbol [ v %v.1 13 12 13 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc" 14 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_14_8_14_65_if_stmt:
+        %tmp.5 = lgetv %v.1;
+        symbol [ v %tmp.5 14 12 13 ];
+        symbol [ Lang %tmp.6 14 25 29 ];
+        %tmp.6 = getm $.Toybox.Lang;
+        symbol [ Number %tmp.7 14 30 36 ];
+        %tmp.7 = getv %tmp.6 :Number;
+        %tmp.8 = isa %tmp.5 %tmp.7;
+        bf %tmp.8 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_14_8_14_65_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_14_8_14_65_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_14_38_14_65_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc" 14 40 ]
+        %tmp.9 = lgetv %v.1;
+        symbol [ v %tmp.9 14 47 48 ];
+        %tmp.10 = as %tmp.9 { (Lang.Number) };
+        %tmp.11 = as %tmp.10 Lang.Number;
+        symbol [ Lang %tmp.11 14 52 56 ];
+        symbol [ Number %tmp.11 14 57 63 ];
+        ret %tmp.11;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_14_38_14_65_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_14_8_14_65_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_14_8_14_65_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc" 15 8 ]
+        %tmp.12 = lgetv %fallback;
+        symbol [ fallback %tmp.12 15 15 23 ];
+        ret %tmp.12;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_12_88_16_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 19; @symbol_functiondef = [glanceMetal,19,13,24]; @symbol_return<0> = [Lang,19,30,34]; @symbol_return<1> = [Number,19,35,41]; ]
+    function glanceMetal() as Lang.Number {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_19_42_21_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc" 20 8 ]
+        %tmp.1 = self;
+        symbol [ numberProperty %tmp.2 20 15 29 ];
+        %tmp.2 = getv function %tmp.1 :numberProperty;
+        %tmp.3 = "glanceMetal";
+        symbol [ DEFAULT_GLANCE_METAL %tmp.5 20 45 65 ];
+        %tmp.5 = getv ? :DEFAULT_GLANCE_METAL;
+        %tmp.6 = invoke %tmp.1 %tmp.2(%tmp.3, %tmp.5);
+        ret %tmp.6;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_19_42_21_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 24; @symbol_functiondef = [unit,24,13,17]; @symbol_return<0> = [Lang,24,23,27]; @symbol_return<1> = [Number,24,28,34]; ]
+    function unit() as Lang.Number {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_24_35_26_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc" 25 8 ]
+        %tmp.1 = self;
+        symbol [ numberProperty %tmp.2 25 15 29 ];
+        %tmp.2 = getv function %tmp.1 :numberProperty;
+        %tmp.3 = "unit";
+        symbol [ DEFAULT_UNIT %tmp.5 25 38 50 ];
+        %tmp.5 = getv ? :DEFAULT_UNIT;
+        %tmp.6 = invoke %tmp.1 %tmp.2(%tmp.3, %tmp.5);
+        ret %tmp.6;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_24_35_26_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 29; @symbol_functiondef = [refreshMinutes,29,13,27]; @symbol_return<0> = [Lang,29,33,37]; @symbol_return<1> = [Number,29,38,44]; ]
+    function refreshMinutes() as Lang.Number {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_29_45_31_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc" 30 8 ]
+        %tmp.1 = self;
+        symbol [ numberProperty %tmp.2 30 15 29 ];
+        %tmp.2 = getv function %tmp.1 :numberProperty;
+        %tmp.3 = "refreshMinutes";
+        symbol [ DEFAULT_REFRESH_MINUTES %tmp.5 30 48 71 ];
+        %tmp.5 = getv ? :DEFAULT_REFRESH_MINUTES;
+        %tmp.6 = invoke %tmp.1 %tmp.2(%tmp.3, %tmp.5);
+        ret %tmp.6;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_AppSettings_mc_29_45_31_4_stop:
+    }
+}
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\AppSettings.mc"; @line = 1; ]
+<init> {
+}

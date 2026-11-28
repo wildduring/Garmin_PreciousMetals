@@ -1,0 +1,5 @@
+<properties>
+    <property id="glanceMetal" type="number">0</property>
+    <property id="unit" type="number">0</property>
+    <property id="refreshMinutes" type="number">60</property>
+</properties>

@@ -1,0 +1,904 @@
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [System,3,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 12; glance = true; @symbol_classdef = [MetalsGlanceView,12,6,22]; @symbol_extends<0> = [WatchUi,12,31,38]; @symbol_extends<1> = [GlanceView,12,39,49]; ]
+class MetalsGlanceView extends WatchUi.GlanceView {
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 12; ]
+    <init> {
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 12; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 14; @symbol_functiondef = [initialize,14,20,30]; ]
+    public
+    function initialize() as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_14_33_16_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 15 8 ]
+        symbol [ GlanceView %tmp.2 15 8 18 ];
+        %tmp.2 = getv ? :GlanceView;
+        symbol [ initialize %tmp.3 15 19 29 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_14_33_16_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 18; @symbol_functiondef = [onUpdate,18,20,28]; @symbol_param<0> = [dc,18,29,31]; @symbol_param<0>_type<0> = [Graphics,18,35,43]; @symbol_param<0>_type<1> = [Dc,18,44,46]; ]
+    public
+    function onUpdate(dc as Graphics.Dc) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_18_56_25_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 19 8 ]
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_beginTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_endTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_finally;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_beginTry:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_12_21_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 20 12 ]
+        %tmp.1 = self;
+        symbol [ render %tmp.2 20 12 18 ];
+        %tmp.2 = getv function %tmp.1 :render;
+        %tmp.3 = lgetv %dc;
+        symbol [ dc %tmp.3 20 19 21 ];
+        invoke %tmp.1 %tmp.2(%tmp.3);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_12_21_8_stop:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_endTry:
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_finally;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_catch:
+        %tmp.4 = exception;
+        push %tmp.4;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 21 10 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_catch" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_21_10_24_8_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 21 17 18 ];
+        %tmp.5 = dup %tmp.4;
+        lputv %e.1 %tmp.5;
+        symbol [ e %e.1 21 17 18 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_21_20_24_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 22 12 ]
+        symbol [ PriceStore %tmp.7 22 12 22 ];
+        %tmp.7 = getv ? :PriceStore;
+        symbol [ note %tmp.8 22 23 27 ];
+        %tmp.8 = getv function %tmp.7 :note;
+        %tmp.9 = "G ";
+        %tmp.10 = lgetv %e.1;
+        symbol [ e %tmp.10 22 35 36 ];
+        symbol [ toString %tmp.11 22 37 45 ];
+        %tmp.11 = getv function %tmp.10 :toString;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        %tmp.13 = add %tmp.9 %tmp.12;
+        invoke %tmp.7 %tmp.8(%tmp.13);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 23 12 ]
+        symbol [ System %tmp.14 23 12 18 ];
+        %tmp.14 = getm $.Toybox.System;
+        symbol [ println %tmp.15 23 19 26 ];
+        %tmp.15 = getv function %tmp.14 :println;
+        %tmp.16 = "glance failed: ";
+        %tmp.17 = lgetv %e.1;
+        symbol [ e %tmp.17 23 47 48 ];
+        symbol [ toString %tmp.18 23 49 57 ];
+        %tmp.18 = getv function %tmp.17 :toString;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = add %tmp.16 %tmp.19;
+        invoke %tmp.14 %tmp.15(%tmp.20);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_21_20_24_8_stop:
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_finally;
+        pop;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_21_10_24_8_end:
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_21_10_24_8_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_21_10_24_8_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_finally;
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_finally;
+        throw %tmp.4;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_finally:
+        jsrret;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_19_8_24_8_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_18_56_25_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 27; @symbol_functiondef = [render,27,21,27]; @symbol_param<0> = [dc,27,28,30]; @symbol_param<0>_type<0> = [Graphics,27,34,42]; @symbol_param<0>_type<1> = [Dc,27,43,45]; ]
+    private
+    function render(dc as Graphics.Dc) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 28 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %w.1 = local;
+        symbol [ w %w.1 28 12 13 ];
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 28 16 18 ];
+        symbol [ getWidth %tmp.2 28 19 27 ];
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %w.1 %tmp.3;
+        symbol [ w %w.1 28 12 13 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 29 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %h.2 = local;
+        symbol [ h %h.2 29 12 13 ];
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 29 16 18 ];
+        symbol [ getHeight %tmp.5 29 19 28 ];
+        %tmp.5 = getv function %tmp.4 :getHeight;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %h.2 %tmp.6;
+        symbol [ h %h.2 29 12 13 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 31 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 31 8 10 ];
+        symbol [ setColor %tmp.8 31 11 19 ];
+        %tmp.8 = getv function %tmp.7 :setColor;
+        symbol [ Graphics %tmp.9 31 20 28 ];
+        %tmp.9 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.10 31 29 40 ];
+        %tmp.10 = getv %tmp.9 :COLOR_BLACK;
+        symbol [ Graphics %tmp.11 31 42 50 ];
+        %tmp.11 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.12 31 51 62 ];
+        %tmp.12 = getv %tmp.11 :COLOR_BLACK;
+        invoke %tmp.7 %tmp.8(%tmp.10, %tmp.12);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 32 8 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 32 8 10 ];
+        symbol [ clear %tmp.14 32 11 16 ];
+        %tmp.14 = getv function %tmp.13 :clear;
+        invoke %tmp.13 %tmp.14();
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 34 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %idx.3 = local;
+        symbol [ idx %idx.3 34 12 15 ];
+        symbol [ AppSettings %tmp.16 34 18 29 ];
+        %tmp.16 = getv ? :AppSettings;
+        symbol [ glanceMetal %tmp.17 34 30 41 ];
+        %tmp.17 = getv function %tmp.16 :glanceMetal;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        lputv %idx.3 %tmp.18;
+        symbol [ idx %idx.3 34 12 15 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 35 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_8_35_58_if_stmt:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_12_35_40_begin:
+        %tmp.19 = lgetv %idx.3;
+        symbol [ idx %tmp.19 35 12 15 ];
+        %tmp.20 = 0;
+        %tmp.21 = lt %tmp.19 %tmp.20;
+        bt %tmp.21 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_8_35_58_if_true;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_23_35_40_false:
+        %tmp.22 = lgetv %idx.3;
+        symbol [ idx %tmp.22 35 23 26 ];
+        symbol [ MetalsLib %tmp.24 35 30 39 ];
+        %tmp.24 = getv ? :MetalsLib;
+        symbol [ COUNT %tmp.25 35 40 45 ];
+        %tmp.25 = getv %tmp.24 :COUNT;
+        %tmp.26 = gte %tmp.22 %tmp.25;
+        push %tmp.26;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_23_35_40_end:
+        %tmp.27 = phi [%tmp.21 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_12_35_40_begin] [%tmp.26 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_23_35_40_false] [%tmp.27 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_23_35_40_end];
+        bf %tmp.27 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_8_35_58_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_8_35_58_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_47_35_58_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 35 49 ]
+        %tmp.28 = 0;
+        lputv %idx.3 %tmp.28;
+        symbol [ idx %idx.3 35 49 52 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_47_35_58_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_8_35_58_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_35_8_35_58_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 36 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %unit.4 = local;
+        symbol [ unit %unit.4 36 12 16 ];
+        symbol [ AppSettings %tmp.30 36 19 30 ];
+        %tmp.30 = getv ? :AppSettings;
+        symbol [ unit %tmp.31 36 31 35 ];
+        %tmp.31 = getv function %tmp.30 :unit;
+        %tmp.32 = invoke %tmp.30 %tmp.31();
+        lputv %unit.4 %tmp.32;
+        symbol [ unit %unit.4 36 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 38 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %prices.5 = local;
+        symbol [ prices %prices.5 38 12 18 ];
+        symbol [ PriceStore %tmp.34 38 21 31 ];
+        %tmp.34 = getv ? :PriceStore;
+        symbol [ prices %tmp.35 38 32 38 ];
+        %tmp.35 = getv function %tmp.34 :prices;
+        %tmp.36 = invoke %tmp.34 %tmp.35();
+        lputv %prices.5 %tmp.36;
+        symbol [ prices %prices.5 38 12 18 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 39 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %base.6 = local;
+        symbol [ base %base.6 39 12 16 ];
+        symbol [ PriceStore %tmp.38 39 19 29 ];
+        %tmp.38 = getv ? :PriceStore;
+        symbol [ baseline %tmp.39 39 30 38 ];
+        %tmp.39 = getv function %tmp.38 :baseline;
+        %tmp.40 = invoke %tmp.38 %tmp.39();
+        lputv %base.6 %tmp.40;
+        symbol [ base %base.6 39 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 40 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %fx.7 = local;
+        symbol [ fx %fx.7 40 12 14 ];
+        symbol [ PriceStore %tmp.42 40 17 27 ];
+        %tmp.42 = getv ? :PriceStore;
+        symbol [ fx %tmp.43 40 28 30 ];
+        %tmp.43 = getv function %tmp.42 :fx;
+        %tmp.44 = invoke %tmp.42 %tmp.43();
+        lputv %fx.7 %tmp.44;
+        symbol [ fx %fx.7 40 12 14 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 41 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %updated.8 = local;
+        symbol [ updated %updated.8 41 12 19 ];
+        symbol [ PriceStore %tmp.46 41 22 32 ];
+        %tmp.46 = getv ? :PriceStore;
+        symbol [ updatedAt %tmp.47 41 33 42 ];
+        %tmp.47 = getv function %tmp.46 :updatedAt;
+        %tmp.48 = invoke %tmp.46 %tmp.47();
+        lputv %updated.8 %tmp.48;
+        symbol [ updated %updated.8 41 12 19 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 43 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %usd.9 = local;
+        symbol [ usd %usd.9 43 12 15 ];
+        symbol [ MetalsLib %tmp.50 43 18 27 ];
+        %tmp.50 = getv ? :MetalsLib;
+        symbol [ usdPriceOf %tmp.51 43 28 38 ];
+        %tmp.51 = getv function %tmp.50 :usdPriceOf;
+        %tmp.52 = lgetv %prices.5;
+        symbol [ prices %tmp.52 43 39 45 ];
+        %tmp.53 = lgetv %idx.3;
+        symbol [ idx %tmp.53 43 47 50 ];
+        %tmp.54 = invoke %tmp.50 %tmp.51(%tmp.52, %tmp.53);
+        lputv %usd.9 %tmp.54;
+        symbol [ usd %usd.9 43 12 15 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 44 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %val.10 = local;
+        symbol [ val %val.10 44 12 15 ];
+        symbol [ MetalsLib %tmp.56 44 18 27 ];
+        %tmp.56 = getv ? :MetalsLib;
+        symbol [ displayValue %tmp.57 44 28 40 ];
+        %tmp.57 = getv function %tmp.56 :displayValue;
+        %tmp.58 = lgetv %idx.3;
+        symbol [ idx %tmp.58 44 41 44 ];
+        %tmp.59 = lgetv %usd.9;
+        symbol [ usd %tmp.59 44 46 49 ];
+        %tmp.60 = lgetv %fx.7;
+        symbol [ fx %tmp.60 44 51 53 ];
+        %tmp.61 = lgetv %unit.4;
+        symbol [ unit %tmp.61 44 55 59 ];
+        %tmp.62 = invoke %tmp.56 %tmp.57(%tmp.58, %tmp.59, %tmp.60, %tmp.61);
+        lputv %val.10 %tmp.62;
+        symbol [ val %val.10 44 12 15 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 45 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %text.11 = local;
+        symbol [ text %text.11 45 12 16 ];
+        symbol [ MetalsLib %tmp.64 45 19 28 ];
+        %tmp.64 = getv ? :MetalsLib;
+        symbol [ displayText %tmp.65 45 29 40 ];
+        %tmp.65 = getv function %tmp.64 :displayText;
+        %tmp.66 = lgetv %idx.3;
+        symbol [ idx %tmp.66 45 41 44 ];
+        %tmp.67 = lgetv %val.10;
+        symbol [ val %tmp.67 45 46 49 ];
+        %tmp.68 = lgetv %unit.4;
+        symbol [ unit %tmp.68 45 51 55 ];
+        %tmp.69 = invoke %tmp.64 %tmp.65(%tmp.66, %tmp.67, %tmp.68);
+        lputv %text.11 %tmp.69;
+        symbol [ text %text.11 45 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 48 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %name.12 = local;
+        symbol [ name %name.12 48 12 16 ];
+        symbol [ MetalText %tmp.71 48 19 28 ];
+        %tmp.71 = getv ? :MetalText;
+        symbol [ name %tmp.72 48 29 33 ];
+        %tmp.72 = getv function %tmp.71 :name;
+        %tmp.73 = lgetv %idx.3;
+        symbol [ idx %tmp.73 48 34 37 ];
+        %tmp.74 = invoke %tmp.71 %tmp.72(%tmp.73);
+        lputv %name.12 %tmp.74;
+        symbol [ name %name.12 48 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 49 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %chg.13 = local;
+        symbol [ chg %chg.13 49 12 15 ];
+        %tmp.75 = "";
+        lputv %chg.13 %tmp.75;
+        symbol [ chg %chg.13 49 12 15 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 50 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %chgColor.14 = local;
+        symbol [ chgColor %chgColor.14 50 12 20 ];
+        symbol [ Graphics %tmp.76 50 23 31 ];
+        %tmp.76 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.77 50 32 45 ];
+        %tmp.77 = getv %tmp.76 :COLOR_LT_GRAY;
+        lputv %chgColor.14 %tmp.77;
+        symbol [ chgColor %chgColor.14 50 12 20 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 51 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %baseUsd.15 = local;
+        symbol [ baseUsd %baseUsd.15 51 12 19 ];
+        symbol [ MetalsLib %tmp.79 51 22 31 ];
+        %tmp.79 = getv ? :MetalsLib;
+        symbol [ usdPriceOf %tmp.80 51 32 42 ];
+        %tmp.80 = getv function %tmp.79 :usdPriceOf;
+        %tmp.81 = lgetv %base.6;
+        symbol [ base %tmp.81 51 43 47 ];
+        %tmp.82 = lgetv %idx.3;
+        symbol [ idx %tmp.82 51 49 52 ];
+        %tmp.83 = invoke %tmp.79 %tmp.80(%tmp.81, %tmp.82);
+        lputv %baseUsd.15 %tmp.83;
+        symbol [ baseUsd %baseUsd.15 51 12 19 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 52 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_8_57_8_if_stmt:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_12_52_35_begin:
+        %tmp.84 = lgetv %usd.9;
+        symbol [ usd %tmp.84 52 12 15 ];
+        %tmp.85 = 0.0;
+        %tmp.86 = gt %tmp.84 %tmp.85;
+        bf %tmp.86 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_8_57_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_25_52_35_true:
+        %tmp.87 = lgetv %baseUsd.15;
+        symbol [ baseUsd %tmp.87 52 25 32 ];
+        %tmp.88 = 0.0;
+        %tmp.89 = gt %tmp.87 %tmp.88;
+        push %tmp.89;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_25_52_35_end:
+        %tmp.90 = phi [%tmp.86 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_12_52_35_begin] [%tmp.89 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_25_52_35_true] [%tmp.90 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_25_52_35_end];
+        bf %tmp.90 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_8_57_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_8_57_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_40_57_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 53 12 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_40_57_8_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_40_57_8_stop" ]
+        %pct.16 = local;
+        symbol [ pct %pct.16 53 16 19 ];
+        symbol [ MetalsLib %tmp.92 53 22 31 ];
+        %tmp.92 = getv ? :MetalsLib;
+        symbol [ changePercent %tmp.93 53 32 45 ];
+        %tmp.93 = getv function %tmp.92 :changePercent;
+        %tmp.94 = lgetv %usd.9;
+        symbol [ usd %tmp.94 53 46 49 ];
+        %tmp.95 = lgetv %baseUsd.15;
+        symbol [ baseUsd %tmp.95 53 51 58 ];
+        %tmp.96 = invoke %tmp.92 %tmp.93(%tmp.94, %tmp.95);
+        lputv %pct.16 %tmp.96;
+        symbol [ pct %pct.16 53 16 19 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 54 12 ]
+        symbol [ MetalsLib %tmp.98 54 18 27 ];
+        %tmp.98 = getv ? :MetalsLib;
+        symbol [ formatChange %tmp.99 54 28 40 ];
+        %tmp.99 = getv function %tmp.98 :formatChange;
+        %tmp.100 = lgetv %pct.16;
+        symbol [ pct %tmp.100 54 41 44 ];
+        %tmp.101 = invoke %tmp.98 %tmp.99(%tmp.100);
+        lputv %chg.13 %tmp.101;
+        symbol [ chg %chg.13 54 12 15 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 55 12 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_55_12_55_63_if_stmt:
+        %tmp.102 = lgetv %pct.16;
+        symbol [ pct %tmp.102 55 16 19 ];
+        %tmp.103 = 0.0049;
+        %tmp.104 = gt %tmp.102 %tmp.103;
+        bf %tmp.104 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_55_12_55_63_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_55_12_55_63_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_55_30_55_63_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 55 32 ]
+        symbol [ Graphics %tmp.105 55 43 51 ];
+        %tmp.105 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.106 55 52 61 ];
+        %tmp.106 = getv %tmp.105 :COLOR_RED;
+        lputv %chgColor.14 %tmp.106;
+        symbol [ chgColor %chgColor.14 55 32 40 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_55_30_55_63_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_55_12_55_63_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_55_12_55_63_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 56 12 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_56_12_56_66_if_stmt:
+        %tmp.107 = lgetv %pct.16;
+        symbol [ pct %tmp.107 56 16 19 ];
+        %tmp.108 = -0.0049;
+        %tmp.109 = lt %tmp.107 %tmp.108;
+        bf %tmp.109 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_56_12_56_66_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_56_12_56_66_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_56_31_56_66_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 56 33 ]
+        symbol [ Graphics %tmp.110 56 44 52 ];
+        %tmp.110 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.111 56 53 64 ];
+        %tmp.111 = getv %tmp.110 :COLOR_GREEN;
+        lputv %chgColor.14 %tmp.111;
+        symbol [ chgColor %chgColor.14 56 33 41 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_56_31_56_66_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_56_12_56_66_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_56_12_56_66_if_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_40_57_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_8_57_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_52_8_57_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 59 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %nameW.17 = local;
+        symbol [ nameW %nameW.17 59 12 17 ];
+        %tmp.112 = lgetv %dc;
+        symbol [ dc %tmp.112 59 20 22 ];
+        symbol [ getTextWidthInPixels %tmp.113 59 23 43 ];
+        %tmp.113 = getv function %tmp.112 :getTextWidthInPixels;
+        %tmp.114 = lgetv %name.12;
+        symbol [ name %tmp.114 59 44 48 ];
+        symbol [ Graphics %tmp.115 59 50 58 ];
+        %tmp.115 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.116 59 59 69 ];
+        %tmp.116 = getv %tmp.115 :FONT_XTINY;
+        %tmp.117 = invoke %tmp.112 %tmp.113(%tmp.114, %tmp.116);
+        lputv %nameW.17 %tmp.117;
+        symbol [ nameW %nameW.17 59 12 17 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 60 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %chgW.18 = local;
+        symbol [ chgW %chgW.18 60 12 16 ];
+        %tmp.118 = 0;
+        lputv %chgW.18 %tmp.118;
+        symbol [ chgW %chgW.18 60 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 61 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_61_8_61_90_if_stmt:
+        %tmp.119 = lgetv %chg.13;
+        symbol [ chg %tmp.119 61 12 15 ];
+        symbol [ length %tmp.120 61 16 22 ];
+        %tmp.120 = getv function %tmp.119 :length;
+        %tmp.121 = invoke %tmp.119 %tmp.120();
+        %tmp.122 = 0;
+        %tmp.123 = gt %tmp.121 %tmp.122;
+        bf %tmp.123 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_61_8_61_90_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_61_8_61_90_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_61_30_61_90_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 61 32 ]
+        %tmp.124 = lgetv %dc;
+        symbol [ dc %tmp.124 61 39 41 ];
+        symbol [ getTextWidthInPixels %tmp.125 61 42 62 ];
+        %tmp.125 = getv function %tmp.124 :getTextWidthInPixels;
+        %tmp.126 = lgetv %chg.13;
+        symbol [ chg %tmp.126 61 63 66 ];
+        symbol [ Graphics %tmp.127 61 68 76 ];
+        %tmp.127 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.128 61 77 87 ];
+        %tmp.128 = getv %tmp.127 :FONT_XTINY;
+        %tmp.129 = invoke %tmp.124 %tmp.125(%tmp.126, %tmp.128);
+        lputv %chgW.18 %tmp.129;
+        symbol [ chgW %chgW.18 61 32 36 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_61_30_61_90_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_61_8_61_90_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_61_8_61_90_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 62 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %gap.19 = local;
+        symbol [ gap %gap.19 62 12 15 ];
+        %tmp.130 = 6;
+        lputv %gap.19 %tmp.130;
+        symbol [ gap %gap.19 62 12 15 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 63 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %totalW.20 = local;
+        symbol [ totalW %totalW.20 63 12 18 ];
+        %tmp.131 = lgetv %nameW.17;
+        symbol [ nameW %tmp.131 63 21 26 ];
+        lputv %totalW.20 %tmp.131;
+        symbol [ totalW %totalW.20 63 12 18 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 64 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_64_8_64_53_if_stmt:
+        %tmp.132 = lgetv %chgW.18;
+        symbol [ chgW %tmp.132 64 12 16 ];
+        %tmp.133 = 0;
+        %tmp.134 = gt %tmp.132 %tmp.133;
+        bf %tmp.134 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_64_8_64_53_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_64_8_64_53_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_64_22_64_53_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 64 24 ]
+        %tmp.135 = lgetv %nameW.17;
+        symbol [ nameW %tmp.135 64 33 38 ];
+        %tmp.136 = lgetv %gap.19;
+        symbol [ gap %tmp.136 64 41 44 ];
+        %tmp.137 = add %tmp.135 %tmp.136;
+        %tmp.138 = lgetv %chgW.18;
+        symbol [ chgW %tmp.138 64 47 51 ];
+        %tmp.139 = add %tmp.137 %tmp.138;
+        lputv %totalW.20 %tmp.139;
+        symbol [ totalW %totalW.20 64 24 30 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_64_22_64_53_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_64_8_64_53_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_64_8_64_53_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 65 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %x0.21 = local;
+        symbol [ x0 %x0.21 65 12 14 ];
+        %tmp.140 = lgetv %w.1;
+        symbol [ w %tmp.140 65 18 19 ];
+        %tmp.141 = lgetv %totalW.20;
+        symbol [ totalW %tmp.141 65 22 28 ];
+        %tmp.142 = sub %tmp.140 %tmp.141;
+        %tmp.143 = 2;
+        %tmp.144 = div %tmp.142 %tmp.143;
+        lputv %x0.21 %tmp.144;
+        symbol [ x0 %x0.21 65 12 14 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 67 8 ]
+        %tmp.145 = lgetv %dc;
+        symbol [ dc %tmp.145 67 8 10 ];
+        symbol [ setColor %tmp.146 67 11 19 ];
+        %tmp.146 = getv function %tmp.145 :setColor;
+        symbol [ Graphics %tmp.147 67 20 28 ];
+        %tmp.147 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.148 67 29 40 ];
+        %tmp.148 = getv %tmp.147 :COLOR_WHITE;
+        symbol [ Graphics %tmp.149 67 42 50 ];
+        %tmp.149 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.150 67 51 68 ];
+        %tmp.150 = getv %tmp.149 :COLOR_TRANSPARENT;
+        invoke %tmp.145 %tmp.146(%tmp.148, %tmp.150);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 68 8 ]
+        %tmp.151 = lgetv %dc;
+        symbol [ dc %tmp.151 68 8 10 ];
+        symbol [ drawText %tmp.152 68 11 19 ];
+        %tmp.152 = getv function %tmp.151 :drawText;
+        %tmp.153 = lgetv %x0.21;
+        symbol [ x0 %tmp.153 68 20 22 ];
+        %tmp.154 = 8;
+        symbol [ Graphics %tmp.155 68 27 35 ];
+        %tmp.155 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.156 68 36 46 ];
+        %tmp.156 = getv %tmp.155 :FONT_XTINY;
+        %tmp.157 = lgetv %name.12;
+        symbol [ name %tmp.157 68 48 52 ];
+        symbol [ Graphics %tmp.158 68 54 62 ];
+        %tmp.158 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.159 68 63 80 ];
+        %tmp.159 = getv %tmp.158 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.151 %tmp.152(%tmp.153, %tmp.154, %tmp.156, %tmp.157, %tmp.159);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 69 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_69_8_72_8_if_stmt:
+        %tmp.160 = lgetv %chgW.18;
+        symbol [ chgW %tmp.160 69 12 16 ];
+        %tmp.161 = 0;
+        %tmp.162 = gt %tmp.160 %tmp.161;
+        bf %tmp.162 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_69_8_72_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_69_8_72_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_69_22_72_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 70 12 ]
+        %tmp.163 = lgetv %dc;
+        symbol [ dc %tmp.163 70 12 14 ];
+        symbol [ setColor %tmp.164 70 15 23 ];
+        %tmp.164 = getv function %tmp.163 :setColor;
+        %tmp.165 = lgetv %chgColor.14;
+        symbol [ chgColor %tmp.165 70 24 32 ];
+        symbol [ Graphics %tmp.166 70 34 42 ];
+        %tmp.166 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.167 70 43 60 ];
+        %tmp.167 = getv %tmp.166 :COLOR_TRANSPARENT;
+        invoke %tmp.163 %tmp.164(%tmp.165, %tmp.167);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 71 12 ]
+        %tmp.168 = lgetv %dc;
+        symbol [ dc %tmp.168 71 12 14 ];
+        symbol [ drawText %tmp.169 71 15 23 ];
+        %tmp.169 = getv function %tmp.168 :drawText;
+        %tmp.170 = lgetv %x0.21;
+        symbol [ x0 %tmp.170 71 24 26 ];
+        %tmp.171 = lgetv %nameW.17;
+        symbol [ nameW %tmp.171 71 29 34 ];
+        %tmp.172 = add %tmp.170 %tmp.171;
+        %tmp.173 = lgetv %gap.19;
+        symbol [ gap %tmp.173 71 37 40 ];
+        %tmp.174 = add %tmp.172 %tmp.173;
+        %tmp.175 = 8;
+        symbol [ Graphics %tmp.176 71 45 53 ];
+        %tmp.176 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.177 71 54 64 ];
+        %tmp.177 = getv %tmp.176 :FONT_XTINY;
+        %tmp.178 = lgetv %chg.13;
+        symbol [ chg %tmp.178 71 66 69 ];
+        symbol [ Graphics %tmp.179 71 71 79 ];
+        %tmp.179 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.180 71 80 97 ];
+        %tmp.180 = getv %tmp.179 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.168 %tmp.169(%tmp.174, %tmp.175, %tmp.177, %tmp.178, %tmp.180);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_69_22_72_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_69_8_72_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_69_8_72_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 75 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %maxW.22 = local;
+        symbol [ maxW %maxW.22 75 12 16 ];
+        %tmp.181 = lgetv %w.1;
+        symbol [ w %tmp.181 75 19 20 ];
+        %tmp.182 = 34;
+        %tmp.183 = sub %tmp.181 %tmp.182;
+        lputv %maxW.22 %tmp.183;
+        symbol [ maxW %maxW.22 75 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 76 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %font.23 = local;
+        symbol [ font %font.23 76 12 16 ];
+        symbol [ Graphics %tmp.184 76 19 27 ];
+        %tmp.184 = getm $.Toybox.Graphics;
+        symbol [ FONT_NUMBER_MEDIUM %tmp.185 76 28 46 ];
+        %tmp.185 = getv %tmp.184 :FONT_NUMBER_MEDIUM;
+        lputv %font.23 %tmp.185;
+        symbol [ font %font.23 76 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 77 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %ty.24 = local;
+        symbol [ ty %ty.24 77 12 14 ];
+        %tmp.186 = 20;
+        lputv %ty.24 %tmp.186;
+        symbol [ ty %ty.24 77 12 14 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 78 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_8_81_8_if_stmt:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_12_78_84_begin:
+        symbol [ MetalsLib %tmp.188 78 13 22 ];
+        %tmp.188 = getv ? :MetalsLib;
+        symbol [ isPlainNumber %tmp.189 78 23 36 ];
+        %tmp.189 = getv function %tmp.188 :isPlainNumber;
+        %tmp.190 = lgetv %text.11;
+        symbol [ text %tmp.190 78 37 41 ];
+        %tmp.191 = invoke %tmp.188 %tmp.189(%tmp.190);
+        %tmp.192 = not %tmp.191;
+        bt %tmp.192 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_8_81_8_if_true;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_46_78_84_false:
+        %tmp.193 = lgetv %dc;
+        symbol [ dc %tmp.193 78 46 48 ];
+        symbol [ getTextWidthInPixels %tmp.194 78 49 69 ];
+        %tmp.194 = getv function %tmp.193 :getTextWidthInPixels;
+        %tmp.195 = lgetv %text.11;
+        symbol [ text %tmp.195 78 70 74 ];
+        %tmp.196 = lgetv %font.23;
+        symbol [ font %tmp.196 78 76 80 ];
+        %tmp.197 = invoke %tmp.193 %tmp.194(%tmp.195, %tmp.196);
+        %tmp.198 = lgetv %maxW.22;
+        symbol [ maxW %tmp.198 78 84 88 ];
+        %tmp.199 = gt %tmp.197 %tmp.198;
+        push %tmp.199;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_46_78_84_end:
+        %tmp.200 = phi [%tmp.192 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_12_78_84_begin] [%tmp.199 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_46_78_84_false] [%tmp.200 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_46_78_84_end];
+        bf %tmp.200 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_8_81_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_8_81_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_90_81_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 79 12 ]
+        symbol [ Graphics %tmp.201 79 19 27 ];
+        %tmp.201 = getm $.Toybox.Graphics;
+        symbol [ FONT_LARGE %tmp.202 79 28 38 ];
+        %tmp.202 = getv %tmp.201 :FONT_LARGE;
+        lputv %font.23 %tmp.202;
+        symbol [ font %font.23 79 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 80 12 ]
+        %tmp.203 = 28;
+        lputv %ty.24 %tmp.203;
+        symbol [ ty %ty.24 80 12 14 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_90_81_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_8_81_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_78_8_81_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 82 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_82_8_85_8_if_stmt:
+        %tmp.204 = lgetv %dc;
+        symbol [ dc %tmp.204 82 12 14 ];
+        symbol [ getTextWidthInPixels %tmp.205 82 15 35 ];
+        %tmp.205 = getv function %tmp.204 :getTextWidthInPixels;
+        %tmp.206 = lgetv %text.11;
+        symbol [ text %tmp.206 82 36 40 ];
+        %tmp.207 = lgetv %font.23;
+        symbol [ font %tmp.207 82 42 46 ];
+        %tmp.208 = invoke %tmp.204 %tmp.205(%tmp.206, %tmp.207);
+        %tmp.209 = lgetv %maxW.22;
+        symbol [ maxW %tmp.209 82 50 54 ];
+        %tmp.210 = gt %tmp.208 %tmp.209;
+        bf %tmp.210 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_82_8_85_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_82_8_85_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_82_56_85_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 83 12 ]
+        symbol [ Graphics %tmp.211 83 19 27 ];
+        %tmp.211 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.212 83 28 39 ];
+        %tmp.212 = getv %tmp.211 :FONT_MEDIUM;
+        lputv %font.23 %tmp.212;
+        symbol [ font %font.23 83 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 84 12 ]
+        %tmp.213 = 33;
+        lputv %ty.24 %tmp.213;
+        symbol [ ty %ty.24 84 12 14 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_82_56_85_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_82_8_85_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_82_8_85_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 86 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_86_8_89_8_if_stmt:
+        %tmp.214 = lgetv %dc;
+        symbol [ dc %tmp.214 86 12 14 ];
+        symbol [ getTextWidthInPixels %tmp.215 86 15 35 ];
+        %tmp.215 = getv function %tmp.214 :getTextWidthInPixels;
+        %tmp.216 = lgetv %text.11;
+        symbol [ text %tmp.216 86 36 40 ];
+        %tmp.217 = lgetv %font.23;
+        symbol [ font %tmp.217 86 42 46 ];
+        %tmp.218 = invoke %tmp.214 %tmp.215(%tmp.216, %tmp.217);
+        %tmp.219 = lgetv %maxW.22;
+        symbol [ maxW %tmp.219 86 50 54 ];
+        %tmp.220 = gt %tmp.218 %tmp.219;
+        bf %tmp.220 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_86_8_89_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_86_8_89_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_86_56_89_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 87 12 ]
+        symbol [ Graphics %tmp.221 87 19 27 ];
+        %tmp.221 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.222 87 28 38 ];
+        %tmp.222 = getv %tmp.221 :FONT_SMALL;
+        lputv %font.23 %tmp.222;
+        symbol [ font %font.23 87 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 88 12 ]
+        %tmp.223 = 38;
+        lputv %ty.24 %tmp.223;
+        symbol [ ty %ty.24 88 12 14 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_86_56_89_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_86_8_89_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_86_8_89_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 90 8 ]
+        %tmp.224 = lgetv %dc;
+        symbol [ dc %tmp.224 90 8 10 ];
+        symbol [ setColor %tmp.225 90 11 19 ];
+        %tmp.225 = getv function %tmp.224 :setColor;
+        symbol [ Graphics %tmp.226 90 20 28 ];
+        %tmp.226 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.227 90 29 40 ];
+        %tmp.227 = getv %tmp.226 :COLOR_WHITE;
+        symbol [ Graphics %tmp.228 90 42 50 ];
+        %tmp.228 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.229 90 51 68 ];
+        %tmp.229 = getv %tmp.228 :COLOR_TRANSPARENT;
+        invoke %tmp.224 %tmp.225(%tmp.227, %tmp.229);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 91 8 ]
+        %tmp.230 = lgetv %dc;
+        symbol [ dc %tmp.230 91 8 10 ];
+        symbol [ drawText %tmp.231 91 11 19 ];
+        %tmp.231 = getv function %tmp.230 :drawText;
+        %tmp.232 = lgetv %w.1;
+        symbol [ w %tmp.232 91 20 21 ];
+        %tmp.233 = 2;
+        %tmp.234 = div %tmp.232 %tmp.233;
+        %tmp.235 = lgetv %ty.24;
+        symbol [ ty %tmp.235 91 27 29 ];
+        %tmp.236 = lgetv %font.23;
+        symbol [ font %tmp.236 91 31 35 ];
+        %tmp.237 = lgetv %text.11;
+        symbol [ text %tmp.237 91 37 41 ];
+        symbol [ Graphics %tmp.238 91 43 51 ];
+        %tmp.238 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.239 91 52 71 ];
+        %tmp.239 = getv %tmp.238 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.230 %tmp.231(%tmp.234, %tmp.235, %tmp.236, %tmp.237, %tmp.239);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 94 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop" ]
+        %footY.25 = local;
+        symbol [ footY %footY.25 94 12 17 ];
+        %tmp.240 = 62;
+        lputv %footY.25 %tmp.240;
+        symbol [ footY %footY.25 94 12 17 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 95 8 ]
+        %tmp.241 = lgetv %dc;
+        symbol [ dc %tmp.241 95 8 10 ];
+        symbol [ setColor %tmp.242 95 11 19 ];
+        %tmp.242 = getv function %tmp.241 :setColor;
+        symbol [ Graphics %tmp.243 95 20 28 ];
+        %tmp.243 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.244 95 29 42 ];
+        %tmp.244 = getv %tmp.243 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.245 95 44 52 ];
+        %tmp.245 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.246 95 53 70 ];
+        %tmp.246 = getv %tmp.245 :COLOR_TRANSPARENT;
+        invoke %tmp.241 %tmp.242(%tmp.244, %tmp.246);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 96 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_8_101_8_if_stmt:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_12_96_33_begin:
+        %tmp.247 = lgetv %updated.8;
+        symbol [ updated %tmp.247 96 12 19 ];
+        %tmp.248 = 0;
+        %tmp.249 = gt %tmp.247 %tmp.248;
+        bf %tmp.249 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_8_101_8_if_else_false;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_27_96_33_true:
+        %tmp.250 = lgetv %usd.9;
+        symbol [ usd %tmp.250 96 27 30 ];
+        %tmp.251 = 0.0;
+        %tmp.252 = gt %tmp.250 %tmp.251;
+        push %tmp.252;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_27_96_33_end:
+        %tmp.253 = phi [%tmp.249 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_12_96_33_begin] [%tmp.252 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_27_96_33_true] [%tmp.253 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_27_96_33_end];
+        bf %tmp.253 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_8_101_8_if_else_false;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_8_101_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_38_99_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 97 12 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_38_99_8_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_38_99_8_stop" ]
+        %foot.26 = local;
+        symbol [ foot %foot.26 97 16 20 ];
+        symbol [ MetalText %tmp.255 97 23 32 ];
+        %tmp.255 = getv ? :MetalText;
+        symbol [ shortUnit %tmp.256 97 33 42 ];
+        %tmp.256 = getv function %tmp.255 :shortUnit;
+        %tmp.257 = lgetv %idx.3;
+        symbol [ idx %tmp.257 97 43 46 ];
+        %tmp.258 = lgetv %unit.4;
+        symbol [ unit %tmp.258 97 48 52 ];
+        %tmp.259 = invoke %tmp.255 %tmp.256(%tmp.257, %tmp.258);
+        %tmp.260 = " · ";
+        %tmp.261 = add %tmp.259 %tmp.260;
+        symbol [ MetalsLib %tmp.263 97 64 73 ];
+        %tmp.263 = getv ? :MetalsLib;
+        symbol [ formatClock %tmp.264 97 74 85 ];
+        %tmp.264 = getv function %tmp.263 :formatClock;
+        %tmp.265 = lgetv %updated.8;
+        symbol [ updated %tmp.265 97 86 93 ];
+        %tmp.266 = invoke %tmp.263 %tmp.264(%tmp.265);
+        %tmp.267 = add %tmp.261 %tmp.266;
+        lputv %foot.26 %tmp.267;
+        symbol [ foot %foot.26 97 16 20 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 98 12 ]
+        %tmp.268 = lgetv %dc;
+        symbol [ dc %tmp.268 98 12 14 ];
+        symbol [ drawText %tmp.269 98 15 23 ];
+        %tmp.269 = getv function %tmp.268 :drawText;
+        %tmp.270 = lgetv %w.1;
+        symbol [ w %tmp.270 98 24 25 ];
+        %tmp.271 = 2;
+        %tmp.272 = div %tmp.270 %tmp.271;
+        %tmp.273 = lgetv %footY.25;
+        symbol [ footY %tmp.273 98 31 36 ];
+        symbol [ Graphics %tmp.274 98 38 46 ];
+        %tmp.274 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.275 98 47 57 ];
+        %tmp.275 = getv %tmp.274 :FONT_XTINY;
+        %tmp.276 = lgetv %foot.26;
+        symbol [ foot %tmp.276 98 59 63 ];
+        symbol [ Graphics %tmp.277 98 65 73 ];
+        %tmp.277 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.278 98 74 93 ];
+        %tmp.278 = getv %tmp.277 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.268 %tmp.269(%tmp.272, %tmp.273, %tmp.275, %tmp.276, %tmp.278);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_38_99_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_8_101_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_8_101_8_if_else_false:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_99_15_101_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc" 100 12 ]
+        %tmp.279 = lgetv %dc;
+        symbol [ dc %tmp.279 100 12 14 ];
+        symbol [ drawText %tmp.280 100 15 23 ];
+        %tmp.280 = getv function %tmp.279 :drawText;
+        %tmp.281 = lgetv %w.1;
+        symbol [ w %tmp.281 100 24 25 ];
+        %tmp.282 = 2;
+        %tmp.283 = div %tmp.281 %tmp.282;
+        %tmp.284 = lgetv %footY.25;
+        symbol [ footY %tmp.284 100 31 36 ];
+        symbol [ Graphics %tmp.285 100 38 46 ];
+        %tmp.285 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.286 100 47 57 ];
+        %tmp.286 = getv %tmp.285 :FONT_XTINY;
+        symbol [ MetalText %tmp.288 100 59 68 ];
+        %tmp.288 = getv ? :MetalText;
+        symbol [ text %tmp.289 100 69 73 ];
+        %tmp.289 = getv function %tmp.288 :text;
+        symbol [ Rez %tmp.291 100 74 77 ];
+        %tmp.291 = getv ? :Rez;
+        symbol [ Strings %tmp.292 100 78 85 ];
+        %tmp.292 = getv %tmp.291 :Strings;
+        symbol [ OpenApp %tmp.293 100 86 93 ];
+        %tmp.293 = getv %tmp.292 :OpenApp;
+        %tmp.294 = invoke %tmp.288 %tmp.289(%tmp.293);
+        symbol [ Graphics %tmp.295 100 96 104 ];
+        %tmp.295 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.296 100 105 124 ];
+        %tmp.296 = getv %tmp.295 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.279 %tmp.280(%tmp.283, %tmp.284, %tmp.286, %tmp.294, %tmp.296);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_99_15_101_8_stop:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_96_8_101_8_if_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsGlanceView_mc_27_55_102_4_stop:
+    }
+}
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsGlanceView.mc"; @line = 1; ]
+<init> {
+}

@@ -1,0 +1,738 @@
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; @symbol_importdef<2> = [Storage,1,26,33]; ]
+import Toybox.Application.Storage;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [System,3,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Time,4,14,18]; ]
+import Toybox.Time;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 8; background = true; glance = true; @symbol_moduledef = [PriceStore,8,7,17]; ]
+module PriceStore {
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 8; ]
+    <init> {
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 10; @position = 10; @symbol_constdef = [K_PRICES,10,10,18]; ]
+    const K_PRICES = "pm_prices";
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 11; @position = 10; @symbol_constdef = [K_FX,11,10,14]; ]
+    const K_FX = "pm_fx";
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 12; @position = 10; @symbol_constdef = [K_TIME,12,10,16]; ]
+    const K_TIME = "pm_time";
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 13; @position = 10; @symbol_constdef = [K_DAY,13,10,15]; ]
+    const K_DAY = "pm_day";
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 14; @position = 10; @symbol_constdef = [K_BASE,14,10,16]; ]
+    const K_BASE = "pm_base";
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 15; @position = 10; @symbol_constdef = [K_REG,15,10,15]; ]
+    const K_REG = "pm_reg";
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 16; @position = 10; @symbol_constdef = [K_NOTE,16,10,16]; ]
+    const K_NOTE = "pm_note";
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 19; @symbol_functiondef = [note,19,13,17]; @symbol_param<0> = [msg,19,18,21]; @symbol_param<0>_type<0> = [Lang,19,25,29]; @symbol_param<0>_type<1> = [String,19,30,36]; ]
+    function note(msg as Lang.String) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_19_46_21_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 20 8 ]
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_beginTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_endTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_finally;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_beginTry:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_12_20_45_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 20 14 ]
+        symbol [ Storage %tmp.1 20 14 21 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.2 20 22 30 ];
+        %tmp.2 = getv function %tmp.1 :setValue;
+        symbol [ K_NOTE %tmp.4 20 31 37 ];
+        %tmp.4 = getv ? :K_NOTE;
+        %tmp.5 = lgetv %msg;
+        symbol [ msg %tmp.5 20 39 42 ];
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.5);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_12_20_45_stop:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_endTry:
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_finally;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_catch:
+        %tmp.6 = exception;
+        push %tmp.6;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 20 47 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_catch" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_47_20_59_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 20 54 55 ];
+        %tmp.7 = dup %tmp.6;
+        lputv %e.1 %tmp.7;
+        symbol [ e %e.1 20 54 55 ];
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_finally;
+        pop;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_47_20_59_end:
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_47_20_59_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_47_20_59_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_finally;
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_finally;
+        throw %tmp.6;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_finally:
+        jsrret;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_20_8_20_59_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_19_46_21_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 23; @symbol_functiondef = [noteText,23,13,21]; @symbol_return<0> = [Lang,23,27,31]; @symbol_return<1> = [String,23,32,38]; ]
+    function noteText() as Lang.String {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_23_39_27_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 24 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_23_39_27_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_23_39_27_4_stop" ]
+        %v.1 = local;
+        symbol [ v %v.1 24 12 13 ];
+        symbol [ Storage %tmp.1 24 16 23 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.2 24 24 32 ];
+        %tmp.2 = getv function %tmp.1 :getValue;
+        symbol [ K_NOTE %tmp.4 24 33 39 ];
+        %tmp.4 = getv ? :K_NOTE;
+        %tmp.5 = invoke %tmp.1 %tmp.2(%tmp.4);
+        lputv %v.1 %tmp.5;
+        symbol [ v %v.1 24 12 13 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 25 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_25_8_25_65_if_stmt:
+        %tmp.6 = lgetv %v.1;
+        symbol [ v %tmp.6 25 12 13 ];
+        symbol [ Lang %tmp.7 25 25 29 ];
+        %tmp.7 = getm $.Toybox.Lang;
+        symbol [ String %tmp.8 25 30 36 ];
+        %tmp.8 = getv %tmp.7 :String;
+        %tmp.9 = isa %tmp.6 %tmp.8;
+        bf %tmp.9 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_25_8_25_65_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_25_8_25_65_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_25_38_25_65_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 25 40 ]
+        %tmp.10 = lgetv %v.1;
+        symbol [ v %tmp.10 25 47 48 ];
+        %tmp.11 = as %tmp.10 { (Lang.String) };
+        %tmp.12 = as %tmp.11 Lang.String;
+        symbol [ Lang %tmp.12 25 52 56 ];
+        symbol [ String %tmp.12 25 57 63 ];
+        ret %tmp.12;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_25_38_25_65_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_25_8_25_65_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_25_8_25_65_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 26 8 ]
+        %tmp.13 = "";
+        ret %tmp.13;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_23_39_27_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 29; @symbol_functiondef = [clearNote,29,13,22]; ]
+    function clearNote() as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_29_33_31_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 30 8 ]
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_beginTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_endTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_finally;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_beginTry:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_12_30_44_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 30 14 ]
+        symbol [ Storage %tmp.1 30 14 21 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.2 30 22 30 ];
+        %tmp.2 = getv function %tmp.1 :setValue;
+        symbol [ K_NOTE %tmp.4 30 31 37 ];
+        %tmp.4 = getv ? :K_NOTE;
+        %tmp.5 = "";
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.5);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_12_30_44_stop:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_endTry:
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_finally;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_catch:
+        %tmp.6 = exception;
+        push %tmp.6;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 30 46 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_catch" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_46_30_58_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 30 53 54 ];
+        %tmp.7 = dup %tmp.6;
+        lputv %e.1 %tmp.7;
+        symbol [ e %e.1 30 53 54 ];
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_finally;
+        pop;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_46_30_58_end:
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_46_30_58_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_46_30_58_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_finally;
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_finally;
+        throw %tmp.6;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_finally:
+        jsrret;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_30_8_30_58_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_29_33_31_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 33; @symbol_functiondef = [prices,33,13,19]; @symbol_return<0> = [Lang,33,25,29]; @symbol_return<1> = [Dictionary,33,30,40]; ]
+    function prices() as Lang.Dictionary {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_33_41_37_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 34 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_33_41_37_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_33_41_37_4_stop" ]
+        %v.1 = local;
+        symbol [ v %v.1 34 12 13 ];
+        symbol [ Storage %tmp.1 34 16 23 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.2 34 24 32 ];
+        %tmp.2 = getv function %tmp.1 :getValue;
+        symbol [ K_PRICES %tmp.4 34 33 41 ];
+        %tmp.4 = getv ? :K_PRICES;
+        %tmp.5 = invoke %tmp.1 %tmp.2(%tmp.4);
+        lputv %v.1 %tmp.5;
+        symbol [ v %v.1 34 12 13 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 35 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_35_8_35_73_if_stmt:
+        %tmp.6 = lgetv %v.1;
+        symbol [ v %tmp.6 35 12 13 ];
+        symbol [ Lang %tmp.7 35 25 29 ];
+        %tmp.7 = getm $.Toybox.Lang;
+        symbol [ Dictionary %tmp.8 35 30 40 ];
+        %tmp.8 = getv %tmp.7 :Dictionary;
+        %tmp.9 = isa %tmp.6 %tmp.8;
+        bf %tmp.9 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_35_8_35_73_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_35_8_35_73_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_35_42_35_73_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 35 44 ]
+        %tmp.10 = lgetv %v.1;
+        symbol [ v %tmp.10 35 51 52 ];
+        %tmp.11 = as %tmp.10 { (Lang.Dictionary) };
+        %tmp.12 = as %tmp.11 Lang.Dictionary;
+        symbol [ Lang %tmp.12 35 56 60 ];
+        symbol [ Dictionary %tmp.12 35 61 71 ];
+        ret %tmp.12;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_35_42_35_73_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_35_8_35_73_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_35_8_35_73_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 36 8 ]
+        %tmp.13 = newd 0;
+        ret %tmp.13;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_33_41_37_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 39; @symbol_functiondef = [fx,39,13,15]; @symbol_return<0> = [Lang,39,21,25]; @symbol_return<1> = [Float,39,26,31]; ]
+    function fx() as Lang.Float {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_39_32_41_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 40 8 ]
+        symbol [ MetalsLib %tmp.2 40 15 24 ];
+        %tmp.2 = getv ? :MetalsLib;
+        symbol [ toFloat %tmp.3 40 25 32 ];
+        %tmp.3 = getv function %tmp.2 :toFloat;
+        symbol [ Storage %tmp.4 40 33 40 ];
+        %tmp.4 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.5 40 41 49 ];
+        %tmp.5 = getv function %tmp.4 :getValue;
+        symbol [ K_FX %tmp.7 40 50 54 ];
+        %tmp.7 = getv ? :K_FX;
+        %tmp.8 = invoke %tmp.4 %tmp.5(%tmp.7);
+        %tmp.9 = invoke %tmp.2 %tmp.3(%tmp.8);
+        ret %tmp.9;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_39_32_41_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 43; @symbol_functiondef = [updatedAt,43,13,22]; @symbol_return<0> = [Lang,43,28,32]; @symbol_return<1> = [Number,43,33,39]; ]
+    function updatedAt() as Lang.Number {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_43_40_45_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 44 8 ]
+        symbol [ MetalsLib %tmp.2 44 15 24 ];
+        %tmp.2 = getv ? :MetalsLib;
+        symbol [ toNumber %tmp.3 44 25 33 ];
+        %tmp.3 = getv function %tmp.2 :toNumber;
+        symbol [ Storage %tmp.4 44 34 41 ];
+        %tmp.4 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.5 44 42 50 ];
+        %tmp.5 = getv function %tmp.4 :getValue;
+        symbol [ K_TIME %tmp.7 44 51 57 ];
+        %tmp.7 = getv ? :K_TIME;
+        %tmp.8 = invoke %tmp.4 %tmp.5(%tmp.7);
+        %tmp.9 = invoke %tmp.2 %tmp.3(%tmp.8);
+        ret %tmp.9;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_43_40_45_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 47; @symbol_functiondef = [baseline,47,13,21]; @symbol_return<0> = [Lang,47,27,31]; @symbol_return<1> = [Dictionary,47,32,42]; ]
+    function baseline() as Lang.Dictionary {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_47_43_51_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 48 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_47_43_51_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_47_43_51_4_stop" ]
+        %v.1 = local;
+        symbol [ v %v.1 48 12 13 ];
+        symbol [ Storage %tmp.1 48 16 23 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.2 48 24 32 ];
+        %tmp.2 = getv function %tmp.1 :getValue;
+        symbol [ K_BASE %tmp.4 48 33 39 ];
+        %tmp.4 = getv ? :K_BASE;
+        %tmp.5 = invoke %tmp.1 %tmp.2(%tmp.4);
+        lputv %v.1 %tmp.5;
+        symbol [ v %v.1 48 12 13 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 49 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_49_8_49_73_if_stmt:
+        %tmp.6 = lgetv %v.1;
+        symbol [ v %tmp.6 49 12 13 ];
+        symbol [ Lang %tmp.7 49 25 29 ];
+        %tmp.7 = getm $.Toybox.Lang;
+        symbol [ Dictionary %tmp.8 49 30 40 ];
+        %tmp.8 = getv %tmp.7 :Dictionary;
+        %tmp.9 = isa %tmp.6 %tmp.8;
+        bf %tmp.9 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_49_8_49_73_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_49_8_49_73_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_49_42_49_73_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 49 44 ]
+        %tmp.10 = lgetv %v.1;
+        symbol [ v %tmp.10 49 51 52 ];
+        %tmp.11 = as %tmp.10 { (Lang.Dictionary) };
+        %tmp.12 = as %tmp.11 Lang.Dictionary;
+        symbol [ Lang %tmp.12 49 56 60 ];
+        symbol [ Dictionary %tmp.12 49 61 71 ];
+        ret %tmp.12;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_49_42_49_73_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_49_8_49_73_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_49_8_49_73_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 50 8 ]
+        %tmp.13 = newd 0;
+        ret %tmp.13;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_47_43_51_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 53; @symbol_functiondef = [registeredMinutes,53,13,30]; @symbol_return<0> = [Lang,53,36,40]; @symbol_return<1> = [Number,53,41,47]; ]
+    function registeredMinutes() as Lang.Number {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_53_48_55_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 54 8 ]
+        symbol [ MetalsLib %tmp.2 54 15 24 ];
+        %tmp.2 = getv ? :MetalsLib;
+        symbol [ toNumber %tmp.3 54 25 33 ];
+        %tmp.3 = getv function %tmp.2 :toNumber;
+        symbol [ Storage %tmp.4 54 34 41 ];
+        %tmp.4 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.5 54 42 50 ];
+        %tmp.5 = getv function %tmp.4 :getValue;
+        symbol [ K_REG %tmp.7 54 51 56 ];
+        %tmp.7 = getv ? :K_REG;
+        %tmp.8 = invoke %tmp.4 %tmp.5(%tmp.7);
+        %tmp.9 = invoke %tmp.2 %tmp.3(%tmp.8);
+        ret %tmp.9;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_53_48_55_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 57; @symbol_functiondef = [setRegisteredMinutes,57,13,33]; @symbol_param<0> = [minutes,57,34,41]; @symbol_param<0>_type<0> = [Lang,57,45,49]; @symbol_param<0>_type<1> = [Number,57,50,56]; ]
+    function setRegisteredMinutes(minutes as Lang.Number) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_57_66_59_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 58 8 ]
+        symbol [ Storage %tmp.1 58 8 15 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.2 58 16 24 ];
+        %tmp.2 = getv function %tmp.1 :setValue;
+        symbol [ K_REG %tmp.4 58 25 30 ];
+        %tmp.4 = getv ? :K_REG;
+        %tmp.5 = lgetv %minutes;
+        symbol [ minutes %tmp.5 58 32 39 ];
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.5);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_57_66_59_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 61; @symbol_functiondef = [isStale,61,13,20]; @symbol_param<0> = [seconds,61,21,28]; @symbol_param<0>_type<0> = [Lang,61,32,36]; @symbol_param<0>_type<1> = [Number,61,37,43]; @symbol_return<0> = [Lang,61,48,52]; @symbol_return<1> = [Boolean,61,53,60]; ]
+    function isStale(seconds as Lang.Number) as Lang.Boolean {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_61_61_66_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 62 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_61_61_66_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_61_61_66_4_stop" ]
+        %t.1 = local;
+        symbol [ t %t.1 62 12 13 ];
+        %tmp.1 = self;
+        symbol [ updatedAt %tmp.2 62 16 25 ];
+        %tmp.2 = getv function %tmp.1 :updatedAt;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %t.1 %tmp.3;
+        symbol [ t %t.1 62 12 13 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 63 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_63_8_63_35_if_stmt:
+        %tmp.4 = lgetv %t.1;
+        symbol [ t %tmp.4 63 12 13 ];
+        %tmp.5 = 0;
+        %tmp.6 = lte %tmp.4 %tmp.5;
+        bf %tmp.6 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_63_8_63_35_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_63_8_63_35_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_63_20_63_35_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 63 22 ]
+        %tmp.7 = true;
+        ret %tmp.7;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_63_20_63_35_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_63_8_63_35_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_63_8_63_35_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 64 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_61_61_66_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_61_61_66_4_stop" ]
+        %now.2 = local;
+        symbol [ now %now.2 64 12 15 ];
+        symbol [ Time %tmp.8 64 18 22 ];
+        %tmp.8 = getm $.Toybox.Time;
+        symbol [ now %tmp.9 64 23 26 ];
+        %tmp.9 = getv function %tmp.8 :now;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        symbol [ value %tmp.11 64 29 34 ];
+        %tmp.11 = getv function %tmp.10 :value;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        lputv %now.2 %tmp.12;
+        symbol [ now %now.2 64 12 15 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 65 8 ]
+        %tmp.13 = lgetv %now.2;
+        symbol [ now %tmp.13 65 16 19 ];
+        %tmp.14 = lgetv %t.1;
+        symbol [ t %tmp.14 65 22 23 ];
+        %tmp.15 = sub %tmp.13 %tmp.14;
+        %tmp.16 = lgetv %seconds;
+        symbol [ seconds %tmp.16 65 27 34 ];
+        %tmp.17 = gt %tmp.15 %tmp.16;
+        ret %tmp.17;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_61_61_66_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 69; @symbol_functiondef = [store,69,13,18]; @symbol_param<0> = [key,69,19,22]; @symbol_param<0>_type<0> = [Lang,69,26,30]; @symbol_param<0>_type<1> = [String,69,31,37]; @symbol_param<1> = [value,69,39,44]; @symbol_param<1>_type<0> = [Lang,69,48,52]; @symbol_param<1>_type<1> = [Object,69,53,59]; @symbol_return<0> = [Lang,69,64,68]; @symbol_return<1> = [Boolean,69,69,76]; ]
+    function store(key as Lang.String, value as Lang.Object) as Lang.Boolean {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_69_77_78_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 70 8 ]
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_beginTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_endTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_finally;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_beginTry:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_12_73_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 71 12 ]
+        symbol [ Storage %tmp.1 71 12 19 ];
+        %tmp.1 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.2 71 20 28 ];
+        %tmp.2 = getv function %tmp.1 :setValue;
+        %tmp.3 = lgetv %key;
+        symbol [ key %tmp.3 71 29 32 ];
+        %tmp.4 = lgetv %value;
+        symbol [ value %tmp.4 71 34 39 ];
+        invoke %tmp.1 %tmp.2(%tmp.3, %tmp.4);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 72 12 ]
+        %tmp.5 = true;
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_finally;
+        ret %tmp.5;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_12_73_8_stop:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_endTry:
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_finally;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_catch:
+        %tmp.6 = exception;
+        push %tmp.6;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 73 10 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_catch" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_73_10_77_8_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 73 17 18 ];
+        %tmp.7 = dup %tmp.6;
+        lputv %e.1 %tmp.7;
+        symbol [ e %e.1 73 17 18 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_73_20_77_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 74 12 ]
+        symbol [ System %tmp.8 74 12 18 ];
+        %tmp.8 = getm $.Toybox.System;
+        symbol [ println %tmp.9 74 19 26 ];
+        %tmp.9 = getv function %tmp.8 :println;
+        %tmp.10 = "storage set ";
+        %tmp.11 = lgetv %key;
+        symbol [ key %tmp.11 74 44 47 ];
+        %tmp.12 = add %tmp.10 %tmp.11;
+        %tmp.13 = " failed: ";
+        %tmp.14 = add %tmp.12 %tmp.13;
+        %tmp.15 = lgetv %e.1;
+        symbol [ e %tmp.15 74 64 65 ];
+        symbol [ toString %tmp.16 74 66 74 ];
+        %tmp.16 = getv function %tmp.15 :toString;
+        %tmp.17 = invoke %tmp.15 %tmp.16();
+        %tmp.18 = add %tmp.14 %tmp.17;
+        invoke %tmp.8 %tmp.9(%tmp.18);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 75 12 ]
+        %tmp.19 = self;
+        symbol [ note %tmp.20 75 12 16 ];
+        %tmp.20 = getv function %tmp.19 :note;
+        %tmp.21 = "S ";
+        %tmp.22 = lgetv %key;
+        symbol [ key %tmp.22 75 24 27 ];
+        %tmp.23 = add %tmp.21 %tmp.22;
+        %tmp.24 = " ";
+        %tmp.25 = add %tmp.23 %tmp.24;
+        %tmp.26 = lgetv %e.1;
+        symbol [ e %tmp.26 75 36 37 ];
+        symbol [ toString %tmp.27 75 38 46 ];
+        %tmp.27 = getv function %tmp.26 :toString;
+        %tmp.28 = invoke %tmp.26 %tmp.27();
+        %tmp.29 = add %tmp.25 %tmp.28;
+        invoke %tmp.19 %tmp.20(%tmp.29);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 76 12 ]
+        pop;
+        %tmp.30 = false;
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_finally;
+        ret %tmp.30;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_73_20_77_8_stop:
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_finally;
+        pop;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_73_10_77_8_end:
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_73_10_77_8_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_73_10_77_8_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_finally;
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_finally;
+        throw %tmp.6;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_finally:
+        jsrret;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_70_8_77_8_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_69_77_78_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 81; @symbol_functiondef = [commit,81,13,19]; @symbol_param<0> = [newPrices,81,20,29]; @symbol_param<0>_type<0> = [Lang,81,33,37]; @symbol_param<0>_type<1> = [Dictionary,81,38,48]; @symbol_param<1> = [newFx,81,50,55]; @symbol_param<1>_type<0> = [Lang,81,59,63]; @symbol_param<1>_type<1> = [Float,81,64,69]; @symbol_param<2> = [when,81,71,75]; @symbol_param<2>_type<0> = [Lang,81,79,83]; @symbol_param<2>_type<1> = [Number,81,84,90]; ]
+    function commit(newPrices as Lang.Dictionary, newFx as Lang.Float, when as Lang.Number) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 82 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_stop" ]
+        %stored.1 = local;
+        symbol [ stored %stored.1 82 12 18 ];
+        %tmp.1 = self;
+        symbol [ prices %tmp.2 82 21 27 ];
+        %tmp.2 = getv function %tmp.1 :prices;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %stored.1 %tmp.3;
+        symbol [ stored %stored.1 82 12 18 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 83 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_stop" ]
+        %oldDay.2 = local;
+        symbol [ oldDay %oldDay.2 83 12 18 ];
+        symbol [ Storage %tmp.4 83 21 28 ];
+        %tmp.4 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.5 83 29 37 ];
+        %tmp.5 = getv function %tmp.4 :getValue;
+        symbol [ K_DAY %tmp.7 83 38 43 ];
+        %tmp.7 = getv ? :K_DAY;
+        %tmp.8 = invoke %tmp.4 %tmp.5(%tmp.7);
+        lputv %oldDay.2 %tmp.8;
+        symbol [ oldDay %oldDay.2 83 12 18 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 84 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_stop" ]
+        %today.3 = local;
+        symbol [ today %today.3 84 12 17 ];
+        symbol [ MetalsLib %tmp.10 84 20 29 ];
+        %tmp.10 = getv ? :MetalsLib;
+        symbol [ dayKey %tmp.11 84 30 36 ];
+        %tmp.11 = getv function %tmp.10 :dayKey;
+        %tmp.12 = lgetv %when;
+        symbol [ when %tmp.12 84 37 41 ];
+        %tmp.13 = invoke %tmp.10 %tmp.11(%tmp.12);
+        lputv %today.3 %tmp.13;
+        symbol [ today %today.3 84 12 17 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 86 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_8_91_8_if_stmt:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_12_86_75_begin:
+        %tmp.14 = lgetv %oldDay.2;
+        symbol [ oldDay %tmp.14 86 14 20 ];
+        symbol [ Lang %tmp.15 86 32 36 ];
+        %tmp.15 = getm $.Toybox.Lang;
+        symbol [ String %tmp.16 86 37 43 ];
+        %tmp.16 = getv %tmp.15 :String;
+        %tmp.17 = isa %tmp.14 %tmp.16;
+        %tmp.18 = not %tmp.17;
+        bt %tmp.18 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_8_91_8_if_true;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_48_86_75_false:
+        %tmp.19 = lgetv %oldDay.2;
+        symbol [ oldDay %tmp.19 86 49 55 ];
+        %tmp.20 = as %tmp.19 { (Lang.String) };
+        %tmp.21 = as %tmp.20 Lang.String;
+        symbol [ Lang %tmp.21 86 59 63 ];
+        symbol [ String %tmp.21 86 64 70 ];
+        %tmp.22 = lgetv %today.3;
+        symbol [ today %tmp.22 86 75 80 ];
+        %tmp.23 = ne %tmp.21 %tmp.22;
+        push %tmp.23;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_48_86_75_end:
+        %tmp.24 = phi [%tmp.18 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_12_86_75_begin] [%tmp.23 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_48_86_75_false] [%tmp.24 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_48_86_75_end];
+        bf %tmp.24 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_8_91_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_8_91_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_82_91_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 87 12 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_87_12_89_12_if_stmt:
+        %tmp.25 = lgetv %stored.1;
+        symbol [ stored %tmp.25 87 16 22 ];
+        symbol [ size %tmp.26 87 23 27 ];
+        %tmp.26 = getv function %tmp.25 :size;
+        %tmp.27 = invoke %tmp.25 %tmp.26();
+        %tmp.28 = 0;
+        %tmp.29 = gt %tmp.27 %tmp.28;
+        bf %tmp.29 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_87_12_89_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_87_12_89_12_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_87_35_89_12_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 88 16 ]
+        %tmp.30 = self;
+        symbol [ store %tmp.31 88 16 21 ];
+        %tmp.31 = getv function %tmp.30 :store;
+        symbol [ K_BASE %tmp.33 88 22 28 ];
+        %tmp.33 = getv ? :K_BASE;
+        %tmp.34 = lgetv %stored.1;
+        symbol [ stored %tmp.34 88 30 36 ];
+        invoke %tmp.30 %tmp.31(%tmp.33, %tmp.34);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_87_35_89_12_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_87_12_89_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_87_12_89_12_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 90 12 ]
+        %tmp.35 = self;
+        symbol [ store %tmp.36 90 12 17 ];
+        %tmp.36 = getv function %tmp.35 :store;
+        symbol [ K_DAY %tmp.38 90 18 23 ];
+        %tmp.38 = getv ? :K_DAY;
+        %tmp.39 = lgetv %today.3;
+        symbol [ today %tmp.39 90 25 30 ];
+        invoke %tmp.35 %tmp.36(%tmp.38, %tmp.39);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_82_91_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_8_91_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_86_8_91_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 93 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_stop" ]
+        %keys.4 = local;
+        symbol [ keys %keys.4 93 12 16 ];
+        %tmp.40 = lgetv %newPrices;
+        symbol [ newPrices %tmp.40 93 19 28 ];
+        symbol [ keys %tmp.41 93 29 33 ];
+        %tmp.41 = getv function %tmp.40 :keys;
+        %tmp.42 = invoke %tmp.40 %tmp.41();
+        lputv %keys.4 %tmp.42;
+        symbol [ keys %keys.4 93 12 16 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 94 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_stop" ]
+        %i.5 = local;
+        symbol [ i %i.5 94 12 13 ];
+        %tmp.43 = 0;
+        lputv %i.5 %tmp.43;
+        symbol [ i %i.5 94 12 13 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 95 8 ]
+        while @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_8_101_8_while_test @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_8_101_8_while_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_8_101_8_while_test:
+        %tmp.44 = lgetv %i.5;
+        symbol [ i %tmp.44 95 15 16 ];
+        %tmp.45 = lgetv %keys.4;
+        symbol [ keys %tmp.45 95 19 23 ];
+        symbol [ size %tmp.46 95 24 28 ];
+        %tmp.46 = getv function %tmp.45 :size;
+        %tmp.47 = invoke %tmp.45 %tmp.46();
+        %tmp.48 = lt %tmp.44 %tmp.47;
+        bf %tmp.48 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_8_101_8_while_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_8_101_8_while_begin:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_32_101_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 96 12 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_32_101_8_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_32_101_8_stop" ]
+        %key.6 = local;
+        symbol [ key %key.6 96 16 19 ];
+        %tmp.49 = lgetv %keys.4;
+        symbol [ keys %tmp.49 96 22 26 ];
+        %tmp.50 = lgetv %i.5;
+        symbol [ i %tmp.50 96 27 28 ];
+        %tmp.51 = agetv %tmp.49 %tmp.50;
+        lputv %key.6 %tmp.51;
+        symbol [ key %key.6 96 16 19 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 97 12 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_97_12_99_12_if_stmt:
+        %tmp.52 = lgetv %key.6;
+        symbol [ key %tmp.52 97 16 19 ];
+        symbol [ Lang %tmp.53 97 31 35 ];
+        %tmp.53 = getm $.Toybox.Lang;
+        symbol [ String %tmp.54 97 36 42 ];
+        %tmp.54 = getv %tmp.53 :String;
+        %tmp.55 = isa %tmp.52 %tmp.54;
+        bf %tmp.55 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_97_12_99_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_97_12_99_12_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_97_44_99_12_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 98 16 ]
+        %tmp.56 = lgetv %stored.1;
+        symbol [ stored %tmp.56 98 16 22 ];
+        %tmp.57 = lgetv %newPrices;
+        symbol [ newPrices %tmp.57 98 45 54 ];
+        %tmp.58 = lgetv %key.6;
+        symbol [ key %tmp.58 98 55 58 ];
+        %tmp.59 = as %tmp.58 { (Lang.String) };
+        %tmp.60 = agetv %tmp.57 %tmp.59;
+        %tmp.61 = lgetv %key.6;
+        symbol [ key %tmp.61 98 23 26 ];
+        %tmp.62 = as %tmp.61 { (Lang.String) };
+        %tmp.63 = as %tmp.62 Lang.String;
+        symbol [ Lang %tmp.63 98 30 34 ];
+        symbol [ String %tmp.63 98 35 41 ];
+        aputv %tmp.56 %tmp.63 %tmp.60;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_97_44_99_12_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_97_12_99_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_97_12_99_12_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 100 12 ]
+        %tmp.64 = lgetv %i.5;
+        symbol [ i %tmp.64 100 12 13 ];
+        %tmp.65 = 1;
+        %tmp.66 = add %tmp.64 %tmp.65;
+        lputv %i.5 %tmp.66;
+        symbol [ i %i.5 100 12 13 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_32_101_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_8_101_8_while_test;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_95_8_101_8_while_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 103 8 ]
+        %tmp.67 = self;
+        symbol [ store %tmp.68 103 8 13 ];
+        %tmp.68 = getv function %tmp.67 :store;
+        symbol [ K_PRICES %tmp.70 103 14 22 ];
+        %tmp.70 = getv ? :K_PRICES;
+        %tmp.71 = lgetv %stored.1;
+        symbol [ stored %tmp.71 103 24 30 ];
+        invoke %tmp.67 %tmp.68(%tmp.70, %tmp.71);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 105 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_105_8_107_8_if_stmt:
+        symbol [ Storage %tmp.72 105 14 21 ];
+        %tmp.72 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.73 105 22 30 ];
+        %tmp.73 = getv function %tmp.72 :getValue;
+        symbol [ K_BASE %tmp.75 105 31 37 ];
+        %tmp.75 = getv ? :K_BASE;
+        %tmp.76 = invoke %tmp.72 %tmp.73(%tmp.75);
+        symbol [ Lang %tmp.77 105 50 54 ];
+        %tmp.77 = getm $.Toybox.Lang;
+        symbol [ Dictionary %tmp.78 105 55 65 ];
+        %tmp.78 = getv %tmp.77 :Dictionary;
+        %tmp.79 = isa %tmp.76 %tmp.78;
+        %tmp.80 = not %tmp.79;
+        bf %tmp.80 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_105_8_107_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_105_8_107_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_105_68_107_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 106 12 ]
+        %tmp.81 = self;
+        symbol [ store %tmp.82 106 12 17 ];
+        %tmp.82 = getv function %tmp.81 :store;
+        symbol [ K_BASE %tmp.84 106 18 24 ];
+        %tmp.84 = getv ? :K_BASE;
+        %tmp.85 = lgetv %stored.1;
+        symbol [ stored %tmp.85 106 26 32 ];
+        invoke %tmp.81 %tmp.82(%tmp.84, %tmp.85);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_105_68_107_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_105_8_107_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_105_8_107_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 108 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_108_8_110_8_if_stmt:
+        %tmp.86 = lgetv %newFx;
+        symbol [ newFx %tmp.86 108 12 17 ];
+        %tmp.87 = 0.0;
+        %tmp.88 = gt %tmp.86 %tmp.87;
+        bf %tmp.88 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_108_8_110_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_108_8_110_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_108_25_110_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 109 12 ]
+        %tmp.89 = self;
+        symbol [ store %tmp.90 109 12 17 ];
+        %tmp.90 = getv function %tmp.89 :store;
+        symbol [ K_FX %tmp.92 109 18 22 ];
+        %tmp.92 = getv ? :K_FX;
+        %tmp.93 = lgetv %newFx;
+        symbol [ newFx %tmp.93 109 24 29 ];
+        invoke %tmp.89 %tmp.90(%tmp.92, %tmp.93);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_108_25_110_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_108_8_110_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_108_8_110_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 111 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_111_8_114_8_if_stmt:
+        %tmp.94 = self;
+        symbol [ store %tmp.95 111 12 17 ];
+        %tmp.95 = getv function %tmp.94 :store;
+        symbol [ K_TIME %tmp.97 111 18 24 ];
+        %tmp.97 = getv ? :K_TIME;
+        symbol [ MetalsLib %tmp.99 111 26 35 ];
+        %tmp.99 = getv ? :MetalsLib;
+        symbol [ toNumber %tmp.100 111 36 44 ];
+        %tmp.100 = getv function %tmp.99 :toNumber;
+        %tmp.101 = lgetv %when;
+        symbol [ when %tmp.101 111 45 49 ];
+        %tmp.102 = invoke %tmp.99 %tmp.100(%tmp.101);
+        %tmp.103 = invoke %tmp.94 %tmp.95(%tmp.97, %tmp.102);
+        bf %tmp.103 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_111_8_114_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_111_8_114_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_111_53_114_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc" 113 12 ]
+        %tmp.104 = self;
+        symbol [ clearNote %tmp.105 113 12 21 ];
+        %tmp.105 = getv function %tmp.104 :clearNote;
+        invoke %tmp.104 %tmp.105();
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_111_53_114_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_111_8_114_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_111_8_114_8_if_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_PriceStore_mc_81_100_115_4_stop:
+    }
+}
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\PriceStore.mc"; @line = 1; ]
+<init> {
+}

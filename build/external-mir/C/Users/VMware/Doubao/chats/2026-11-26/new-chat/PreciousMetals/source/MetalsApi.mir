@@ -1,0 +1,517 @@
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Background,1,14,24]; ]
+import Toybox.Background;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Communications,2,14,28]; ]
+import Toybox.Communications;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [PersistedContent,3,14,30]; ]
+import Toybox.PersistedContent;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [System,5,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Time,6,14,18]; ]
+import Toybox.Time;
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 11; background = true; @symbol_classdef = [MetalsApi,11,6,15]; ]
+class MetalsApi {
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 11; ]
+    <init> {
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 13 16 ]
+        %tmp.1 = newd 0;
+        putv self :mPrices %tmp.1;
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 11; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 13; @position = 16; @symbol_vardef = [mPrices,13,16,23]; @symbol_type<0> = [Lang,13,27,31]; @symbol_type<1> = [Dictionary,13,32,42]; ]
+    private
+    var mPrices as Lang.Dictionary;
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 14; @position = 16; @symbol_vardef = [mFx,14,16,19]; @symbol_type<0> = [Lang,14,23,27]; @symbol_type<1> = [Float,14,28,33]; ]
+    private
+    var mFx as Lang.Float = 0.0;
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 15; @position = 16; @symbol_vardef = [mHits,15,16,21]; @symbol_type<0> = [Lang,15,25,29]; @symbol_type<1> = [Number,15,30,36]; ]
+    private
+    var mHits as Lang.Number = 0;
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 16; @position = 16; @symbol_vardef = [mNext,16,16,21]; @symbol_type<0> = [Lang,16,25,29]; @symbol_type<1> = [Number,16,30,36]; ]
+    private
+    var mNext as Lang.Number = 0;
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 18; @symbol_functiondef = [initialize,18,20,30]; ]
+    public
+    function initialize() as Void {
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 21; @symbol_functiondef = [fetch,21,20,25]; ]
+    public
+    function fetch() as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_21_36_27_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 22 8 ]
+        %tmp.1 = newd 0;
+        symbol [ mPrices ? 22 8 15 ];
+        putv self :mPrices %tmp.1;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 23 8 ]
+        %tmp.2 = 0.0;
+        symbol [ mFx ? 23 8 11 ];
+        putv self :mFx %tmp.2;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 24 8 ]
+        %tmp.3 = 0;
+        symbol [ mHits ? 24 8 13 ];
+        putv self :mHits %tmp.3;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 25 8 ]
+        %tmp.4 = 0;
+        symbol [ mNext ? 25 8 13 ];
+        putv self :mNext %tmp.4;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 26 8 ]
+        %tmp.5 = self;
+        symbol [ nextMetal %tmp.6 26 8 17 ];
+        %tmp.6 = getv function %tmp.5 :nextMetal;
+        invoke %tmp.5 %tmp.6();
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_21_36_27_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 29; @symbol_functiondef = [options,29,21,28]; @symbol_return<0> = [Lang,29,34,38]; @symbol_return<1> = [Dictionary,29,39,49]; ]
+    private
+    function options() as Lang.Dictionary {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_29_50_34_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 30 8 ]
+        %tmp.1 = newd 2;
+        %tmp.3 = const :method;
+        symbol [ method %tmp.3 31 13 19 const ];
+        symbol [ Communications %tmp.4 31 23 37 ];
+        %tmp.4 = getm $.Toybox.Communications;
+        symbol [ HTTP_REQUEST_METHOD_GET %tmp.5 31 38 61 ];
+        %tmp.5 = getv %tmp.4 :HTTP_REQUEST_METHOD_GET;
+        %tmp.6 = dup %tmp.1;
+        %tmp.7 = aputv %tmp.6 %tmp.3 %tmp.5;
+        %tmp.9 = const :responseType;
+        symbol [ responseType %tmp.9 32 13 25 const ];
+        symbol [ Communications %tmp.10 32 29 43 ];
+        %tmp.10 = getm $.Toybox.Communications;
+        symbol [ HTTP_RESPONSE_CONTENT_TYPE_JSON %tmp.11 32 44 75 ];
+        %tmp.11 = getv %tmp.10 :HTTP_RESPONSE_CONTENT_TYPE_JSON;
+        %tmp.12 = dup %tmp.7;
+        %tmp.13 = aputv %tmp.12 %tmp.9 %tmp.11;
+        ret %tmp.13;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_29_50_34_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 36; @symbol_functiondef = [request,36,21,28]; @symbol_param<0> = [url,36,29,32]; @symbol_param<0>_type<0> = [Lang,36,36,40]; @symbol_param<0>_type<1> = [String,36,41,47]; @symbol_param<1> = [callback,36,49,57]; ]
+    private
+    function request(url as Lang.String, callback) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_36_67_43_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 37 8 ]
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_beginTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_endTry @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_finally;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_beginTry:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_12_39_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 38 12 ]
+        symbol [ Communications %tmp.1 38 12 26 ];
+        %tmp.1 = getm $.Toybox.Communications;
+        symbol [ makeWebRequest %tmp.2 38 27 41 ];
+        %tmp.2 = getv function %tmp.1 :makeWebRequest;
+        %tmp.3 = lgetv %url;
+        symbol [ url %tmp.3 38 42 45 ];
+        %tmp.4 = null;
+        %tmp.5 = self;
+        symbol [ options %tmp.6 38 53 60 ];
+        %tmp.6 = getv function %tmp.5 :options;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        %tmp.8 = lgetv %callback;
+        symbol [ callback %tmp.8 38 64 72 ];
+        invoke %tmp.1 %tmp.2(%tmp.3, %tmp.4, %tmp.7, %tmp.8);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_12_39_8_stop:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_endTry:
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_finally;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_catch:
+        %tmp.9 = exception;
+        push %tmp.9;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 39 10 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_catch" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_39_10_42_8_end" ]
+        %e.1 = local;
+        symbol [ e %e.1 39 17 18 ];
+        %tmp.10 = dup %tmp.9;
+        lputv %e.1 %tmp.10;
+        symbol [ e %e.1 39 17 18 ];
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_39_20_42_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 40 12 ]
+        symbol [ System %tmp.11 40 12 18 ];
+        %tmp.11 = getm $.Toybox.System;
+        symbol [ println %tmp.12 40 19 26 ];
+        %tmp.12 = getv function %tmp.11 :println;
+        %tmp.13 = "bg request failed: ";
+        %tmp.14 = lgetv %e.1;
+        symbol [ e %tmp.14 40 51 52 ];
+        symbol [ toString %tmp.15 40 53 61 ];
+        %tmp.15 = getv function %tmp.14 :toString;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        %tmp.17 = add %tmp.13 %tmp.16;
+        invoke %tmp.11 %tmp.12(%tmp.17);
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 41 12 ]
+        symbol [ Background %tmp.18 41 12 22 ];
+        %tmp.18 = getm $.Toybox.Background;
+        symbol [ exit %tmp.19 41 23 27 ];
+        %tmp.19 = getv function %tmp.18 :exit;
+        %tmp.20 = null;
+        invoke %tmp.18 %tmp.19(%tmp.20);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_39_20_42_8_stop:
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_finally;
+        pop;
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_39_10_42_8_end:
+        try @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_catch @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_39_10_42_8_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_39_10_42_8_end @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_finally;
+        jsr @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_finally;
+        throw %tmp.9;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_finally:
+        jsrret;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_37_8_42_8_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_36_67_43_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 45; @symbol_functiondef = [nextMetal,45,21,30]; ]
+    private
+    function nextMetal() as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_45_41_53_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 46 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_46_8_49_8_if_stmt:
+        symbol [ mNext %tmp.2 46 12 17 ];
+        %tmp.2 = getv ? :mNext;
+        symbol [ MetalsLib %tmp.4 46 21 30 ];
+        %tmp.4 = getv ? :MetalsLib;
+        symbol [ COUNT %tmp.5 46 31 36 ];
+        %tmp.5 = getv %tmp.4 :COUNT;
+        %tmp.6 = gte %tmp.2 %tmp.5;
+        bf %tmp.6 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_46_8_49_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_46_8_49_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_46_38_49_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 47 12 ]
+        %tmp.7 = self;
+        symbol [ requestFx %tmp.8 47 12 21 ];
+        %tmp.8 = getv function %tmp.7 :requestFx;
+        invoke %tmp.7 %tmp.8();
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 48 12 ]
+        ret ?;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_46_38_49_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_46_8_49_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_46_8_49_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 50 8 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_45_41_53_4_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_45_41_53_4_stop" ]
+        %idx.1 = local;
+        symbol [ idx %idx.1 50 12 15 ];
+        symbol [ mNext %tmp.10 50 18 23 ];
+        %tmp.10 = getv ? :mNext;
+        lputv %idx.1 %tmp.10;
+        symbol [ idx %idx.1 50 12 15 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 51 8 ]
+        symbol [ mNext %tmp.11 51 8 13 ];
+        %tmp.11 = getv self :mNext;
+        %tmp.12 = 1;
+        %tmp.13 = add %tmp.11 %tmp.12;
+        symbol [ mNext ? 51 8 13 ];
+        putv self :mNext dup %tmp.13;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 52 8 ]
+        %tmp.14 = self;
+        symbol [ request %tmp.15 52 8 15 ];
+        %tmp.15 = getv function %tmp.14 :request;
+        %tmp.16 = "https://api.gold-api.com/price/";
+        symbol [ MetalsLib %tmp.18 52 52 61 ];
+        %tmp.18 = getv ? :MetalsLib;
+        symbol [ symbol %tmp.19 52 62 68 ];
+        %tmp.19 = getv function %tmp.18 :symbol;
+        %tmp.20 = lgetv %idx.1;
+        symbol [ idx %tmp.20 52 69 72 ];
+        %tmp.21 = invoke %tmp.18 %tmp.19(%tmp.20);
+        %tmp.22 = add %tmp.16 %tmp.21;
+        %tmp.23 = self;
+        symbol [ method %tmp.24 52 75 81 ];
+        %tmp.24 = getv function %tmp.23 :method;
+        %tmp.26 = const :onMetal;
+        symbol [ onMetal %tmp.26 52 83 90 const ];
+        %tmp.27 = invoke %tmp.23 %tmp.24(%tmp.26);
+        invoke %tmp.14 %tmp.15(%tmp.22, %tmp.27);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_45_41_53_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 55; @symbol_functiondef = [requestFx,55,21,30]; ]
+    private
+    function requestFx() as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_55_41_57_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 56 8 ]
+        %tmp.1 = self;
+        symbol [ request %tmp.2 56 8 15 ];
+        %tmp.2 = getv function %tmp.1 :request;
+        %tmp.3 = "https://open.er-api.com/v6/latest/USD";
+        %tmp.4 = self;
+        symbol [ method %tmp.5 56 57 63 ];
+        %tmp.5 = getv function %tmp.4 :method;
+        %tmp.7 = const :onFx;
+        symbol [ onFx %tmp.7 56 65 69 const ];
+        %tmp.8 = invoke %tmp.4 %tmp.5(%tmp.7);
+        invoke %tmp.1 %tmp.2(%tmp.3, %tmp.8);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_55_41_57_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 59; @symbol_functiondef = [done,59,21,25]; ]
+    private
+    function done() as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_59_36_64_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 60 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_60_8_62_8_if_stmt:
+        symbol [ mHits %tmp.2 60 12 17 ];
+        %tmp.2 = getv ? :mHits;
+        %tmp.3 = 0;
+        %tmp.4 = gt %tmp.2 %tmp.3;
+        bf %tmp.4 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_60_8_62_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_60_8_62_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_60_23_62_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 61 12 ]
+        symbol [ PriceStore %tmp.6 61 12 22 ];
+        %tmp.6 = getv ? :PriceStore;
+        symbol [ commit %tmp.7 61 23 29 ];
+        %tmp.7 = getv function %tmp.6 :commit;
+        symbol [ mPrices %tmp.9 61 30 37 ];
+        %tmp.9 = getv ? :mPrices;
+        symbol [ mFx %tmp.11 61 39 42 ];
+        %tmp.11 = getv ? :mFx;
+        symbol [ Time %tmp.12 61 44 48 ];
+        %tmp.12 = getm $.Toybox.Time;
+        symbol [ now %tmp.13 61 49 52 ];
+        %tmp.13 = getv function %tmp.12 :now;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        symbol [ value %tmp.15 61 55 60 ];
+        %tmp.15 = getv function %tmp.14 :value;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        invoke %tmp.6 %tmp.7(%tmp.9, %tmp.11, %tmp.16);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_60_23_62_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_60_8_62_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_60_8_62_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 63 8 ]
+        symbol [ Background %tmp.17 63 8 18 ];
+        %tmp.17 = getm $.Toybox.Background;
+        symbol [ exit %tmp.18 63 19 23 ];
+        %tmp.18 = getv function %tmp.17 :exit;
+        %tmp.19 = null;
+        invoke %tmp.17 %tmp.18(%tmp.19);
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_59_36_64_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 66; @symbol_functiondef = [onFx,66,20,24]; @symbol_param<0> = [code,66,25,29]; @symbol_param<0>_type<0> = [Lang,66,33,37]; @symbol_param<0>_type<1> = [Number,66,38,44]; @symbol_param<1> = [data,66,46,50]; @symbol_param<1>_type<0> = [Lang,66,54,58]; @symbol_param<1>_type<1> = [ByteArray,66,59,68]; @symbol_param<1>_type<2> = [Lang,66,72,76]; @symbol_param<1>_type<3> = [Dictionary,66,77,87]; @symbol_param<1>_type<4> = [Lang,66,91,95]; @symbol_param<1>_type<5> = [String,66,96,102]; @symbol_param<1>_type<6> = [PersistedContent,66,106,122]; @symbol_param<1>_type<7> = [Iterator,66,123,131]; ]
+    public
+    function onFx(code as Lang.Number, data as Lang.ByteArray or Lang.Dictionary or Lang.String or PersistedContent.Iterator or Null) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_66_149_76_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 67 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_8_74_8_if_stmt:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_12_67_48_begin:
+        %tmp.1 = lgetv %code;
+        symbol [ code %tmp.1 67 12 16 ];
+        %tmp.2 = 200;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bf %tmp.3 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_8_74_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_27_67_48_true:
+        %tmp.4 = lgetv %data;
+        symbol [ data %tmp.4 67 27 31 ];
+        symbol [ Lang %tmp.5 67 43 47 ];
+        %tmp.5 = getm $.Toybox.Lang;
+        symbol [ Dictionary %tmp.6 67 48 58 ];
+        %tmp.6 = getv %tmp.5 :Dictionary;
+        %tmp.7 = isa %tmp.4 %tmp.6;
+        push %tmp.7;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_27_67_48_end:
+        %tmp.8 = phi [%tmp.3 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_12_67_48_begin] [%tmp.7 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_27_67_48_true] [%tmp.8 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_27_67_48_end];
+        bf %tmp.8 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_8_74_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_8_74_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_60_74_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 68 12 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_60_74_8_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_60_74_8_stop" ]
+        %body.1 = local;
+        symbol [ body %body.1 68 16 20 ];
+        %tmp.9 = lgetv %data;
+        symbol [ data %tmp.9 68 23 27 ];
+        %tmp.10 = as %tmp.9 { (Lang.Dictionary) };
+        %tmp.11 = as %tmp.10 Lang.Dictionary;
+        symbol [ Lang %tmp.11 68 31 35 ];
+        symbol [ Dictionary %tmp.11 68 36 46 ];
+        lputv %body.1 %tmp.11;
+        symbol [ body %body.1 68 16 20 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 69 12 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_60_74_8_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_60_74_8_stop" ]
+        %rates.2 = local;
+        symbol [ rates %rates.2 69 16 21 ];
+        %tmp.12 = lgetv %body.1;
+        symbol [ body %tmp.12 69 24 28 ];
+        %tmp.13 = "rates";
+        %tmp.14 = agetv %tmp.12 %tmp.13;
+        lputv %rates.2 %tmp.14;
+        symbol [ rates %rates.2 69 16 21 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 70 12 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_12_73_12_if_stmt:
+        %tmp.15 = lgetv %rates.2;
+        symbol [ rates %tmp.15 70 16 21 ];
+        symbol [ Lang %tmp.16 70 33 37 ];
+        %tmp.16 = getm $.Toybox.Lang;
+        symbol [ Dictionary %tmp.17 70 38 48 ];
+        %tmp.17 = getv %tmp.16 :Dictionary;
+        %tmp.18 = isa %tmp.15 %tmp.17;
+        bf %tmp.18 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_12_73_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_12_73_12_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_50_73_12_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 71 16 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_50_73_12_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_50_73_12_stop" ]
+        %cny.3 = local;
+        symbol [ cny %cny.3 71 20 23 ];
+        symbol [ MetalsLib %tmp.20 71 26 35 ];
+        %tmp.20 = getv ? :MetalsLib;
+        symbol [ toFloat %tmp.21 71 36 43 ];
+        %tmp.21 = getv function %tmp.20 :toFloat;
+        %tmp.22 = lgetv %rates.2;
+        symbol [ rates %tmp.22 71 45 50 ];
+        %tmp.23 = as %tmp.22 { (Lang.Dictionary) };
+        %tmp.24 = as %tmp.23 Lang.Dictionary;
+        symbol [ Lang %tmp.24 71 54 58 ];
+        symbol [ Dictionary %tmp.24 71 59 69 ];
+        %tmp.25 = "CNY";
+        %tmp.26 = agetv %tmp.24 %tmp.25;
+        %tmp.27 = invoke %tmp.20 %tmp.21(%tmp.26);
+        lputv %cny.3 %tmp.27;
+        symbol [ cny %cny.3 71 20 23 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 72 16 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_72_16_72_44_if_stmt:
+        %tmp.28 = lgetv %cny.3;
+        symbol [ cny %tmp.28 72 20 23 ];
+        %tmp.29 = 0.0;
+        %tmp.30 = gt %tmp.28 %tmp.29;
+        bf %tmp.30 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_72_16_72_44_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_72_16_72_44_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_72_31_72_44_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 72 33 ]
+        %tmp.31 = lgetv %cny.3;
+        symbol [ cny %tmp.31 72 39 42 ];
+        symbol [ mFx ? 72 33 36 ];
+        putv self :mFx %tmp.31;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_72_31_72_44_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_72_16_72_44_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_72_16_72_44_if_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_50_73_12_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_12_73_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_70_12_73_12_if_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_60_74_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_8_74_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_67_8_74_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 75 8 ]
+        %tmp.32 = self;
+        symbol [ done %tmp.33 75 8 12 ];
+        %tmp.33 = getv function %tmp.32 :done;
+        invoke %tmp.32 %tmp.33();
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_66_149_76_4_stop:
+    }
+    [ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 78; @symbol_functiondef = [onMetal,78,20,27]; @symbol_param<0> = [code,78,28,32]; @symbol_param<0>_type<0> = [Lang,78,36,40]; @symbol_param<0>_type<1> = [Number,78,41,47]; @symbol_param<1> = [data,78,49,53]; @symbol_param<1>_type<0> = [Lang,78,57,61]; @symbol_param<1>_type<1> = [ByteArray,78,62,71]; @symbol_param<1>_type<2> = [Lang,78,75,79]; @symbol_param<1>_type<3> = [Dictionary,78,80,90]; @symbol_param<1>_type<4> = [Lang,78,94,98]; @symbol_param<1>_type<5> = [String,78,99,105]; @symbol_param<1>_type<6> = [PersistedContent,78,109,125]; @symbol_param<1>_type<7> = [Iterator,78,126,134]; ]
+    public
+    function onMetal(code as Lang.Number, data as Lang.ByteArray or Lang.Dictionary or Lang.String or PersistedContent.Iterator or Null) as Void {
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_78_152_89_4_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 79 8 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_8_87_8_if_stmt:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_12_79_48_begin:
+        %tmp.1 = lgetv %code;
+        symbol [ code %tmp.1 79 12 16 ];
+        %tmp.2 = 200;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bf %tmp.3 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_8_87_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_27_79_48_true:
+        %tmp.4 = lgetv %data;
+        symbol [ data %tmp.4 79 27 31 ];
+        symbol [ Lang %tmp.5 79 43 47 ];
+        %tmp.5 = getm $.Toybox.Lang;
+        symbol [ Dictionary %tmp.6 79 48 58 ];
+        %tmp.6 = getv %tmp.5 :Dictionary;
+        %tmp.7 = isa %tmp.4 %tmp.6;
+        push %tmp.7;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_27_79_48_end:
+        %tmp.8 = phi [%tmp.3 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_12_79_48_begin] [%tmp.7 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_27_79_48_true] [%tmp.8 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_27_79_48_end];
+        bf %tmp.8 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_8_87_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_8_87_8_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_60_87_8_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 80 12 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_60_87_8_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_60_87_8_stop" ]
+        %body.1 = local;
+        symbol [ body %body.1 80 16 20 ];
+        %tmp.9 = lgetv %data;
+        symbol [ data %tmp.9 80 23 27 ];
+        %tmp.10 = as %tmp.9 { (Lang.Dictionary) };
+        %tmp.11 = as %tmp.10 Lang.Dictionary;
+        symbol [ Lang %tmp.11 80 31 35 ];
+        symbol [ Dictionary %tmp.11 80 36 46 ];
+        lputv %body.1 %tmp.11;
+        symbol [ body %body.1 80 16 20 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 81 12 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_60_87_8_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_60_87_8_stop" ]
+        %sy.2 = local;
+        symbol [ sy %sy.2 81 16 18 ];
+        %tmp.12 = lgetv %body.1;
+        symbol [ body %tmp.12 81 21 25 ];
+        %tmp.13 = "symbol";
+        %tmp.14 = agetv %tmp.12 %tmp.13;
+        lputv %sy.2 %tmp.14;
+        symbol [ sy %sy.2 81 16 18 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 82 12 ]
+        [ "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_60_87_8_start" "C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_60_87_8_stop" ]
+        %price.3 = local;
+        symbol [ price %price.3 82 16 21 ];
+        symbol [ MetalsLib %tmp.16 82 24 33 ];
+        %tmp.16 = getv ? :MetalsLib;
+        symbol [ toFloat %tmp.17 82 34 41 ];
+        %tmp.17 = getv function %tmp.16 :toFloat;
+        %tmp.18 = lgetv %body.1;
+        symbol [ body %tmp.18 82 42 46 ];
+        %tmp.19 = "price";
+        %tmp.20 = agetv %tmp.18 %tmp.19;
+        %tmp.21 = invoke %tmp.16 %tmp.17(%tmp.20);
+        lputv %price.3 %tmp.21;
+        symbol [ price %price.3 82 16 21 ];
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 83 12 ]
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_12_86_12_if_stmt:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_16_83_53_begin:
+        %tmp.22 = lgetv %sy.2;
+        symbol [ sy %tmp.22 83 16 18 ];
+        symbol [ Lang %tmp.23 83 30 34 ];
+        %tmp.23 = getm $.Toybox.Lang;
+        symbol [ String %tmp.24 83 35 41 ];
+        %tmp.24 = getv %tmp.23 :String;
+        %tmp.25 = isa %tmp.22 %tmp.24;
+        bf %tmp.25 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_12_86_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_45_83_53_true:
+        %tmp.26 = lgetv %price.3;
+        symbol [ price %tmp.26 83 45 50 ];
+        %tmp.27 = 0.0;
+        %tmp.28 = gt %tmp.26 %tmp.27;
+        push %tmp.28;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_45_83_53_end:
+        %tmp.29 = phi [%tmp.25 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_16_83_53_begin] [%tmp.28 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_45_83_53_true] [%tmp.29 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_45_83_53_end];
+        bf %tmp.29 @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_12_86_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_12_86_12_if_true:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_58_86_12_start:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 84 16 ]
+        symbol [ mPrices %tmp.30 84 16 23 ];
+        %tmp.30 = getv self :mPrices;
+        %tmp.31 = lgetv %price.3;
+        symbol [ price %tmp.31 84 45 50 ];
+        %tmp.32 = lgetv %sy.2;
+        symbol [ sy %tmp.32 84 24 26 ];
+        %tmp.33 = as %tmp.32 { (Lang.String) };
+        %tmp.34 = as %tmp.33 Lang.String;
+        symbol [ Lang %tmp.34 84 30 34 ];
+        symbol [ String %tmp.34 84 35 41 ];
+        aputv %tmp.30 %tmp.34 %tmp.31;
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 85 16 ]
+        symbol [ mHits %tmp.35 85 16 21 ];
+        %tmp.35 = getv self :mHits;
+        %tmp.36 = 1;
+        %tmp.37 = add %tmp.35 %tmp.36;
+        symbol [ mHits ? 85 16 21 ];
+        putv self :mHits dup %tmp.37;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_58_86_12_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_12_86_12_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_83_12_86_12_if_end:
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_60_87_8_stop:
+        goto @C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_8_87_8_if_end;
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_79_8_87_8_if_end:
+[ "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc" 88 8 ]
+        %tmp.38 = self;
+        symbol [ nextMetal %tmp.39 88 8 17 ];
+        %tmp.39 = getv function %tmp.38 :nextMetal;
+        invoke %tmp.38 %tmp.39();
+C__Users_VMware_Doubao_chats_2026_11_26_new_chat_PreciousMetals_source_MetalsApi_mc_78_152_89_4_stop:
+    }
+}
+[ @file = "C:\Users\VMware\Doubao\chats\2026-11-26\new-chat\PreciousMetals\source\MetalsApi.mc"; @line = 1; ]
+<init> {
+}

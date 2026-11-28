@@ -1,0 +1,36 @@
+<strings>
+    <string id="AppName" scope="glance">Metals</string>
+    <string id="MetalGold" scope="glance">Gold</string>
+    <string id="MetalSilver" scope="glance">Silver</string>
+    <string id="MetalCopper" scope="glance">Copper</string>
+    <string id="MetalPlatinum" scope="glance">Platinum</string>
+    <string id="MetalPalladium" scope="glance">Palladium</string>
+    <string id="UnitCnyGram" scope="glance">CNY/g</string>
+    <string id="UnitUsdOz" scope="glance">USD/oz</string>
+    <string id="UnitCnyTon" scope="glance">CNY/t</string>
+    <string id="UnitUsdLb" scope="glance">USD/lb</string>
+    <string id="ShortGram" scope="glance">g</string>
+    <string id="ShortOz" scope="glance">oz</string>
+    <string id="ShortTon" scope="glance">t</string>
+    <string id="ShortPound" scope="glance">lb</string>
+    <string id="OpenApp" scope="glance">Open app to sync</string>
+    <string id="Sync">Syncing…</string>
+    <string id="Failed">Network error, tap to retry</string>
+    <string id="Updated">Updated</string>
+    <string id="SincePrevClose">vs prev close</string>
+    <string id="AltPrefix">≈</string>
+    <string id="PressRefresh">START refresh</string>
+    <string id="Source">gold-api.com</string>
+
+    <string id="GroupDisplay">Display</string>
+    <string id="SetGlanceMetal">Metal shown in glance</string>
+    <string id="SetUnit">Price unit</string>
+    <string id="SetUnitCnyName">CNY (per gram, per tonne)</string>
+    <string id="SetUnitUsdName">USD (per ounce, per pound)</string>
+    <string id="SetRefresh">Background refresh</string>
+    <string id="SetRefresh30">Every 30 min</string>
+    <string id="SetRefresh60">Every 1 hour</string>
+    <string id="SetRefresh120">Every 2 hours</string>
+    <string id="SetRefresh180">Every 3 hours</string>
+</strings>
+
