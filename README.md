@@ -2,7 +2,7 @@
 
 一个 Garmin Connect IQ 手表应用：在 fēnix 8 Solar 上实时查看 **金、银、铜、铂金、钯金** 五种贵金属报价，支持人民币/美元双单位切换、较昨收涨跌，并带一个可自定义品种的 **Glance 小组件**。数据源全部免费且**无需注册 API Key**。
 
-![主列表](docs/screenshot-list.png)
+![主列表](docs/image.png)
 
 ---
 
